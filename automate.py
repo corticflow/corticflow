@@ -170,7 +170,7 @@ def main():
 
   os.makedirs("covers", exist_ok=True)
   genai.configure(api_key=api_key)
-  model = genai.GenerativeModel("gemini-1.5-flash")
+  model = genai.GenerativeModel("gemini-3.8-flash")
 
   existing_posts = load_existing_posts()
   existing_links = {p.get("link") for p in existing_posts if p.get("link")}
