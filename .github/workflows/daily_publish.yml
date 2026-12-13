@@ -35,6 +35,6 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add posts.json covers/
+          git add posts.json covers/ sitemap.xml robots.txt
           git diff --staged --quiet || git commit -m "chore: publicacao automatica de materias e capas"
           git push origin main || echo "Sem alteracoes para enviar"
