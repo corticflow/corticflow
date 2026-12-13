@@ -44,3 +44,12 @@ O **CorticFlow** é um portal internacional de notícias e plataforma educativa 
 * **Weekly Newsletter:** Every Sunday at 8:00 PM (BRT) / Todo domingo às 20h.
 
 © 2026 **CorticFlow**. All rights reserved / Todos os direitos reservados.
+
+## Domínio próprio + AdSense (quando registrar)
+
+1. Registre o domínio (ex.: corticflow.com.br) e, no DNS, crie registros A para os IPs do GitHub Pages (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) e CNAME `www` -> `corticflow.github.io`.
+2. No GitHub: Settings > Pages > Custom domain = seu domínio, e ative "Enforce HTTPS" (cria o arquivo CNAME no repo).
+3. Atualize `SITE_URL` (variável do workflow/automate.py), canonical/OG do index.html e o sitemap para o novo domínio.
+4. Google Search Console: adicione a propriedade do domínio e envie `sitemap.xml`.
+5. AdSense: adicione o site no painel, confirme o `ads.txt` (já publicado) e aguarde a aprovação. O script do AdSense já está no site; anúncios só aparecem após aprovação.
+6. Newsletter: inscrições chegam em corticflow@gmail.com via FormSubmit — na primeira inscrição, clique no e-mail de ativação que o serviço envia.

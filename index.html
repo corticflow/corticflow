@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>CorticFlow — The Stream of AI & Tech Intelligence</title>
+    <meta name="description" content="CorticFlow — inteligência em IA e tecnologia: semicondutores, modelos de linguagem, infraestrutura e cibersegurança, em português e inglês, atualizado automaticamente.">
+    <meta name="theme-color" content="#030508">
+    <link rel="canonical" href="https://corticflow.github.io/corticflow/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CorticFlow">
+    <meta property="og:title" content="CorticFlow — The Stream of AI & Tech Intelligence">
+    <meta property="og:description" content="Inteligência em IA e tecnologia: semicondutores, modelos, infraestrutura e cibersegurança. PT/EN, atualizado automaticamente.">
+    <meta property="og:url" content="https://corticflow.github.io/corticflow/">
+    <meta property="og:image" content="https://corticflow.github.io/corticflow/logo.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6428908869375108" crossorigin="anonymous"></script>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
     
     <!-- Google Fonts: Space Grotesk (Headlines), Inter (Body Text), JetBrains Mono (Tech Metadata) -->
@@ -984,10 +995,10 @@
             <div class="footer-col">
                 <h4 id="foot-h-inst">Institucional</h4>
                 <ul>
-                    <li><a onclick="openInst('about')" id="foot-link-about">Sobre o CorticFlow</a></li>
-                    <li><a onclick="openInst('contact')" id="foot-link-contact">Contato & Imprensa</a></li>
-                    <li><a onclick="openInst('privacy')" id="foot-link-privacy">Política de Privacidade</a></li>
-                    <li><a onclick="openInst('terms')" id="foot-link-terms">Termos de Serviço</a></li>
+                    <li><a href="about.html" id="foot-link-about">Sobre o CorticFlow</a></li>
+                    <li><a href="contact.html" id="foot-link-contact">Contato & Imprensa</a></li>
+                    <li><a href="privacy.html" id="foot-link-privacy">Política de Privacidade</a></li>
+                    <li><a href="terms.html" id="foot-link-terms">Termos de Serviço</a></li>
                 </ul>
             </div>
         </div>
@@ -1108,7 +1119,7 @@
                     title: 'Política de Privacidade',
                     body: `
                         <p>O CorticFlow opera sob o princípio de <strong>privacidade zero-tracking</strong>. Não comercializamos dados de navegação, não instalamos cookies invasivos de terceiros e não coletamos telemetria sem consentimento explícito.</p>
-                        <p>Dados de inscrição em nossa newsletter são protegidos por criptografia de ponta a ponta e utilizados exclusivamente para envio dos despachos periódicos.</p>
+                        <p>Seu e-mail é usado exclusivamente para o envio do despacho semanal. Sem spam, e você pode sair quando quiser respondendo a qualquer edição.</p>
                     `
                 },
                 en: {
@@ -1116,7 +1127,7 @@
                     title: 'Privacy Policy',
                     body: `
                         <p>CorticFlow operates under strict <strong>zero-tracking principles</strong>. We do not sell user data, utilize invasive third-party behavioral cookies, or harvest background telemetry without consent.</p>
-                        <p>Newsletter subscriber information is protected under industry encryption standards and utilized solely for delivering requested editorial dispatches.</p>
+                        <p>Your email is used solely to deliver the weekly dispatch. No spam, and you can unsubscribe anytime by replying to any edition.</p>
                     `
                 }
             },
@@ -1143,8 +1154,8 @@
                     body: `
                         <p>Receba todos os domingos a síntese definitiva dos principais avanços em semicondutores, modelos de linguagem e infraestrutura de IA no seu e-mail.</p>
                         <div style="display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap;">
-                            <input type="email" placeholder="seu.email@empresa.com" style="flex: 1 1 200px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-subtle); background: rgba(255,255,255,0.05); color: #FFF; outline: none; font-family: var(--font-mono); font-size: 0.85rem;">
-                            <button class="btn-glow" onclick="alert('Inscrição confirmada com sucesso!')">Assinar</button>
+                            <input type="email" id="nl-email-pt" placeholder="seu.email@empresa.com" style="flex: 1 1 200px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-subtle); background: rgba(255,255,255,0.05); color: #FFF; outline: none; font-family: var(--font-mono); font-size: 0.85rem;">
+                            <button class="btn-glow" onclick="subscribeNewsletter('nl-email-pt', this)">Assinar</button>
                         </div>
                     `
                 },
@@ -1154,13 +1165,33 @@
                     body: `
                         <p>Receive every Sunday our executive synthesis of breakthroughs in semiconductors, frontier models, and computing infrastructure.</p>
                         <div style="display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap;">
-                            <input type="email" placeholder="your.email@company.com" style="flex: 1 1 200px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-subtle); background: rgba(255,255,255,0.05); color: #FFF; outline: none; font-family: var(--font-mono); font-size: 0.85rem;">
-                            <button class="btn-glow" onclick="alert('Subscription successfully confirmed!')">Subscribe</button>
+                            <input type="email" id="nl-email-en" placeholder="your.email@company.com" style="flex: 1 1 200px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-subtle); background: rgba(255,255,255,0.05); color: #FFF; outline: none; font-family: var(--font-mono); font-size: 0.85rem;">
+                            <button class="btn-glow" onclick="subscribeNewsletter('nl-email-en', this)">Subscribe</button>
                         </div>
                     `
                 }
             }
         };
+
+
+        async function subscribeNewsletter(inputId, btn) {
+            const input = document.getElementById(inputId);
+            const email = (input.value || '').trim();
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert(currentLang === 'pt' ? 'Digite um e-mail válido.' : 'Enter a valid email.'); return; }
+            btn.disabled = true;
+            try {
+                const r = await fetch('https://formsubmit.co/ajax/corticflow@gmail.com', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({ email, _subject: 'Nova inscrição newsletter CorticFlow', origem: 'site' })
+                });
+                if (!r.ok) throw new Error('falha');
+                btn.textContent = currentLang === 'pt' ? 'Inscrito ✓' : 'Subscribed ✓';
+                input.value = '';
+            } catch (e) {
+                btn.disabled = false;
+                alert(currentLang === 'pt' ? 'Não foi possível inscrever agora. Tente de novo em instantes.' : 'Could not subscribe right now. Please try again shortly.');
+            }
+        }
 
         /* Render Continuous Stream of Stories (9to5Mac Architecture) */
         function renderStories() {

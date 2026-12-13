@@ -219,7 +219,7 @@ def main():
     )
 
     has_img = generate_ai_cover(api_key, img_prompt, cover_file)
-    final_img = cover_file if has_img else "covers/default-ai.jpg"
+    final_img = cover_file if has_img else "logo.jpeg"
 
     new_posts.append({
         "id": timestamp_id + i,
@@ -246,6 +246,27 @@ def main():
     with open("posts.json", "w", encoding="utf-8") as f:
       json.dump(updated_posts, f, ensure_ascii=False, indent=4)
     print(f"Sucesso: {len(new_posts)} novas publicações adicionadas ao topo!")
+    write_sitemap(updated_posts)
+
+
+def write_sitemap(posts):
+  base = os.environ.get("SITE_URL", "https://corticflow.github.io/corticflow").rstrip("/")
+  today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+  urls = [("/", "daily", "1.0"), ("/about.html", "monthly", "0.6"),
+          ("/contact.html", "monthly", "0.6"), ("/privacy.html", "monthly", "0.5"),
+          ("/terms.html", "monthly", "0.5")]
+  lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+  for path, freq, prio in urls:
+    lines += ["  <url>", f"    <loc>{base}{path}</loc>",
+              f"    <lastmod>{today}</lastmod>",
+              f"    <changefreq>{freq}</changefreq>",
+              f"    <priority>{prio}</priority>", "  </url>"]
+  lines.append("</urlset>")
+  with open("sitemap.xml", "w", encoding="utf-8") as f:
+    f.write("\n".join(lines) + "\n")
+  with open("robots.txt", "w", encoding="utf-8") as f:
+    f.write(f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n")
 
 
 if __name__ == "__main__":
