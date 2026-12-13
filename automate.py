@@ -21,6 +21,11 @@ RSS_FEEDS = {
     "The Verge": "https://www.theverge.com/rss/index.xml",
     "Engadget": "https://www.engadget.com/rss.xml",
     "9to5Mac": "https://9to5mac.com/feed/",
+    "TechCrunch": "https://techcrunch.com/feed/",
+    "Wired": "https://www.wired.com/feed/rss",
+    "IEEE Spectrum": "https://spectrum.ieee.org/feeds/feed.rss",
+    "Hacker News": "https://hnrss.org/frontpage",
+    "Krebs on Security": "https://krebsonsecurity.com/feed/",
 }
 
 POSTS_PER_RUN = 6  # GitHub pula/atrasa schedules: 6 por execução compensa e mantém o feed fresco
