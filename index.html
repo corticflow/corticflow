@@ -218,6 +218,48 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
   .lead .imgbox img,.card .imgbox img{height:100%;margin-top:0}
   .ticker{display:none}
 }
+
+/* ===== liquid glass (estilo iOS) ===== */
+:root{--glass:rgba(255,255,255,.07);--glass-strong:rgba(255,255,255,.11);--glass-border:rgba(255,255,255,.16);--glass-hi:rgba(255,255,255,.35);--glass-shadow:0 12px 40px rgba(0,0,0,.32),inset 0 1px 0 var(--glass-hi)}
+html[data-theme="light"]{--glass:rgba(255,255,255,.55);--glass-strong:rgba(255,255,255,.72);--glass-border:rgba(255,255,255,.75);--glass-hi:rgba(255,255,255,.9);--glass-shadow:0 12px 40px rgba(30,30,70,.14),inset 0 1px 0 var(--glass-hi)}
+/* fundo ambiente mais rico p/ o vidro refratar */
+body::before{background:radial-gradient(1000px 560px at 88% -12%,rgba(124,92,255,.28),transparent 62%),radial-gradient(820px 520px at -12% 26%,rgba(0,194,168,.18),transparent 62%),radial-gradient(760px 520px at 55% 112%,rgba(255,92,168,.10),transparent 62%)}
+html[data-theme="light"] body::before{background:radial-gradient(1000px 560px at 88% -12%,rgba(124,92,255,.20),transparent 62%),radial-gradient(820px 520px at -12% 26%,rgba(0,194,168,.16),transparent 62%),radial-gradient(760px 520px at 55% 112%,rgba(255,150,90,.14),transparent 62%)}
+/* superfícies de vidro */
+header{background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid var(--glass-border);box-shadow:inset 0 1px 0 var(--glass-hi)}
+.strip{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
+.ticker{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid var(--glass-border)}
+.icon-btn,.lang,.pill{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 var(--glass-hi)}
+.pill.active,.lang button.active{background:var(--text);color:var(--bg)}
+.btn{background:linear-gradient(135deg,rgba(124,92,255,.92),rgba(0,194,168,.85));box-shadow:0 8px 26px rgba(124,92,255,.35),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn-ghost{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 var(--glass-hi)}
+.btn-ghost:hover{background:var(--text);color:var(--bg)}
+.tag{background:var(--glass-strong);-webkit-backdrop-filter:blur(10px) saturate(170%);backdrop-filter:blur(10px) saturate(170%);border:1px solid var(--glass-border)}
+.card,.lead .imgbox,.card .imgbox{border-radius:20px}
+.card{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);padding:14px}
+.card:hover{box-shadow:0 22px 55px rgba(0,0,0,.38),inset 0 1px 0 var(--glass-hi)}
+.hero-side,.side .rankwrap{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border:1px solid var(--glass-border);border-radius:20px;box-shadow:var(--glass-shadow);padding:20px}
+.newsbox,.sourcebox{background:var(--glass-strong);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--glass-border);border-radius:22px;box-shadow:var(--glass-shadow)}
+.newsbox input{background:var(--glass);border:1px solid var(--glass-border);border-radius:14px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lead .imgbox,.reader figure img{border:1px solid var(--glass-border);box-shadow:var(--glass-shadow)}
+footer{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-top:1px solid var(--glass-border)}
+/* leitura: painel de vidro sobre ambiente colorido */
+.sheet{background:transparent}
+.overlay{background:rgba(5,5,14,.42);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+.reader{background:var(--glass-strong);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);border:1px solid var(--glass-border);border-radius:28px;box-shadow:var(--glass-shadow);margin-top:28px;margin-bottom:40px;padding-left:34px;padding-right:34px}
+.reader .close{background:var(--glass-strong);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 var(--glass-hi)}
+.search-sheet{background:var(--glass-strong);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);border:1px solid var(--glass-border);border-radius:24px}
+/* fallback sem backdrop-filter: superfícies sólidas legíveis */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  header,.strip,.ticker,.card,.hero-side,.newsbox,.sourcebox,.reader,.search-sheet,footer,.icon-btn,.lang,.pill,.btn-ghost{background:var(--surface)}
+  .overlay{background:rgba(5,5,10,.78)}
+}
+/* mobile: blur menor p/ performance */
+@media(max-width:760px){
+  header{-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%)}
+  .card{-webkit-backdrop-filter:blur(8px) saturate(150%);backdrop-filter:blur(8px) saturate(150%);padding:12px}
+  .reader{border-radius:20px;padding-left:20px;padding-right:20px;-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%)}
+}
 </style>
 </head>
 <body>
