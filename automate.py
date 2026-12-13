@@ -26,6 +26,7 @@ RSS_FEEDS = {
     "IEEE Spectrum": "https://spectrum.ieee.org/feeds/feed.rss",
     "Hacker News": "https://hnrss.org/frontpage",
     "Krebs on Security": "https://krebsonsecurity.com/feed/",
+    "ArXiv IA": "https://rss.arxiv.org/rss/cs.AI",
 }
 
 POSTS_PER_RUN = 6  # GitHub pula/atrasa schedules: 6 por execução compensa e mantém o feed fresco
