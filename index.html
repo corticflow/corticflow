@@ -149,6 +149,75 @@ footer{border-top:1px solid var(--line);padding:48px 0 34px;background:var(--sur
 .result .meta{margin-top:4px}
 @media(max-width:1020px){nav.main{display:none}.layout{grid-template-columns:1fr}.side{position:static}.hero-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr}.btn-dispatch{display:none}.brand{font-size:1.4rem}.strip .hide-s{display:none}.mini{grid-template-columns:82px 1fr}.mini img{width:82px;height:64px}}
+
+/* ===== motion layer (parallax + reveal) ===== */
+:root{--ease:cubic-bezier(.22,.61,.21,1)}
+html{overflow-x:hidden}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+/* header encolhe ao rolar */
+header{transition:box-shadow .35s var(--ease)}
+.header-in{transition:padding .35s var(--ease)}
+.brand{transition:font-size .35s var(--ease)}
+.brand small{transition:opacity .3s,max-height .35s var(--ease);max-height:14px;overflow:hidden}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.22)}
+header.scrolled .header-in{padding:8px 0}
+header.scrolled .brand{font-size:1.32rem}
+header.scrolled .brand small{opacity:0;max-height:0;margin:0}
+/* parallax: imagem maior que a caixa, desloca no scroll */
+.lead .imgbox,.card .imgbox{position:relative}
+.lead .imgbox img,.card .imgbox img{height:118%;margin-top:-9%;will-change:transform}
+.lead .imgbox::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(5,5,12,.34));opacity:0;transition:opacity .5s var(--ease);pointer-events:none}
+.lead:hover .imgbox::after{opacity:1}
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+/* hover rico */
+.card{transition:transform .45s var(--ease)}
+.card:hover{transform:translateY(-5px)}
+.card .imgbox{transition:box-shadow .45s var(--ease)}
+.card:hover .imgbox{box-shadow:var(--shadow)}
+.card img,.lead img{transition:transform .8s var(--ease)}
+.card h3,.lead h1,.mini h4,.rank h4{background-image:linear-gradient(currentColor,currentColor);background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .45s var(--ease),color .3s}
+.card:hover h3,.lead:hover h1,.mini:hover h4,.rank:hover h4{background-size:100% 2px}
+.mini img{transition:transform .6s var(--ease)}
+.mini:hover img{transform:scale(1.06)}
+.mini,.rank{transition:transform .4s var(--ease)}
+.mini:hover,.rank:hover{transform:translateX(4px)}
+.rank .n{transition:transform .5s var(--ease),color .3s}
+.rank:hover .n{transform:scale(1.18) rotate(-4deg)}
+.pill,.btn,.btn-ghost,.icon-btn{transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s,filter .3s}
+.pill:hover,.btn:hover,.btn-ghost:hover{transform:translateY(-2px)}
+.icon-btn:hover{transform:translateY(-2px) rotate(-6deg)}
+/* ticker sutil de manchetes */
+.ticker{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker-track{display:inline-flex;gap:0;padding:9px 0;animation:ticker 46s linear infinite;will-change:transform}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker a{font-size:.8rem;font-weight:600;color:var(--muted);padding:0 22px;position:relative}
+.ticker a:hover{color:var(--accent)}
+.ticker a::after{content:"◆";position:absolute;right:-5px;top:1px;font-size:.5rem;color:var(--accent2)}
+@keyframes ticker{to{transform:translateX(-50%)}}
+/* leitura: entrada suave */
+.sheet{transform:translateY(14px);transition:transform .45s var(--ease)}
+.overlay.active .sheet{transform:none}
+.reader figure img{animation:readerIn .8s var(--ease) both}
+@keyframes readerIn{from{opacity:0;transform:scale(1.035)}to{opacity:1;transform:none}}
+.progress i{transition:width .12s linear;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+/* troca de idioma/filtro: fade do conteúdo */
+main{transition:opacity .22s ease}
+main.fading{opacity:.25}
+/* fundo ambiente discreto */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(900px 480px at 85% -10%,var(--accent-soft),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(0,194,168,.06),transparent 60%)}
+@media(max-width:760px){
+  .lead .imgbox img,.card .imgbox img{height:110%;margin-top:-5%}
+  .reveal{transform:translateY(16px)}
+  .ticker-track{animation-duration:34s}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .lead .imgbox img,.card .imgbox img{height:100%;margin-top:0}
+  .ticker{display:none}
+}
 </style>
 </head>
 <body>
@@ -174,7 +243,8 @@ footer{border-top:1px solid var(--line);padding:48px 0 34px;background:var(--sur
   </div>
 </div></header>
 
-<main class="wrap">
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+<main class="wrap" id="main">
   <section class="hero">
     <div class="kicker" data-i18n="kicker">O fluxo da inteligência artificial, sem ruído</div>
     <div class="hero-grid">
@@ -303,12 +373,12 @@ function renderHero(){
   document.getElementById('lead').onclick = () => readArticle(first);
   document.getElementById('heroSide').innerHTML = rest.slice(0,4).map(id => {
     const x = ARTICLES[id], y = x[currentLang];
-    return `<div class="mini" onclick="readArticle('${id}')"><img src="${esc(imgSrc(x))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${x.category}')">
+    return `<div class="mini reveal" style="--d:${rest.indexOf(id)*70}ms" onclick="readArticle('${id}')"><img src="${esc(imgSrc(x))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${x.category}')">
       <div><span class="tag">${esc(y.tag)}</span><h4>${esc(y.title)}</h4><div class="meta">${esc(dateOf(x))}</div></div></div>`;
   }).join('');
   document.getElementById('mostRead').innerHTML = orderedIds.slice(0,5).map((id,i) => {
     const x = ARTICLES[id], y = x[currentLang];
-    return `<div class="rank" onclick="readArticle('${id}')"><span class="n">${i+1}</span>
+    return `<div class="rank reveal" style="--d:${i*80}ms" onclick="readArticle('${id}')"><span class="n">${i+1}</span>
       <div><h4>${esc(y.title)}</h4><div class="meta">${esc(y.tag)} · ${esc(readOf(x))}</div></div></div>`;
   }).join('');
 }
@@ -327,9 +397,9 @@ function renderGrid(){
   let ids = orderedIds.filter(id => currentFilter === 'all' || ARTICLES[id].category === currentFilter);
   if(currentFilter === 'all') ids = ids.slice(5); // hero + side já mostram as 5 primeiras
   const show = ids.slice(0, visibleCount);
-  document.getElementById('grid').innerHTML = show.length ? show.map(id => {
+  document.getElementById('grid').innerHTML = show.length ? show.map((id,idx) => {
     const a = ARTICLES[id], d = a[currentLang];
-    return `<article class="card" onclick="readArticle('${id}')">
+    return `<article class="card reveal" style="--d:${(idx%4)*80}ms" onclick="readArticle('${id}')">
       <div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
       <span class="tag">${esc(d.tag)}</span><h3>${esc(d.title)}</h3><p>${esc(d.snip)}</p>
       <div class="meta">${esc(dateOf(a))} · ${esc(readOf(a))}</div></article>`;
@@ -485,6 +555,59 @@ setInterval(() => {
   const now = new Date().toLocaleTimeString('pt-BR', {timeZone:'America/Sao_Paulo', hour12:false});
   document.getElementById('clock').textContent = 'Brasília ' + now;
 }, 1000);
+
+/* ===== motion: parallax, reveal, header, ticker ===== */
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const revealIO = ('IntersectionObserver' in window && !REDUCED) ? new IntersectionObserver(es => {
+  es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); revealIO.unobserve(e.target); } });
+}, {threshold:.12, rootMargin:'0px 0px -6% 0px'}) : null;
+function armReveal(scope){
+  (scope || document).querySelectorAll('.reveal:not(.in)').forEach(el => {
+    if(revealIO) revealIO.observe(el); else el.classList.add('in');
+  });
+}
+const parallaxEls = new Set();
+function armParallax(){
+  parallaxEls.clear();
+  if(REDUCED) return;
+  document.querySelectorAll('.lead .imgbox img, .card .imgbox img').forEach(img => parallaxEls.add(img));
+}
+let ticking = false;
+function onScrollFrame(){
+  ticking = false;
+  const y = window.scrollY || 0;
+  document.querySelector('header')?.classList.toggle('scrolled', y > 70);
+  if(REDUCED) return;
+  const vh = window.innerHeight;
+  const strength = window.innerWidth <= 760 ? 0.045 : 0.09;
+  parallaxEls.forEach(img => {
+    const r = img.parentElement.getBoundingClientRect();
+    if(r.bottom < -80 || r.top > vh + 80) return;
+    const progress = (r.top + r.height/2 - vh/2) / vh; // -1..1 aprox
+    const shift = Math.max(-1, Math.min(1, progress)) * r.height * strength;
+    const zoom = img.closest('.card,.lead')?.matches(':hover') ? 1.045 : 1;
+    img.style.transform = `translateY(${shift.toFixed(1)}px) scale(${zoom})`;
+  });
+}
+window.addEventListener('scroll', () => { if(!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }, {passive:true});
+window.addEventListener('resize', () => { if(!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }, {passive:true});
+function renderTicker(){
+  const track = document.getElementById('tickerTrack'); if(!track || REDUCED) return;
+  const items = orderedIds.slice(0,8).map(id =>
+    `<a onclick="readArticle('${id}')">${esc(ARTICLES[id][currentLang].title)}</a>`).join('');
+  track.innerHTML = items + items; // duplicado p/ loop contínuo
+}
+const _renderGrid = renderGrid;
+renderGrid = function(){ _renderGrid(); armReveal(); armParallax(); requestAnimationFrame(onScrollFrame); };
+const _renderAll = renderAll;
+renderAll = function(){ _renderAll(); renderTicker(); armReveal(); armParallax(); requestAnimationFrame(onScrollFrame); };
+const _switchLang = switchLang;
+switchLang = function(lang){
+  const main = document.getElementById('main');
+  if(REDUCED || !main){ _switchLang(lang); return; }
+  main.classList.add('fading');
+  setTimeout(() => { _switchLang(lang); main.classList.remove('fading'); }, 180);
+};
 
 switchLang(currentLang);
 loadDynamicPosts().then(() => {
