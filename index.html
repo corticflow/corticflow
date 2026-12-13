@@ -12,10 +12,10 @@
 <meta property="og:title" content="CorticFlow — The Stream of AI & Tech Intelligence">
 <meta property="og:description" content="Inteligência em IA e tecnologia: semicondutores, modelos, infraestrutura e cibersegurança. PT/EN.">
 <meta property="og:url" content="https://corticflow.github.io/corticflow/">
-<meta property="og:image" content="https://corticflow.github.io/corticflow/logo.jpeg">
+<meta property="og:image" content="https://corticflow.github.io/corticflow/logo.svg">
 <meta name="twitter:card" content="summary_large_image">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6428908869375108" crossorigin="anonymous"></script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+<link rel="icon" type="image/svg+xml" href="logo.svg"><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -36,8 +36,8 @@ img{display:block;max-width:100%}
 /* header */
 header{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;gap:26px;padding:14px 0}
-.brand{font-family:"Space Grotesk",sans-serif;font-size:1.65rem;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
-.brand span{color:var(--accent)}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font-family:"Space Grotesk",sans-serif;font-size:1.65rem;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
+.brand span{color:var(--accent)}.brand img{width:44px;height:44px;border-radius:12px;flex:none;box-shadow:0 4px 18px rgba(124,58,237,.35)}header.scrolled .brand img{width:36px;height:36px}@media(max-width:640px){.brand img{width:36px;height:36px}}
 .brand small{display:block;font-family:Inter,sans-serif;font-size:.6rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-top:-3px}
 nav.main{display:flex;gap:20px;font-size:.9rem;font-weight:600;color:var(--muted);margin-left:8px}
 nav.main a:hover{color:var(--text)}
@@ -311,7 +311,7 @@ img,svg,video{max-width:100%}
 </div></div>
 
 <header><div class="wrap header-in">
-  <a class="brand" onclick="filterBy('all');window.scrollTo({top:0,behavior:'smooth'})">Cortic<span>Flow</span><small>AI &amp; Tech Intelligence</small></a>
+  <a class="brand" onclick="filterBy('all');window.scrollTo({top:0,behavior:'smooth'})"><img src="logo.svg" alt="CorticFlow"><span style="color:inherit">Cortic<span>Flow</span><small>AI &amp; Tech Intelligence</small></span></a>
   <nav class="main">
     <a onclick="filterBy('ai-models')" data-i18n="navModels">Modelos de IA</a>
     <a onclick="filterBy('semiconductors')" data-i18n="navSemi">Semicondutores</a>
@@ -361,7 +361,7 @@ img,svg,video{max-width:100%}
 
 <footer><div class="wrap">
   <div class="foot-grid">
-    <div><a class="brand">Cortic<span>Flow</span></a>
+    <div><a class="brand"><img src="logo.svg" alt="CorticFlow"><span style="color:inherit">Cortic<span>Flow</span></span></a>
       <p data-i18n="footDesc">Jornalismo técnico e inteligência estratégica sobre IA, semicondutores e a infraestrutura que move o futuro. Em português e inglês.</p></div>
     <div><h5 data-i18n="footSections">Seções</h5><ul>
       <li><a onclick="filterBy('ai-models')" data-i18n="navModels">Modelos de IA</a></li>
