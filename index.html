@@ -151,7 +151,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 34px;background:var(--sur
 @media(max-width:640px){.grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr}.btn-dispatch{display:none}.brand{font-size:1.4rem}.strip .hide-s{display:none}.mini{grid-template-columns:82px 1fr}.mini img{width:82px;height:64px}}
 
 /* ===== motion layer (parallax + reveal) ===== */
-:root{--ease:cubic-bezier(.22,1,.36,1);--ease-spring:cubic-bezier(.34,1.45,.64,1);--dur-hover:.55s}
+:root{--ease:cubic-bezier(.22,1,.36,1);--ease-spring:cubic-bezier(.22,1.25,.36,1);--dur-hover:1s}
 html{overflow-x:hidden}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 /* header encolhe ao rolar */
@@ -169,7 +169,7 @@ header.scrolled .brand small{opacity:0;max-height:0;margin:0}
 .lead .imgbox::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(5,5,12,.34));opacity:0;transition:opacity .6s var(--ease);pointer-events:none}
 .lead:hover .imgbox::after{opacity:1}
 /* reveal on scroll */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .85s var(--ease),transform .85s var(--ease);transition-delay:var(--d,0ms)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1.15s var(--ease),transform 1.15s var(--ease);transition-delay:var(--d,0ms)}
 .reveal.in{opacity:1;transform:none}
 /* hover rico */
 .card{transition:transform var(--dur-hover) var(--ease-spring)}
@@ -177,20 +177,20 @@ header.scrolled .brand small{opacity:0;max-height:0;margin:0}
 .card .imgbox{transition:box-shadow var(--dur-hover) var(--ease-spring)}
 .card:hover .imgbox{box-shadow:var(--shadow)}
 .card img,.lead img{transition:none}
-.card h3,.lead h1,.mini h4,.rank h4{background-image:linear-gradient(currentColor,currentColor);background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size var(--dur-hover) var(--ease-spring),color .35s}
+.card h3,.lead h1,.mini h4,.rank h4{background-image:linear-gradient(currentColor,currentColor);background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size var(--dur-hover) var(--ease-spring),color .5s}
 .card:hover h3,.lead:hover h1,.mini:hover h4,.rank:hover h4{background-size:100% 2px}
-.mini img{transition:transform .6s var(--ease-spring)}
+.mini img{transition:transform .8s var(--ease-spring)}
 .mini:hover img{transform:scale(1.06)}
-.mini,.rank{transition:transform .5s var(--ease-spring)}
+.mini,.rank{transition:transform .75s var(--ease-spring)}
 .mini:hover,.rank:hover{transform:translateX(4px)}
-.rank .n{transition:transform var(--dur-hover) var(--ease-spring),color .35s}
+.rank .n{transition:transform var(--dur-hover) var(--ease-spring),color .5s}
 .rank:hover .n{transform:scale(1.18) rotate(-4deg)}
-.pill,.btn,.btn-ghost,.icon-btn{transition:transform .45s var(--ease-spring),background .35s,color .35s,border-color .35s,filter .35s}
+.pill,.btn,.btn-ghost,.icon-btn{transition:transform .75s var(--ease-spring),background .5s,color .5s,border-color .5s,filter .5s}
 .pill:hover,.btn:hover,.btn-ghost:hover{transform:translateY(-2px)}
 .icon-btn:hover{transform:translateY(-2px) rotate(-6deg)}
-.card.reveal,.mini.reveal,.rank.reveal{transition:opacity .85s var(--ease),transform .85s var(--ease);transition-delay:var(--d,0ms)}
-.card.reveal.in{transition:opacity .4s var(--ease),transform var(--dur-hover) var(--ease-spring);transition-delay:0s}
-.mini.reveal.in,.rank.reveal.in{transition:opacity .4s var(--ease),transform .5s var(--ease-spring);transition-delay:0s}
+.card.reveal,.mini.reveal,.rank.reveal{transition:opacity 1.15s var(--ease),transform 1.15s var(--ease);transition-delay:var(--d,0ms)}
+.card.reveal.in{transition:opacity .6s var(--ease),transform var(--dur-hover) var(--ease-spring);transition-delay:0s}
+.mini.reveal.in,.rank.reveal.in{transition:opacity .6s var(--ease),transform .75s var(--ease-spring);transition-delay:0s}
 /* ticker sutil de manchetes */
 .ticker{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .ticker-track{display:inline-flex;gap:0;padding:9px 0;animation:ticker 46s linear infinite;will-change:transform}
@@ -624,8 +624,8 @@ function parallaxLoop(){
   let active = false;
   parallaxEls.forEach(img => {
     const s = parallaxState.get(img); if(!s) return;
-    s.shift += (s.tShift - s.shift) * 0.14;
-    s.zoom  += (s.tZoom  - s.zoom ) * 0.14;
+    s.shift += (s.tShift - s.shift) * 0.06;
+    s.zoom  += (s.tZoom  - s.zoom ) * 0.06;
     if(Math.abs(s.tShift - s.shift) > 0.05 || Math.abs(s.tZoom - s.zoom) > 0.0005) active = true;
     else { s.shift = s.tShift; s.zoom = s.tZoom; }
     img.style.transform = `translateY(${s.shift.toFixed(1)}px) scale(${s.zoom.toFixed(4)})`;
