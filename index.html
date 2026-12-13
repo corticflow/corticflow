@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 <title>CorticFlow — The Stream of AI & Tech Intelligence</title>
-<meta name="description" content="CorticFlow — inteligência em IA e tecnologia: semicondutores, modelos de linguagem, infraestrutura e cibersegurança, em português e inglês, atualizado automaticamente.">
+<meta name="description" content="CorticFlow — inteligência em IA e tecnologia: semicondutores, modelos de linguagem, infraestrutura e cibersegurança, em português e inglês.">
 <meta name="theme-color" content="#0b0b10">
 <link rel="canonical" href="https://corticflow.github.io/corticflow/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CorticFlow">
 <meta property="og:title" content="CorticFlow — The Stream of AI & Tech Intelligence">
-<meta property="og:description" content="Inteligência em IA e tecnologia: semicondutores, modelos, infraestrutura e cibersegurança. PT/EN, atualizado automaticamente.">
+<meta property="og:description" content="Inteligência em IA e tecnologia: semicondutores, modelos, infraestrutura e cibersegurança. PT/EN.">
 <meta property="og:url" content="https://corticflow.github.io/corticflow/">
 <meta property="og:image" content="https://corticflow.github.io/corticflow/logo.jpeg">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,8 +32,7 @@ img{display:block;max-width:100%}
 /* top strip */
 .strip{border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
 .strip .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
-.strip b{color:var(--accent2);font-weight:700}
-.strip .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent2);margin-right:6px;vertical-align:1px}
+.strip b{color:var(--text);font-weight:700}
 /* header */
 header{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;gap:26px;padding:14px 0}
@@ -154,7 +153,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 34px;background:var(--sur
 </head>
 <body>
 <div class="strip"><div class="wrap">
-  <span><span class="dot"></span><b id="strip-live">Atualização automática</b> <span class="hide-s" id="strip-sub">· IA, semicondutores e infraestrutura</span></span>
+  <span><b id="strip-date">IA, semicondutores e infraestrutura</b> <span class="hide-s" id="strip-sub">· Jornalismo técnico em português e inglês</span></span>
   <span id="clock">Brasília --:--:--</span>
 </div></div>
 
@@ -259,8 +258,8 @@ let visibleCount = 8;
 let orderedIds = [];
 
 const I18N = {
-  pt:{navModels:'Modelos de IA',navSemi:'Semicondutores',navInfra:'Infraestrutura',navSec:'Cibersegurança',navAbout:'Sobre',dispatch:'Despacho Semanal',kicker:'O fluxo da inteligência artificial, sem ruído',latest:'Últimas notícias',mostRead:'Mais lidas',newsTitle:'Despacho Semanal',newsDesc:'Aos domingos, a síntese do que importa em IA e tecnologia — direto no seu e-mail.',subscribe:'Assinar grátis',newsSmall:'Sem spam. Cancele respondendo a qualquer edição.',topics:'Temas',loadMore:'Carregar mais notícias',footDesc:'Jornalismo técnico e inteligência estratégica sobre IA, semicondutores e a infraestrutura que move o futuro. Em português e inglês.',footSections:'Seções',contact:'Contato',privacy:'Privacidade',terms:'Termos',rights:'Todos os direitos reservados.',madeIn:'Publicação independente · Rio de Janeiro, Brasil',byline:'Equipe Editorial CorticFlow',all:'Todas as notícias',empty:'Nenhuma notícia nesta seção ainda.',searchPh:'Buscar notícias…',source:'Fonte original',sourceText:'Esta matéria foi produzida a partir de fontes públicas. Leia a cobertura completa na fonte:',live:'Atualização automática',liveSub:'· IA, semicondutores e infraestrutura',readMore:'Ler matéria →'},
-  en:{navModels:'AI Models',navSemi:'Semiconductors',navInfra:'Infrastructure',navSec:'Cybersecurity',navAbout:'About',dispatch:'Weekly Dispatch',kicker:'The flow of artificial intelligence, without the noise',latest:'Latest news',mostRead:'Most read',newsTitle:'Weekly Dispatch',newsDesc:'Every Sunday, the synthesis of what matters in AI and tech — straight to your inbox.',subscribe:'Subscribe free',newsSmall:'No spam. Unsubscribe by replying to any edition.',topics:'Topics',loadMore:'Load more stories',footDesc:'Technical journalism and strategic intelligence on AI, semiconductors and the infrastructure moving the future. In Portuguese and English.',footSections:'Sections',contact:'Contact',privacy:'Privacy',terms:'Terms',rights:'All rights reserved.',madeIn:'Independent publication · Rio de Janeiro, Brazil',byline:'CorticFlow Editorial Team',all:'All news',empty:'No stories in this section yet.',searchPh:'Search stories…',source:'Original source',sourceText:'This story was produced from public sources. Read the full coverage at the source:',live:'Auto-updated',liveSub:'· AI, semiconductors & infrastructure',readMore:'Read story →'}
+  pt:{navModels:'Modelos de IA',navSemi:'Semicondutores',navInfra:'Infraestrutura',navSec:'Cibersegurança',navAbout:'Sobre',dispatch:'Despacho Semanal',kicker:'O fluxo da inteligência artificial, sem ruído',latest:'Últimas notícias',mostRead:'Mais lidas',newsTitle:'Despacho Semanal',newsDesc:'Aos domingos, a síntese do que importa em IA e tecnologia — direto no seu e-mail.',subscribe:'Assinar grátis',newsSmall:'Sem spam. Cancele respondendo a qualquer edição.',topics:'Temas',loadMore:'Carregar mais notícias',footDesc:'Jornalismo técnico e inteligência estratégica sobre IA, semicondutores e a infraestrutura que move o futuro. Em português e inglês.',footSections:'Seções',contact:'Contato',privacy:'Privacidade',terms:'Termos',rights:'Todos os direitos reservados.',madeIn:'Publicação independente · Rio de Janeiro, Brasil',byline:'Equipe Editorial CorticFlow',all:'Todas as notícias',empty:'Nenhuma notícia nesta seção ainda.',searchPh:'Buscar notícias…',source:'Fonte original',sourceText:'Esta matéria foi produzida a partir de fontes públicas. Leia a cobertura completa na fonte:',stripSub:'· Jornalismo técnico em português e inglês',readMore:'Ler matéria →'},
+  en:{navModels:'AI Models',navSemi:'Semiconductors',navInfra:'Infrastructure',navSec:'Cybersecurity',navAbout:'About',dispatch:'Weekly Dispatch',kicker:'The flow of artificial intelligence, without the noise',latest:'Latest news',mostRead:'Most read',newsTitle:'Weekly Dispatch',newsDesc:'Every Sunday, the synthesis of what matters in AI and tech — straight to your inbox.',subscribe:'Subscribe free',newsSmall:'No spam. Unsubscribe by replying to any edition.',topics:'Topics',loadMore:'Load more stories',footDesc:'Technical journalism and strategic intelligence on AI, semiconductors and the infrastructure moving the future. In Portuguese and English.',footSections:'Sections',contact:'Contact',privacy:'Privacy',terms:'Terms',rights:'All rights reserved.',madeIn:'Independent publication · Rio de Janeiro, Brazil',byline:'CorticFlow Editorial Team',all:'All news',empty:'No stories in this section yet.',searchPh:'Search stories…',source:'Original source',sourceText:'This story was produced from public sources. Read the full coverage at the source:',stripSub:'· Technical journalism in Portuguese and English',readMore:'Read story →'}
 };
 const CATS = [
   ['all', {pt:'Todas', en:'All'}],
@@ -271,7 +270,18 @@ const CATS = [
   ['physical-ai', {pt:'Physical AI', en:'Physical AI'}]
 ];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const imgSrc = a => (!a.img || a.img.includes('default-ai')) ? 'logo.jpeg' : a.img;
+const CAT_ART = {
+  'ai-models':['🧠','#2a1b5e','#7c5cff'], 'semiconductors':['💾','#0b2e3d','#00a8c8'],
+  'infrastructure':['🖥️','#10233f','#3d7bff'], 'security':['🛡️','#33102e','#c84bd8'],
+  'physical-ai':['🤖','#0d2f26','#00c2a8']
+};
+const fallbackSrc = cat => {
+  const [icon,c1,c2] = CAT_ART[cat] || CAT_ART['ai-models'];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="1280" height="720" fill="url(#g)"/><text x="640" y="400" font-size="190" text-anchor="middle">${icon}</text></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+};
+const hasImg = a => !!a.img && !a.img.includes('default-ai') && !a.img.endsWith('logo.jpeg');
+const imgSrc = a => hasImg(a) ? a.img : fallbackSrc(a.category);
 const dateOf = a => currentLang === 'pt' ? a.date_pt : a.date_en;
 const readOf = a => currentLang === 'pt' ? (a.read_time_pt || '5 min de leitura') : (a.read_time_en || '5 min read');
 
@@ -287,13 +297,13 @@ function renderHero(){
   if(!first) return;
   const a = ARTICLES[first], d = a[currentLang];
   document.getElementById('lead').innerHTML =
-    `<div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" onerror="this.src='logo.jpeg'"></div>
+    `<div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
      <span class="tag">${esc(d.tag)}</span><h1>${esc(d.title)}</h1><p>${esc(d.snip)}</p>
      <div class="meta"><b>${esc(I18N[currentLang].byline)}</b> · ${esc(dateOf(a))} · ${esc(readOf(a))}</div>`;
   document.getElementById('lead').onclick = () => readArticle(first);
   document.getElementById('heroSide').innerHTML = rest.slice(0,4).map(id => {
     const x = ARTICLES[id], y = x[currentLang];
-    return `<div class="mini" onclick="readArticle('${id}')"><img src="${esc(imgSrc(x))}" alt="" loading="lazy" onerror="this.src='logo.jpeg'">
+    return `<div class="mini" onclick="readArticle('${id}')"><img src="${esc(imgSrc(x))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${x.category}')">
       <div><span class="tag">${esc(y.tag)}</span><h4>${esc(y.title)}</h4><div class="meta">${esc(dateOf(x))}</div></div></div>`;
   }).join('');
   document.getElementById('mostRead').innerHTML = orderedIds.slice(0,5).map((id,i) => {
@@ -320,7 +330,7 @@ function renderGrid(){
   document.getElementById('grid').innerHTML = show.length ? show.map(id => {
     const a = ARTICLES[id], d = a[currentLang];
     return `<article class="card" onclick="readArticle('${id}')">
-      <div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" loading="lazy" onerror="this.src='logo.jpeg'"></div>
+      <div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
       <span class="tag">${esc(d.tag)}</span><h3>${esc(d.title)}</h3><p>${esc(d.snip)}</p>
       <div class="meta">${esc(dateOf(a))} · ${esc(readOf(a))}</div></article>`;
   }).join('') : `<div class="empty">${esc(t.empty)}</div>`;
@@ -340,7 +350,7 @@ function readArticle(id){
   document.getElementById('rStand').textContent = d.callout || d.snip || '';
   document.getElementById('rMeta').textContent = `${dateOf(a)} · ${readOf(a)}`;
   const img = document.getElementById('rImg');
-  img.src = imgSrc(a); img.onerror = () => { img.src = 'logo.jpeg'; };
+  img.src = imgSrc(a); img.onerror = () => { img.onerror = null; img.src = fallbackSrc(a.category); };
   document.getElementById('rCap').textContent = d.tag + ' · CorticFlow';
   document.getElementById('rBody').innerHTML = d.body || `<p>${esc(d.snip)}</p>`;
   const links = (d.links || []).filter(l => l.url && l.url !== '#');
@@ -401,6 +411,12 @@ function toggleTheme(){
   document.getElementById('themeBtn').textContent = theme === 'dark' ? '☀️' : '🌙';
 })();
 
+function renderStripDate(){
+  const el = document.getElementById('strip-date'); if(!el) return;
+  const s = new Date().toLocaleDateString(currentLang === 'pt' ? 'pt-BR' : 'en-US',
+    {timeZone:'America/Sao_Paulo', weekday:'long', day:'numeric', month:'long', year:'numeric'});
+  el.textContent = s.charAt(0).toUpperCase() + s.slice(1);
+}
 function switchLang(lang){
   currentLang = lang;
   localStorage.setItem('corticflow_lang', lang);
@@ -409,8 +425,8 @@ function switchLang(lang){
   document.getElementById('btn-en').classList.toggle('active', lang === 'en');
   const t = I18N[lang];
   document.querySelectorAll('[data-i18n]').forEach(el => { if(t[el.dataset.i18n]) el.textContent = t[el.dataset.i18n]; });
-  document.getElementById('strip-live').textContent = t.live;
-  document.getElementById('strip-sub').textContent = t.liveSub;
+  document.getElementById('strip-sub').textContent = t.stripSub;
+  renderStripDate();
   document.getElementById('searchInput').placeholder = t.searchPh;
   document.getElementById('nl-email').placeholder = lang === 'pt' ? 'seu.email@empresa.com' : 'your.email@company.com';
   renderAll();

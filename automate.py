@@ -77,30 +77,54 @@ def generate_ai_cover(api_key, image_prompt, output_path):
             and data["predictions"]
             and "bytesBase64Encoded" in data["predictions"][0]
         ):
-          with open(output_path, "wb") as f:
-            f.write(
-                base64.b64decode(data["predictions"][0]["bytesBase64Encoded"])
-            )
-          print(f"[Imagen] Capa gerada: {output_path}")
-          return True
+          raw = base64.b64decode(
+              data["predictions"][0]["bytesBase64Encoded"]
+          )
+          if len(raw) > 15000 and raw[:3] == b"\xff\xd8\xff":
+            with open(output_path, "wb") as f:
+              f.write(raw)
+            print(f"[Imagen] Capa gerada: {output_path} ({len(raw)} bytes)")
+            return True
+          print(f"[Imagen] Resposta sem imagem válida ({len(raw)} bytes)")
     except Exception as e:
       print(f"[Imagen] Falha: {e}")
 
-  try:
-    clean_p = re.sub(r"[^\w\s,.-]", "", image_prompt)[:180]
-    encoded = urllib.parse.quote(
-        f"Cinematic editorial photograph of {clean_p}, 16:9 aspect ratio,"
-        " dramatic atmospheric lighting, tech journalism cover, 8k, no text"
-    )
-    poll_url = f"https://image.pollinations.ai/prompt/{encoded}?width=1280&height=720&nologo=true&model=flux"
-    img_res = requests.get(poll_url, timeout=35)
-    if img_res.status_code == 200 and len(img_res.content) > 5000:
-      with open(output_path, "wb") as f:
-        f.write(img_res.content)
-      print(f"[Flux] Capa salva: {output_path}")
-      return True
-  except Exception as e:
-    print(f"[Flux] Erro na capa: {e}")
+  # Pollinations (flux): o acesso anônimo sofre rate-limit (HTTP 402/429),
+  # então tenta várias vezes com seed nova e espera crescente entre elas.
+  clean_p = re.sub(r"[^\w\s,.-]", "", image_prompt)[:180]
+  encoded = urllib.parse.quote(
+      f"Cinematic editorial photograph of {clean_p}, 16:9 aspect ratio,"
+      " dramatic atmospheric lighting, tech journalism cover, 8k, no text"
+  )
+  for attempt in range(4):
+    try:
+      seed = random.randint(1, 999999999)
+      poll_url = (
+          f"https://image.pollinations.ai/prompt/{encoded}"
+          f"?width=1280&height=720&nologo=true&model=flux&seed={seed}"
+      )
+      img_res = requests.get(
+          poll_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60
+      )
+      content = img_res.content or b""
+      is_image = (
+          img_res.headers.get("Content-Type", "").startswith("image/")
+          and len(content) > 15000
+          and content[:3] in (b"\xff\xd8\xff", b"\x89PN", b"RIF")
+      )
+      if img_res.status_code == 200 and is_image:
+        with open(output_path, "wb") as f:
+          f.write(content)
+        print(f"[Flux] Capa salva: {output_path} ({len(content)} bytes)")
+        return True
+      print(
+          f"[Flux] Tentativa {attempt + 1}/4 inválida: "
+          f"HTTP {img_res.status_code}, {len(content)} bytes"
+      )
+    except Exception as e:
+      print(f"[Flux] Tentativa {attempt + 1}/4 erro: {e}")
+    if attempt < 3:
+      time.sleep(15 * (attempt + 1))
 
   return False
 
@@ -219,6 +243,8 @@ def main():
     )
 
     has_img = generate_ai_cover(api_key, img_prompt, cover_file)
+    # Sem capa gerada: o site mostra gradiente+ícone da categoria
+    # (nunca a logo esticada) quando image == "logo.jpeg".
     final_img = cover_file if has_img else "logo.jpeg"
 
     new_posts.append({
