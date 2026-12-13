@@ -727,7 +727,7 @@
             </div>
             <div class="hud-right">
                 <button class="sfx-btn" id="sfx-toggle" onclick="toggleAudioSFX()">🔊 SFX: ON</button>
-                <span id="hud-time">UTC 18:30:00</span>
+                <span id="hud-time">Brasília --:--:--</span>
                 <span class="hud-ver" style="color: var(--cyan); font-weight: 700;">v3.8-DENSE</span>
             </div>
         </div>
@@ -1677,9 +1677,9 @@
         /* Real-Time UTC Clock in HUD */
         setInterval(() => {
             const now = new Date();
-            const utc = now.toUTCString().split(' ')[4];
+            const utc = now.toLocaleTimeString('pt-BR', { timeZone: 'America/Sao_Paulo', hour12: false });
             const el = document.getElementById('hud-time');
-            if (el) el.innerText = `UTC ${utc}`;
+            if (el) el.innerText = `Brasília ${utc}`;
         }, 1000);
     </script>
 </body>

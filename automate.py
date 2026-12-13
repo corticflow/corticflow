@@ -23,7 +23,7 @@ RSS_FEEDS = {
     "9to5Mac": "https://9to5mac.com/feed/",
 }
 
-POSTS_PER_RUN = 3  # 3 por hora (6h-22h) ≈ 45 a 50 matérias/notas por dia
+POSTS_PER_RUN = 6  # GitHub pula/atrasa schedules: 6 por execução compensa e mantém o feed fresco
 MAX_ARCHIVE = 150
 
 
