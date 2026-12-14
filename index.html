@@ -321,6 +321,60 @@ nav.main a:hover{background:rgba(124,92,255,.18);color:var(--text);transform:tra
 .ranking-teaser h2{margin:0;font-family:'Space Grotesk',sans-serif}
 .ranking-teaser p{margin:.3em 0 0;color:var(--muted)}
 .ranking-teaser a{margin-left:auto;font-weight:700;color:var(--text);text-decoration:none;border:1px solid var(--line);padding:11px 18px;border-radius:999px;background:rgba(255,255,255,.06)}
+
+/* ===== mobile header compacto + rolagem suave/elastica 2026-12-14 ===== */
+/* causa da logo cortada: .header-in{padding:14px 0} zerava o respiro lateral do .wrap */
+.header-in{padding-left:22px;padding-right:22px}
+header.scrolled .header-in{padding-left:22px;padding-right:22px}
+.brand img{transition:width .7s cubic-bezier(.34,1.4,.64,1),height .7s cubic-bezier(.34,1.4,.64,1),transform 1s cubic-bezier(.34,1.56,.64,1)}
+.header-in{transition:padding .7s cubic-bezier(.34,1.3,.64,1)}
+.brand{transition:font-size .7s cubic-bezier(.34,1.3,.64,1)}
+html{scroll-padding-top:84px;-webkit-tap-highlight-color:transparent}
+body{overscroll-behavior-y:auto}
+a,button,.card,.mini,.rank,.lead{touch-action:manipulation}
+/* reveal mais cedo, lento e levemente elastico (passa e assenta) */
+.reveal{transform:translateY(30px) scale(.988);transition:opacity 1.25s cubic-bezier(.22,1,.36,1),transform 1.25s cubic-bezier(.22,1.18,.36,1)}
+.card.reveal,.mini.reveal,.rank.reveal{transition:opacity 1.25s cubic-bezier(.22,1,.36,1),transform 1.25s cubic-bezier(.22,1.18,.36,1)}
+.card.reveal.in{transition:opacity .7s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.34,1.4,.64,1)}
+.mini.reveal.in,.rank.reveal.in{transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.34,1.4,.64,1)}
+@media(max-width:640px){
+  .wrap{padding-left:16px;padding-right:16px}
+  /* data + relogio: uma linha discreta */
+  .strip{font-size:.7rem}
+  .strip .wrap{flex-wrap:nowrap;align-items:center;gap:10px;padding-top:6px;padding-bottom:6px}
+  .strip .wrap>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #strip-date{font-weight:600}
+  #clock{flex:none;font-size:.7rem;opacity:.92}
+  /* header: logo inteira com respiro, controles proporcionais */
+  .header-in{gap:8px;padding:10px 16px}
+  header.scrolled .header-in{padding:7px 16px}
+  .brand{gap:8px;font-size:1.3rem;flex:none}
+  header.scrolled .brand{font-size:1.2rem}
+  .brand img,header.scrolled .brand img{width:38px;height:38px;border-radius:11px}
+  header.scrolled .brand img{width:34px;height:34px}
+  .brand small{display:none}
+  .actions{gap:7px;margin-left:auto}
+  .icon-btn{width:36px;height:36px;font-size:.9rem;flex:none}
+  .lang{flex:none}
+  .lang button{padding:8px 10px;font-size:.78rem;line-height:1}
+  .ticker-track{padding:7px 0;animation-duration:75s}
+  .ticker a{font-size:.76rem;padding:0 16px}
+  .hero{padding-top:22px}
+  .lead h1{font-size:clamp(1.85rem,8.4vw,2.4rem)}
+  /* rolagem leve: menos blur composto durante o scroll = sem engasgo */
+  .card,.hero-side,.side .rankwrap{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.055)}
+  html[data-theme="light"] .card,html[data-theme="light"] .hero-side{background:rgba(255,255,255,.78)}
+  header{-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
+  .reveal{transform:translateY(24px) scale(.99)}
+}
+@media(max-width:380px){
+  .brand{font-size:1.18rem}
+  .brand img{width:34px;height:34px}
+  .icon-btn{width:33px;height:33px}
+  .lang button{padding:7px 8px}
+  .actions{gap:5px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -589,10 +643,15 @@ function toggleTheme(){
 
 function renderStripDate(){
   const el = document.getElementById('strip-date'); if(!el) return;
+  const compact = window.innerWidth <= 640;
   const s = new Date().toLocaleDateString(currentLang === 'pt' ? 'pt-BR' : 'en-US',
-    {timeZone:'America/Sao_Paulo', weekday:'long', day:'numeric', month:'long', year:'numeric'});
+    compact
+      ? {timeZone:'America/Sao_Paulo', weekday:'short', day:'numeric', month:'short'}
+      : {timeZone:'America/Sao_Paulo', weekday:'long', day:'numeric', month:'long', year:'numeric'});
   el.textContent = s.charAt(0).toUpperCase() + s.slice(1);
 }
+let _stripResizeT = null;
+window.addEventListener('resize', () => { clearTimeout(_stripResizeT); _stripResizeT = setTimeout(renderStripDate, 200); }, {passive:true});
 function switchLang(lang){
   currentLang = lang;
   localStorage.setItem('corticflow_lang', lang);
@@ -657,16 +716,23 @@ async function loadDynamicPosts(){
   }catch(err){ console.log('Catálogo embutido em uso:', err); }
 }
 
-setInterval(() => {
-  const now = new Date().toLocaleTimeString('pt-BR', {timeZone:'America/Sao_Paulo', hour12:false});
-  document.getElementById('clock').textContent = 'Brasília ' + now;
-}, 1000);
+function tickClock(){
+  const compact = window.innerWidth <= 640;
+  const now = new Date().toLocaleTimeString('pt-BR',
+    compact
+      ? {timeZone:'America/Sao_Paulo', hour12:false, hour:'2-digit', minute:'2-digit'}
+      : {timeZone:'America/Sao_Paulo', hour12:false});
+  const el = document.getElementById('clock');
+  if(el) el.textContent = 'Brasília ' + now;
+}
+tickClock();
+setInterval(tickClock, 1000);
 
 /* ===== motion: parallax, reveal, header, ticker ===== */
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const revealIO = ('IntersectionObserver' in window && !REDUCED) ? new IntersectionObserver(es => {
   es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); revealIO.unobserve(e.target); } });
-}, {threshold:.12, rootMargin:'0px 0px -6% 0px'}) : null;
+}, {threshold:.04, rootMargin:'0px 0px 14% 0px'}) : null;
 function armReveal(scope){
   (scope || document).querySelectorAll('.reveal:not(.in)').forEach(el => {
     if(revealIO) revealIO.observe(el); else el.classList.add('in');
@@ -685,8 +751,9 @@ function parallaxLoop(){
   let active = false;
   parallaxEls.forEach(img => {
     const s = parallaxState.get(img); if(!s) return;
-    s.shift += (s.tShift - s.shift) * 0.06;
-    s.zoom  += (s.tZoom  - s.zoom ) * 0.06;
+    const k = window.innerWidth <= 760 ? 0.11 : 0.06;
+    s.shift += (s.tShift - s.shift) * k;
+    s.zoom  += (s.tZoom  - s.zoom ) * k;
     if(Math.abs(s.tShift - s.shift) > 0.05 || Math.abs(s.tZoom - s.zoom) > 0.0005) active = true;
     else { s.shift = s.tShift; s.zoom = s.tZoom; }
     img.style.transform = `translateY(${s.shift.toFixed(1)}px) scale(${s.zoom.toFixed(4)})`;
@@ -700,7 +767,7 @@ function onScrollFrame(){
   document.querySelector('header')?.classList.toggle('scrolled', y > 70);
   if(REDUCED) return;
   const vh = window.innerHeight;
-  const strength = window.innerWidth <= 760 ? 0.045 : 0.09;
+  const strength = window.innerWidth <= 760 ? 0.022 : 0.09;
   parallaxEls.forEach(img => {
     const r = img.parentElement.getBoundingClientRect();
     if(r.bottom < -80 || r.top > vh + 80) return;
