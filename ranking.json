@@ -8,7 +8,9 @@
       "organizacao": "OpenAI",
       "resumo": "Triagem autônoma de vulnerabilidades em escala — 146 falhas expostas no Firefox na cobertura da semana.",
       "materia": "./#materia-1797226048",
-      "fonte_oficial": "https://openai.com"
+      "fonte_oficial": "https://openai.com",
+      "capa": "covers/1797226048-ai.svg",
+      "logo": "openai"
     },
     {
       "posicao": 2,
@@ -16,7 +18,9 @@
       "organizacao": "Google DeepMind",
       "resumo": "Proveniência digital: marcas d'água neurais SynthID unificadas ao padrão C2PA.",
       "materia": "./#materia-1797123327",
-      "fonte_oficial": "https://deepmind.google"
+      "fonte_oficial": "https://deepmind.google",
+      "capa": "covers/1797123327-ai.svg",
+      "logo": "google-deepmind"
     },
     {
       "posicao": 3,
@@ -24,7 +28,9 @@
       "organizacao": "Google",
       "resumo": "Voz virando interface visual dinâmica em tempo real — a fusão multimodal chegou à busca.",
       "materia": "./#materia-1797171070",
-      "fonte_oficial": "https://blog.google"
+      "fonte_oficial": "https://blog.google",
+      "capa": "covers/1797171070-ai.svg",
+      "logo": "google"
     },
     {
       "posicao": 4,
@@ -32,7 +38,9 @@
       "organizacao": "OpenAI",
       "resumo": "Protocolos de OpSec e isolamento de dados para quem defende direitos humanos.",
       "materia": "./#materia-1797123329",
-      "fonte_oficial": "https://openai.com"
+      "fonte_oficial": "https://openai.com",
+      "capa": "covers/1797123329-ai.svg",
+      "logo": "openai"
     },
     {
       "posicao": 5,
@@ -40,7 +48,9 @@
       "organizacao": "Google DeepMind",
       "resumo": "Parceria com o setor agrícola levando modelos de fronteira para blindar safras.",
       "materia": "./#materia-1797084587",
-      "fonte_oficial": "https://deepmind.google"
+      "fonte_oficial": "https://deepmind.google",
+      "capa": "covers/1797084587-ai.svg",
+      "logo": "google-deepmind"
     }
   ]
 }
