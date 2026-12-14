@@ -10,7 +10,8 @@
       "materia": "./#materia-1797226048",
       "fonte_oficial": "https://openai.com",
       "capa": "covers/1797226048-ai.svg",
-      "logo": "openai"
+      "logo": "openai",
+      "site_oficial": "https://openai.com"
     },
     {
       "posicao": 2,
@@ -20,7 +21,8 @@
       "materia": "./#materia-1797123327",
       "fonte_oficial": "https://deepmind.google",
       "capa": "covers/1797123327-ai.svg",
-      "logo": "google-deepmind"
+      "logo": "google-deepmind",
+      "site_oficial": "https://deepmind.google"
     },
     {
       "posicao": 3,
@@ -30,7 +32,8 @@
       "materia": "./#materia-1797171070",
       "fonte_oficial": "https://blog.google",
       "capa": "covers/1797171070-ai.svg",
-      "logo": "google"
+      "logo": "google",
+      "site_oficial": "https://www.google.com"
     },
     {
       "posicao": 4,
@@ -40,7 +43,8 @@
       "materia": "./#materia-1797123329",
       "fonte_oficial": "https://openai.com",
       "capa": "covers/1797123329-ai.svg",
-      "logo": "openai"
+      "logo": "openai",
+      "site_oficial": "https://openai.com"
     },
     {
       "posicao": 5,
@@ -50,7 +54,8 @@
       "materia": "./#materia-1797084587",
       "fonte_oficial": "https://deepmind.google",
       "capa": "covers/1797084587-ai.svg",
-      "logo": "google-deepmind"
+      "logo": "google-deepmind",
+      "site_oficial": "https://deepmind.google"
     }
   ]
 }
