@@ -53,3 +53,6 @@ O **CorticFlow** é um portal internacional de notícias e plataforma educativa 
 4. Google Search Console: adicione a propriedade do domínio e envie `sitemap.xml`.
 5. AdSense: adicione o site no painel, confirme o `ads.txt` (já publicado) e aguarde a aprovação. O script do AdSense já está no site; anúncios só aparecem após aprovação.
 6. Newsletter: inscrições chegam em corticflow@gmail.com via FormSubmit — na primeira inscrição, clique no e-mail de ativação que o serviço envia.
+
+## Regra de capas (14/12/2026)
+Matéria só é publicada com capa fotorealista contextual de qualidade, sem texto, logos ou marca d'água. Geradores gratuitos fracos (ex.: Pollinations) e placeholders são proibidos. Se a geração de imagem de qualidade (Imagen) falhar após as tentativas, a automação segura a matéria — ela não sobe — e tenta outra pauta na mesma rodada.

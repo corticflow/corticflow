@@ -29,6 +29,10 @@ RSS_FEEDS = {
     "ArXiv IA": "https://rss.arxiv.org/rss/cs.AI",
 }
 
+# REGRA DO RAPHAEL (14/12/2026): matéria só sobe com capa fotorealista
+# contextual de qualidade, sem marca d'água. NUNCA usar gerador gratuito
+# fraco (Pollinations) nem placeholder/logo. Se a geração boa (Imagen)
+# falhar, a matéria é SEGURADA (não publica) e tenta-se outra pauta.
 POSTS_PER_RUN = 6  # GitHub pula/atrasa schedules: 6 por execução compensa e mantém o feed fresco
 MAX_ARCHIVE = 150
 
@@ -53,7 +57,9 @@ def load_existing_posts():
 def generate_ai_cover(api_key, image_prompt, output_path):
   os.makedirs(os.path.dirname(output_path), exist_ok=True)
 
-  if api_key:
+  for attempt in range(3):
+    if not api_key:
+      break
     try:
       url = f"https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key={api_key}"
       payload = {
@@ -61,7 +67,7 @@ def generate_ai_cover(api_key, image_prompt, output_path):
               "prompt": (
                   f"{image_prompt}, 16:9 panoramic view, cinematic editorial"
                   " photography, 8k resolution, photorealistic technology,"
-                  " dark slate aesthetic, no text"
+                  " dark slate aesthetic, no text, no logos, no watermark"
               )
           }],
           "parameters": {
@@ -93,45 +99,13 @@ def generate_ai_cover(api_key, image_prompt, output_path):
             return True
           print(f"[Imagen] Resposta sem imagem válida ({len(raw)} bytes)")
     except Exception as e:
-      print(f"[Imagen] Falha: {e}")
+      print(f"[Imagen] Falha tentativa {attempt + 1}/3: {e}")
+    if attempt < 2:
+      time.sleep(10 * (attempt + 1))
 
-  # Pollinations (flux): o acesso anônimo sofre rate-limit (HTTP 402/429),
-  # então tenta várias vezes com seed nova e espera crescente entre elas.
-  clean_p = re.sub(r"[^\w\s,.-]", "", image_prompt)[:180]
-  encoded = urllib.parse.quote(
-      f"Cinematic editorial photograph of {clean_p}, 16:9 aspect ratio,"
-      " dramatic atmospheric lighting, tech journalism cover, 8k, no text"
-  )
-  for attempt in range(4):
-    try:
-      seed = random.randint(1, 999999999)
-      poll_url = (
-          f"https://image.pollinations.ai/prompt/{encoded}"
-          f"?width=1280&height=720&nologo=true&model=flux&seed={seed}"
-      )
-      img_res = requests.get(
-          poll_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60
-      )
-      content = img_res.content or b""
-      is_image = (
-          img_res.headers.get("Content-Type", "").startswith("image/")
-          and len(content) > 15000
-          and content[:3] in (b"\xff\xd8\xff", b"\x89PN", b"RIF")
-      )
-      if img_res.status_code == 200 and is_image:
-        with open(output_path, "wb") as f:
-          f.write(content)
-        print(f"[Flux] Capa salva: {output_path} ({len(content)} bytes)")
-        return True
-      print(
-          f"[Flux] Tentativa {attempt + 1}/4 inválida: "
-          f"HTTP {img_res.status_code}, {len(content)} bytes"
-      )
-    except Exception as e:
-      print(f"[Flux] Tentativa {attempt + 1}/4 erro: {e}")
-    if attempt < 3:
-      time.sleep(15 * (attempt + 1))
-
+  # Sem fallback gratuito: Pollinations/placeholder estão proibidos
+  # (regra 14/12/2026). Sem capa boa, retorna False e a matéria é segurada.
+  print("[Capa] Imagen indisponível/falhou — matéria segurada, sem publicar.")
   return False
 
 
@@ -221,7 +195,7 @@ def main():
     return
 
   random.shuffle(candidates)
-  selected = candidates[:POSTS_PER_RUN]
+  selected = candidates[:POSTS_PER_RUN * 3]  # margem: pautas seguradas sem capa boa são puladas
 
   now_utc = datetime.now(timezone.utc)
   date_pt_str = now_utc.strftime("%d/%m/%Y • %H:%M UTC")
@@ -230,10 +204,12 @@ def main():
 
   new_posts = []
   for i, (source, entry) in enumerate(selected):
+    if len(new_posts) >= POSTS_PER_RUN:
+      break
     title = entry.get("title", "Tecnologia de Fronteira")
     summary = entry.get("summary", entry.get("description", ""))
     link = entry.get("link", "")
-    is_quick_note = i == POSTS_PER_RUN - 1  # Alterna análises densas e nota rápida
+    is_quick_note = len(new_posts) == POSTS_PER_RUN - 1  # última da rodada: nota rápida
 
     print(f"[{i+1}/{len(selected)}] Reescrevendo: {title[:45]}...")
     post_data = generate_bilingual_post(
@@ -249,12 +225,15 @@ def main():
     )
 
     has_img = generate_ai_cover(api_key, img_prompt, cover_file)
-    # Sem capa gerada: o site mostra gradiente+ícone da categoria
-    # (nunca a logo esticada) quando image == "logo.jpeg".
-    final_img = cover_file if has_img else "logo.jpeg"
+    if not has_img:
+      # REGRA 14/12/2026: sem capa boa, NÃO publica (nem Pollinations,
+      # nem placeholder). A pauta fica para uma próxima rodada.
+      print(f"[Segurada] Sem capa de qualidade, não publicada: {title[:60]}")
+      continue
+    final_img = cover_file
 
     new_posts.append({
-        "id": timestamp_id + i,
+        "id": timestamp_id + len(new_posts),
         "type": "note" if is_quick_note else "article",
         "source": source,
         "link": link,
