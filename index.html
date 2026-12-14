@@ -302,6 +302,25 @@ img,svg,video{max-width:100%}
   .search-sheet{width:calc(100% - 24px);margin-top:6vh}
   .lead h1,.reader h1,.card h3,.mini h4,.rank h4{overflow-wrap:break-word}
 }
+
+/* header distintivo 2026-12-14 */
+.strip{background:linear-gradient(90deg,rgba(124,92,255,.16),rgba(0,194,168,.10),transparent)}
+#clock{font-variant-numeric:tabular-nums;color:var(--accent2);font-weight:700}
+header{background:linear-gradient(180deg,var(--header),rgba(11,11,16,.72));backdrop-filter:blur(20px) saturate(1.5);box-shadow:0 1px 0 rgba(255,255,255,.06),0 18px 44px rgba(0,0,0,.28)}
+header::after{content:"";display:block;height:2px;background:linear-gradient(90deg,transparent,var(--accent),var(--accent2),transparent);opacity:.85}
+.brand img{border-radius:14px;outline:1px solid rgba(255,255,255,.18);transition:transform 1s cubic-bezier(.34,1.56,.64,1)}
+.brand:hover img{transform:rotate(-6deg) scale(1.08)}
+.brand span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav.main{gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:5px;backdrop-filter:blur(12px)}
+nav.main a{padding:7px 13px;border-radius:999px;transition:all 1s cubic-bezier(.34,1.56,.64,1);white-space:nowrap}
+nav.main a:hover{background:rgba(124,92,255,.18);color:var(--text);transform:translateY(-2px)}
+.ticker{background:linear-gradient(90deg,rgba(124,92,255,.10),transparent 40%,rgba(0,194,168,.08))}
+@media(max-width:900px){nav.main{display:none}}
+.ranking-teaser{margin:34px 0;padding:28px;border-radius:26px;border:1px solid var(--line);background:linear-gradient(120deg,rgba(124,92,255,.16),rgba(0,194,168,.08));backdrop-filter:blur(14px);display:flex;gap:20px;align-items:center;flex-wrap:wrap;transition:transform 1s cubic-bezier(.34,1.56,.64,1)}
+.ranking-teaser:hover{transform:translateY(-4px)}
+.ranking-teaser h2{margin:0;font-family:'Space Grotesk',sans-serif}
+.ranking-teaser p{margin:.3em 0 0;color:var(--muted)}
+.ranking-teaser a{margin-left:auto;font-weight:700;color:var(--text);text-decoration:none;border:1px solid var(--line);padding:11px 18px;border-radius:999px;background:rgba(255,255,255,.06)}
 </style>
 </head>
 <body>
@@ -317,6 +336,7 @@ img,svg,video{max-width:100%}
     <a onclick="filterBy('semiconductors')" data-i18n="navSemi">Semicondutores</a>
     <a onclick="filterBy('infrastructure')" data-i18n="navInfra">Infraestrutura</a>
     <a onclick="filterBy('security')" data-i18n="navSec">Cibersegurança</a>
+    <a href="ranking.html">Ranking de IAs</a>
     <a href="about.html" data-i18n="navAbout">Sobre</a>
   </nav>
   <div class="actions">
@@ -337,6 +357,7 @@ img,svg,video{max-width:100%}
     </div>
   </section>
 
+  <section class="ranking-teaser"><div><h2>🏆 Ranking de IAs da semana</h2><p>As inteligências que mais moveram a cobertura — com matéria e fonte oficial de cada uma.</p></div><a href="ranking.html">Ver ranking →</a></section>
   <div class="filters" id="filters"></div>
 
   <div class="layout">
