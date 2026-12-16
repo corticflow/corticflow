@@ -56,3 +56,6 @@ O **CorticFlow** é um portal internacional de notícias e plataforma educativa 
 
 ## Regra de capas (14/12/2026)
 Matéria só é publicada com capa fotorealista contextual de qualidade, sem texto, logos ou marca d'água. Geradores gratuitos fracos (ex.: Pollinations) e placeholders são proibidos. Se a geração de imagem de qualidade (Imagen) falhar após as tentativas, a automação segura a matéria — ela não sobe — e tenta outra pauta na mesma rodada.
+
+## Seção Games & Tecnologia (16/12/2026)
+Categoria `games` no site (menu/filtros/rodapé) com ângulo tecnológico — IA de NPCs, hardware, plataformas, indústria, patches e segurança — e hub permanente `gta-vi.html` ("GTA VI: tudo que sabemos"), separando confirmado de rumor. Fontes RSS de games validadas na automação: Eurogamer, PC Gamer, GamesIndustry.biz, IGN e Game Developer, filtradas por palavras-chave tecnológicas e com teto de 1 matéria de games por execução (`MAX_GAMES_PER_RUN`), para não diluir a identidade principal. Capas de games são ilustrações geradas por IA, nunca screenshots oficiais.

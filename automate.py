@@ -29,6 +29,28 @@ RSS_FEEDS = {
     "ArXiv IA": "https://rss.arxiv.org/rss/cs.AI",
 }
 
+# Games & Tecnologia (16/12/2026): fontes validadas por HTTP/parse.
+# Ângulo editorial tecnológico (IA, hardware, plataformas, indústria,
+# patches, segurança, nuvem, PC) — nunca review/detonado/spoiler.
+# Limite: no máximo MAX_GAMES_PER_RUN matéria de games por execução,
+# para não diluir a identidade principal (IA/semicondutores/infra).
+GAME_RSS_FEEDS = {
+    "Eurogamer": "https://www.eurogamer.net/feed",
+    "PC Gamer": "https://www.pcgamer.com/rss/",
+    "GamesIndustry.biz": "https://www.gamesindustry.biz/feed",
+    "IGN": "https://feeds.feedburner.com/ign/all",
+    "Game Developer": "https://www.gamedeveloper.com/rss.xml",
+}
+MAX_GAMES_PER_RUN = 1
+GAME_TECH_KEYWORDS = (
+    "ai", "artificial intelligence", "npc", "hardware", "gpu", "cpu",
+    "ps5", "playstation", "xbox", "pc", "steam", "cloud", "engine",
+    "patch", "update", "performance", "fps", "ray tracing", "dlss",
+    "sales", "revenue", "studio", "layoff", "acquisition", "security",
+    "ban", "cheat", "mod", "server", "online", "platform", "chip",
+    "nvidia", "amd", "intel", "rockstar", "take-two", "gta",
+)
+
 # REGRA DO RAPHAEL (14/12/2026): matéria só sobe com capa fotorealista
 # contextual de qualidade, sem marca d'água. NUNCA usar gerador gratuito
 # fraco (Pollinations) nem placeholder/logo. Se a geração boa (Imagen)
@@ -124,6 +146,7 @@ def generate_bilingual_post(
 
   prompt = f"""
 Atue como Editor-Chefe Sênior da publicação internacional CorticFlow (especializada em IA, semicondutores, infraestrutura e tecnologia).
+Se a pauta for de games, a categoria é "games" e o ângulo é tecnológico (IA de NPCs, motor gráfico, hardware, plataformas, indústria, patches, segurança): nada de review, detonado ou spoiler, e a imagem é ilustrativa, nunca parecendo screenshot oficial nem usando logos/personagens de franquias.
 Reescreva esta pauta 100% DO ZERO com voz editorial própria e autoral, sem copiar frases ou estruturas dos portais originais.
 {style_instruction}
 
@@ -136,7 +159,7 @@ Resumo: {original_summary}
 
 Retorne ESTRITAMENTE um objeto JSON válido (sem markdown):
 {{
-  "category": "semiconductors | ai-models | infrastructure | security | physical-ai",
+  "category": "semiconductors | ai-models | infrastructure | security | physical-ai | games",
   "tag_pt": "Nome da Categoria em Português",
   "tag_en": "Category Name in English",
   "title_pt": "Título jornalístico autoral de impacto em Português",
@@ -186,16 +209,33 @@ def main():
       for entry in feed.entries[:4]:
         link = entry.get("link", "")
         if link and link not in existing_links:
-          candidates.append((source_name, entry))
+          candidates.append((source_name, entry, False))
     except Exception as e:
       print(f"Feed {source_name}: {e}")
+
+  game_candidates = []
+  for source_name, url in GAME_RSS_FEEDS.items():
+    try:
+      feed = feedparser.parse(url)
+      for entry in feed.entries[:6]:
+        link = entry.get("link", "")
+        text = (entry.get("title", "") + " " +
+                entry.get("summary", entry.get("description", ""))).lower()
+        if (link and link not in existing_links
+                and any(k in text for k in GAME_TECH_KEYWORDS)):
+          game_candidates.append((source_name, entry, True))
+    except Exception as e:
+      print(f"Feed games {source_name}: {e}")
 
   if not candidates:
     print("Nenhuma pauta inédita encontrada nesta rodada.")
     return
 
   random.shuffle(candidates)
+  random.shuffle(game_candidates)
   selected = candidates[:POSTS_PER_RUN * 3]  # margem: pautas seguradas sem capa boa são puladas
+  # Games entra com teto: até MAX_GAMES_PER_RUN pauta(s) na fila da rodada
+  selected = game_candidates[:MAX_GAMES_PER_RUN] + selected
 
   now_utc = datetime.now(timezone.utc)
   date_pt_str = now_utc.strftime("%d/%m/%Y • %H:%M UTC")
@@ -203,7 +243,10 @@ def main():
   timestamp_id = int(now_utc.timestamp())
 
   new_posts = []
-  for i, (source, entry) in enumerate(selected):
+  games_published = 0
+  for i, (source, entry, is_game) in enumerate(selected):
+    if is_game and games_published >= MAX_GAMES_PER_RUN:
+      continue
     if len(new_posts) >= POSTS_PER_RUN:
       break
     title = entry.get("title", "Tecnologia de Fronteira")
@@ -231,6 +274,9 @@ def main():
       print(f"[Segurada] Sem capa de qualidade, não publicada: {title[:60]}")
       continue
     final_img = cover_file
+    if is_game:
+      games_published += 1
+      post_data["category"] = "games"
 
     new_posts.append({
         "id": timestamp_id + len(new_posts),
@@ -263,7 +309,8 @@ def main():
 def write_sitemap(posts):
   base = os.environ.get("SITE_URL", "https://corticflow.github.io/corticflow").rstrip("/")
   today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-  urls = [("/", "daily", "1.0"), ("/about.html", "monthly", "0.6"),
+  urls = [("/", "daily", "1.0"), ("/gta-vi.html", "daily", "0.9"),
+          ("/ranking.html", "weekly", "0.8"), ("/about.html", "monthly", "0.6"),
           ("/contact.html", "monthly", "0.6"), ("/privacy.html", "monthly", "0.5"),
           ("/terms.html", "monthly", "0.5")]
   lines = ['<?xml version="1.0" encoding="UTF-8"?>',
