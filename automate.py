@@ -76,59 +76,75 @@ def load_existing_posts():
   return []
 
 
-def generate_ai_cover(api_key, image_prompt, output_path):
-  os.makedirs(os.path.dirname(output_path), exist_ok=True)
+# Capa: Nano Banana 3 via generateContent (17/12/2026).
+# O modelo anterior (imagen-3.0-generate-002) foi DESLIGADO na Gemini API
+# e modelos de imagem na API nao tem quota gratuita: exigem projeto com
+# billing/prepay ativo. Sem billing, a chamada retorna 403/429 e a materia
+# e segurada pela regra de capa do Raphael.
+IMAGE_MODEL = "gemini-nano-banana-3"
 
-  for attempt in range(3):
-    if not api_key:
-      break
+
+def generate_ai_cover(api_key, image_prompt, output_path):
+  """Retorna o caminho final da capa ou None se nao conseguiu gerar."""
+  os.makedirs(os.path.dirname(output_path), exist_ok=True)
+  if not api_key:
+    return None
+  prompt = (
+      f"{image_prompt}, 16:9 panoramic view, cinematic editorial"
+      " photography, photorealistic, dramatic atmospheric lighting,"
+      " no text, no logos, no watermark"
+  )
+  for attempt in range(2):
     try:
-      url = f"https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key={api_key}"
+      url = (
+          "https://generativelanguage.googleapis.com/v1beta/models/"
+          f"{IMAGE_MODEL}:generateContent"
+      )
       payload = {
-          "instances": [{
-              "prompt": (
-                  f"{image_prompt}, 16:9 panoramic view, cinematic editorial"
-                  " photography, 8k resolution, photorealistic technology,"
-                  " dark slate aesthetic, no text, no logos, no watermark"
-              )
-          }],
-          "parameters": {
-              "sampleCount": 1,
-              "aspectRatio": "16:9",
-              "outputOptions": {"mimeType": "image/jpeg"},
+          "contents": [{"parts": [{"text": prompt}]}],
+          "generationConfig": {
+              "responseModalities": ["IMAGE"],
+              "imageConfig": {"aspectRatio": "16:9", "imageSize": "1K"},
           },
       }
       res = requests.post(
           url,
-          headers={"Content-Type": "application/json"},
+          headers={"Content-Type": "application/json",
+                   "x-goog-api-key": api_key},
           json=payload,
-          timeout=30,
+          timeout=90,
       )
-      if res.status_code == 200:
-        data = res.json()
-        if (
-            "predictions" in data
-            and data["predictions"]
-            and "bytesBase64Encoded" in data["predictions"][0]
-        ):
-          raw = base64.b64decode(
-              data["predictions"][0]["bytesBase64Encoded"]
-          )
-          if len(raw) > 15000 and raw[:3] == b"\xff\xd8\xff":
-            with open(output_path, "wb") as f:
-              f.write(raw)
-            print(f"[Imagen] Capa gerada: {output_path} ({len(raw)} bytes)")
-            return True
-          print(f"[Imagen] Resposta sem imagem válida ({len(raw)} bytes)")
+      if res.status_code != 200:
+        # Loga o erro real (antes era silencioso): 403/429 aqui costuma ser
+        # billing/prepay nao ativado no projeto da chave.
+        print(f"[Capa] HTTP {res.status_code}: {res.text[:300]}")
+      else:
+        parts = (res.json().get("candidates", [{}])[0]
+                 .get("content", {}).get("parts", []))
+        for part in parts:
+          inline = part.get("inlineData") or part.get("inline_data") or {}
+          data = inline.get("data")
+          if not data:
+            continue
+          raw = base64.b64decode(data)
+          mime = inline.get("mimeType") or inline.get("mime_type") or ""
+          if len(raw) <= 15000:
+            print(f"[Capa] Imagem pequena demais ({len(raw)} bytes)")
+            continue
+          final_path = output_path
+          if "png" in mime or raw[:4] == b"\x89PNG":
+            final_path = output_path.rsplit(".", 1)[0] + ".png"
+          with open(final_path, "wb") as f:
+            f.write(raw)
+          print(f"[Capa] Gerada: {final_path} ({len(raw)} bytes)")
+          return final_path
+        print("[Capa] Resposta 200 sem imagem inline")
     except Exception as e:
-      print(f"[Imagen] Falha tentativa {attempt + 1}/3: {e}")
-    if attempt < 2:
-      time.sleep(10 * (attempt + 1))
-
-  # Sem fallback gratuito: Pollinations/placeholder estão proibidos
-  # (regra 14/12/2026). Sem capa boa, retorna False e a matéria é segurada.
-  print("[Capa] Imagen indisponível/falhou — matéria segurada, sem publicar.")
-  return False
+      print(f"[Capa] Falha tentativa {attempt + 1}/2: {e}")
+    if attempt < 1:
+      time.sleep(5)
+  print("[Capa] Geracao indisponivel — materia segurada, sem publicar.")
+  return None
 
 
 def generate_bilingual_post(
@@ -244,6 +260,7 @@ def main():
 
   new_posts = []
   games_published = 0
+  cover_failures = 0
   for i, (source, entry, is_game) in enumerate(selected):
     if is_game and games_published >= MAX_GAMES_PER_RUN:
       continue
@@ -267,13 +284,20 @@ def main():
         "image_concept_prompt", f"Advanced technology representing {title}"
     )
 
-    has_img = generate_ai_cover(api_key, img_prompt, cover_file)
-    if not has_img:
+    final_img = generate_ai_cover(api_key, img_prompt, cover_file)
+    if not final_img:
       # REGRA 14/12/2026: sem capa boa, NÃO publica (nem Pollinations,
       # nem placeholder). A pauta fica para uma próxima rodada.
       print(f"[Segurada] Sem capa de qualidade, não publicada: {title[:60]}")
+      cover_failures += 1
+      if cover_failures >= 2 and not new_posts:
+        # Freio: se a capa falha em sequencia (ex.: billing nao ativado),
+        # nao adianta tentar as 19 pautas queimando tempo/quota de texto.
+        print("[Freio] 2 falhas de capa seguidas: encerrando a rodada. "
+              "Verifique billing/prepay do projeto da GEMINI_API_KEY.")
+        break
       continue
-    final_img = cover_file
+    cover_failures = 0
     if is_game:
       games_published += 1
       post_data["category"] = "games"
