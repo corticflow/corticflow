@@ -587,6 +587,29 @@ html[data-theme="light"] .topics button{color:#2b2b33}
   nav.sections{gap:38px}
   nav.sections button,nav.sections a{font-size:1.06rem;padding:16px 2px 15px}
 }
+
+/* ===== ticker ao vivo estilo Bloomberg + fechar materia ===== */
+.ticker{display:flex;align-items:stretch;padding:0}
+.ticker-viewport{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.live-badge{display:inline-flex;align-items:center;gap:7px;flex:none;padding:0 14px;background:#c81e1e;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.14em;z-index:2}
+.live-badge[hidden]{display:none}
+.live-badge i{width:8px;height:8px;border-radius:50%;background:#fff;animation:livePulse 1.6s ease-in-out infinite}
+@keyframes livePulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.72)}}
+.ticker a{display:inline-flex;align-items:baseline;gap:8px;cursor:pointer;text-decoration:none}
+.ticker .t-time{font-variant-numeric:tabular-nums;font-weight:800;color:var(--accent2);font-size:.92em}
+.ticker .t-src{font-size:.82em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.ticker a.ours .t-src{color:var(--accent);opacity:1}
+html[data-theme="light"] .ticker .t-time{color:#006b5e}
+html[data-theme="light"] .ticker a.ours .t-src{color:#5b3df0}
+.reader .close{width:52px;height:52px;min-width:52px;font-size:1.3rem;line-height:1;cursor:pointer;top:14px;z-index:20;box-shadow:var(--glass-shadow)}
+.reader .close:hover{transform:scale(1.06)}
+@media(max-width:760px){.live-badge{padding:0 10px;font-size:.66rem}.reader .close{width:52px;height:52px;top:10px}}
+@media(prefers-reduced-motion:reduce){
+  .ticker{display:flex}
+  .ticker-viewport{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .ticker-track{animation:none!important}
+  .live-badge i{animation:none}
+}
 </style>
 </head>
 <body>
@@ -624,7 +647,7 @@ html[data-theme="light"] .topics button{color:#2b2b33}
   <div class="drawer-foot"><span id="drawerClock">Brasília --:--</span><div class="lang" style="display:flex"><button id="btn-pt-d" onclick="switchLang('pt')">PT</button><button id="btn-en-d" onclick="switchLang('en')">EN</button></div></div>
 </aside>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+<div class="ticker" id="ticker" aria-label="Manchetes ao vivo"><span class="live-badge" id="liveBadge" hidden><i></i><span id="liveBadgeText">AO VIVO</span></span><div class="ticker-viewport"><div class="ticker-track" id="tickerTrack"></div></div></div>
 <main class="wrap" id="main">
   <section class="hero">
     <div class="kicker" data-i18n="kicker">O fluxo da inteligência artificial, sem ruído</div>
@@ -686,10 +709,10 @@ html[data-theme="light"] .topics button{color:#2b2b33}
   <div class="foot-base"><span>© 2026 CorticFlow. <span data-i18n="rights">Todos os direitos reservados.</span></span><span data-i18n="madeIn">Publicação independente · Rio de Janeiro, Brasil</span></div>
 </div></footer>
 
-<div class="overlay" id="readerOverlay">
+<div class="overlay" id="readerOverlay" onclick="readerBackdropClick(event)">
   <div class="sheet" id="sheet" onscroll="readingProgress()">
     <div class="progress"><i id="progressBar"></i></div>
-    <article class="reader">
+    <article class="reader" id="readerPanel">
       <button class="close" onclick="closeReader()" aria-label="Fechar">✕</button>
       <span class="tag" id="rTag"></span>
       <h1 id="rTitle"></h1>
@@ -829,8 +852,10 @@ function filterBy(cat){ currentFilter = cat; visibleCount = 8; renderFilters(); 
   document.getElementById('feedTitle').scrollIntoView({behavior:'smooth', block:'start'}); }
 function loadMore(){ visibleCount += 8; renderGrid(); }
 
-function readArticle(id){
+let readerOpenId = null, homeScrollY = 0;
+function readArticle(id, opts){
   const a = ARTICLES[id]; if(!a) return;
+  opts = opts || {};
   const d = a[currentLang], t = I18N[currentLang];
   document.getElementById('rTag').textContent = d.tag;
   document.getElementById('rTitle').textContent = d.title;
@@ -846,15 +871,43 @@ function readArticle(id){
     : esc(t.sourceText);
   document.getElementById('sheet').scrollTop = 0;
   document.getElementById('progressBar').style.width = '0%';
+  if(readerOpenId === null) homeScrollY = window.scrollY || 0;
+  const wasOpen = readerOpenId !== null;
+  readerOpenId = String(id);
   document.getElementById('readerOverlay').classList.add('active');
   document.body.style.overflow = 'hidden';
-  history.replaceState(null, '', '#materia-' + id);
+  if(!opts.fromHistory){
+    if(wasOpen) history.replaceState({reader:readerOpenId}, '', '#materia-' + id);
+    else history.pushState({reader:readerOpenId}, '', '#materia-' + id);
+  }
 }
-function closeReader(){
+function closeReader(fromPop){
+  if(readerOpenId === null) return;
+  if(!fromPop && history.state && history.state.reader){
+    history.back(); // o popstate fecha e restaura a home
+    return;
+  }
+  readerOpenId = null;
   document.getElementById('readerOverlay').classList.remove('active');
   document.body.style.overflow = '';
-  history.replaceState(null, '', location.pathname);
+  if(!fromPop) history.replaceState(null, '', location.pathname);
+  window.scrollTo(0, homeScrollY);
 }
+function readerBackdropClick(e){
+  const overlay = document.getElementById('readerOverlay');
+  const sheet = document.getElementById('sheet');
+  if(e.target !== overlay && e.target !== sheet) return; // clique dentro nunca fecha
+  if(window.getSelection && String(window.getSelection()).length) return; // selecao de texto nao fecha
+  closeReader();
+}
+window.addEventListener('popstate', e => {
+  const st = e.state;
+  if(st && st.reader && ARTICLES[st.reader]){
+    if(readerOpenId !== String(st.reader)) readArticle(st.reader, {fromHistory:true});
+  } else if(readerOpenId !== null){
+    closeReader(true);
+  }
+});
 function readingProgress(){
   const s = document.getElementById('sheet');
   const max = s.scrollHeight - s.clientHeight;
@@ -959,7 +1012,7 @@ async function loadDynamicPosts(){
         category: p.category || 'ai-models',
         date_pt: p.date_pt || 'Hoje', date_en: p.date_en || 'Today',
         read_time_pt:'5 min de leitura', read_time_en:'5 min read',
-        img: p.image || p.cover || 'logo.jpeg',
+        img: p.image || p.cover || 'logo.jpeg', link: p.link || '', source: p.source || '',
         pt:{ tag:p.tag_pt || 'Última Hora', title:p.title_pt, snip:p.excerpt_pt, callout:p.excerpt_pt,
              body: bodyHtml(p.content_pt, p.excerpt_pt),
              links:[{name:'Fonte Original ↗', url:p.link || '#'}] },
@@ -1044,12 +1097,71 @@ document.addEventListener('mouseover', e => { if(e.target.closest?.('.card,.lead
 document.addEventListener('mouseout',  e => { if(e.target.closest?.('.card,.lead')) queueFrame(); }, {passive:true});
 window.addEventListener('scroll', () => { if(!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }, {passive:true});
 window.addEventListener('resize', () => { if(!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }, {passive:true});
-function renderTicker(){
-  const track = document.getElementById('tickerTrack'); if(!track || REDUCED || (!postsReady && !postsFailed)) return;
-  const items = orderedIds.slice(0,8).map(id =>
-    `<a onclick="readArticle('${id}')">${esc(ARTICLES[id][currentLang].title)}</a>`).join('');
-  track.innerHTML = items + items; // duplicado p/ loop contínuo
+let liveLeads = null, liveGeneratedAt = null, lastTickerKey = '';
+const normLink = u => { try{ const x = new URL(u); x.hash=''; [...x.searchParams.keys()].forEach(k=>{ if(/^(utm_|fbclid|gclid)/i.test(k)) x.searchParams.delete(k); }); return (x.origin + x.pathname.replace(/\/$/,'') + x.search).toLowerCase(); }catch(e){ return String(u||'').toLowerCase(); } };
+const sigWords = t => new Set((String(t||'').toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 3));
+function matchOurArticle(lead){
+  const target = normLink(lead.link), leadWords = sigWords(lead.title);
+  let best = null, bestScore = 0;
+  for(const id of orderedIds){
+    const a = ARTICLES[id]; if(!a) continue;
+    const links = [a.link, ...((a.pt && a.pt.links) || []).map(l => l.url)].filter(Boolean);
+    if(links.some(l => normLink(l) === target)) return id; // mesma fonte: nossa materia pronta
+    for(const title of [a.en && a.en.title, a.pt && a.pt.title]){
+      const words = sigWords(title); if(!words.size || !leadWords.size) continue;
+      let inter = 0; leadWords.forEach(w => { if(words.has(w)) inter++; });
+      const score = inter / Math.min(leadWords.size, words.size);
+      if(score > bestScore){ bestScore = score; best = id; }
+    }
+  }
+  return bestScore >= 0.75 ? best : null;
 }
+const leadTime = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleTimeString('pt-BR', {timeZone:'America/Sao_Paulo', hour:'2-digit', minute:'2-digit', hour12:false}); };
+function renderTicker(){
+  const track = document.getElementById('tickerTrack'); if(!track) return;
+  const badge = document.getElementById('liveBadge');
+  const fresh = liveLeads && liveLeads.length && liveGeneratedAt &&
+    (Date.now() - new Date(liveGeneratedAt).getTime() < 6 * 3600 * 1000);
+  if(!fresh && !postsReady && !postsFailed) return; // espera posts p/ fallback sem piscar antigo
+  const key = (fresh ? 'live:' + liveGeneratedAt : 'posts') + ':' + currentLang + ':' + (postsReady ? 'ready' : 'wait');
+  if(key === lastTickerKey) return;
+  lastTickerKey = key;
+  if(badge){
+    badge.hidden = !fresh;
+    document.getElementById('liveBadgeText').textContent = currentLang === 'pt' ? 'AO VIVO' : 'LIVE';
+  }
+  let items, count;
+  if(fresh){
+    count = liveLeads.length;
+    items = liveLeads.map(lead => {
+      const ours = (postsReady || postsFailed) ? matchOurArticle(lead) : null;
+      const time = leadTime(lead.published_at);
+      const inner = `<span class="t-time">${esc(time)}</span><span>${esc(lead.title)}</span><span class="t-src">${esc(ours ? 'CorticFlow' : (lead.source || ''))}${ours ? '' : ' ↗'}</span>`;
+      return ours
+        ? `<a class="ours" onclick="readArticle('${ours}')" title="${esc(lead.source || '')}">${inner}</a>`
+        : `<a href="${esc(lead.link)}" target="_blank" rel="noopener">${inner}</a>`;
+    }).join('');
+  } else {
+    count = Math.min(8, orderedIds.length);
+    items = orderedIds.slice(0,8).map(id =>
+      `<a onclick="readArticle('${id}')">${esc(ARTICLES[id][currentLang].title)}</a>`).join('');
+  }
+  track.innerHTML = items + items; // duplicado p/ loop continuo
+  track.style.animationDuration = Math.max(70, count * 11) + 's';
+}
+async function loadHeadlines(){
+  try{
+    const res = await fetch('headlines.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    if(!data || !Array.isArray(data.leads) || !data.leads.length) throw new Error('vazio');
+    liveLeads = data.leads.filter(l => l && l.title && l.link);
+    liveGeneratedAt = data.generated_at || null;
+  }catch(e){ liveLeads = null; liveGeneratedAt = null; }
+  renderTicker();
+}
+setInterval(loadHeadlines, 5 * 60 * 1000);
+document.addEventListener('visibilitychange', () => { if(!document.hidden) loadHeadlines(); });
 const _renderGrid = renderGrid;
 renderGrid = function(){ _renderGrid(); armReveal(); armParallax(); requestAnimationFrame(onScrollFrame); };
 const _renderAll = renderAll;
@@ -1074,9 +1186,14 @@ switchLang = function(lang){
 })();
 
 switchLang(currentLang);
+loadHeadlines();
 loadDynamicPosts().then(() => {
+  renderTicker(); // agora com match: lead com materia nossa abre a nossa
   const m = location.hash.match(/#materia-(\d+)/);
-  if(m && ARTICLES[m[1]]) readArticle(m[1]);
+  if(m && ARTICLES[m[1]]){
+    history.replaceState(null, '', location.pathname);
+    readArticle(m[1]);
+  }
 });
 </script>
 </body>
