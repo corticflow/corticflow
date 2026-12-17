@@ -20,6 +20,7 @@
 <meta name="twitter:image" content="https://corticflow.github.io/corticflow/og-corticflow.jpg">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6428908869375108" crossorigin="anonymous"></script>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
+<script>window.__cfPosts=fetch('posts.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});window.__cfPosts.catch(()=>{});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -486,6 +487,106 @@ html{scroll-padding-top:132px}
   .burger{width:39px;height:39px}
 }
 @media(prefers-reduced-motion:reduce){.drawer,.drawer-backdrop,.drawer nav button,.drawer nav a,nav.sections button::after{transition:none}}
+
+/* ===== velocidade/ordem + topo desktop claro 2026-12-17 ===== */
+/* skeleton: nunca materia antiga piscando antes do posts.json */
+.skel{border-radius:12px;background:linear-gradient(100deg,var(--surface2) 40%,rgba(124,92,255,.16) 50%,var(--surface2) 60%);background-size:220% 100%;animation:skel 1.5s ease-in-out infinite}
+@keyframes skel{from{background-position:180% 0}to{background-position:-60% 0}}
+.skel-img{aspect-ratio:16/9;border-radius:20px;margin-bottom:20px}
+.skel-line{height:16px;margin:12px 0}
+.skel-line.w40{width:40%}.skel-line.w45{width:45%}.skel-line.w50{width:50%}.skel-line.w52{width:52%}.skel-line.w55{width:55%}.skel-line.w60{width:60%}.skel-line.w65{width:65%}.skel-line.w70{width:70%}.skel-line.w72{width:72%}.skel-line.w78{width:78%}.skel-line.w80{width:80%}.skel-line.w85{width:85%}.skel-line.w88{width:88%}.skel-line.w90{width:90%}.skel-line.w92{width:92%}.skel-line.w93{width:93%}.skel-line.w95{width:95%}
+.skel-mini{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.skel-thumb{width:96px;height:72px;border-radius:10px}
+.skel-card .skel-img{aspect-ratio:16/10;margin-bottom:14px}
+@media(max-width:640px){.skel-mini{grid-template-columns:82px 1fr}.skel-thumb{width:82px;height:64px}}
+@media(prefers-reduced-motion:reduce){.skel{animation:none}}
+/* modo claro: contraste forte no topo (gradiente escuro nao vaza p/ o claro) */
+html[data-theme="light"] header{background:linear-gradient(180deg,rgba(250,249,247,.94),rgba(255,255,255,.82));box-shadow:0 1px 0 rgba(20,20,25,.07),0 16px 40px rgba(30,30,70,.10)}
+html[data-theme="light"] .meta-line{color:#3d3d47}
+html[data-theme="light"] .meta-line #clock{color:#006b5e}
+html[data-theme="light"] .brand small{color:#55555f}
+html[data-theme="light"] nav.sections button,html[data-theme="light"] nav.sections a{color:#2b2b33}
+html[data-theme="light"] nav.sections button:hover,html[data-theme="light"] nav.sections a:hover{color:#5b3df0}
+html[data-theme="light"] nav.sections button.active{color:#141419;font-weight:800}
+html[data-theme="light"] .ticker a{color:#3d3d47}
+html[data-theme="light"] .ticker a:hover{color:#5b3df0}
+html[data-theme="light"] .lang button{color:#3d3d47}
+html[data-theme="light"] .lang button.active{background:rgba(91,61,240,.14);color:#141419}
+html[data-theme="light"] .icon-btn,html[data-theme="light"] .burger{color:#141419}
+html[data-theme="light"] .btn-dispatch{background:linear-gradient(135deg,#5b3df0,#00705f);color:#fff}
+html[data-theme="light"] .topics button{color:#2b2b33}
+/* desktop: presenca proporcional de publicacao premium (mobile intocado) */
+@media(min-width:1101px){
+  .wrap{max-width:1320px}
+  .meta-line{font-size:.82rem;padding-top:10px}
+  .header-in{padding:14px 22px 16px;gap:18px}
+  header.scrolled .header-in{padding:9px 22px 11px}
+  .brand{font-size:2.2rem;gap:14px}
+  .brand img{width:56px;height:56px;border-radius:16px}
+  header.scrolled .brand{font-size:1.75rem}
+  header.scrolled .brand img{width:44px;height:44px}
+  .brand small{font-size:.64rem}
+  .burger{width:48px;height:48px}
+  .burger svg{width:27px;height:27px}
+  .icon-btn{width:46px;height:46px;font-size:1.15rem}
+  .lang button{padding:10px 12px;font-size:.92rem}
+  .btn-dispatch{font-size:.98rem;padding:13px 24px}
+  nav.sections{gap:36px}
+  nav.sections button,nav.sections a{font-size:1.04rem;font-weight:700;padding:15px 2px 14px}
+  nav.sections button::after,nav.sections a::after{height:3px}
+  .ticker a{font-size:.86rem}
+  html{scroll-padding-top:158px}
+  .side{top:168px}
+}
+/* mobile: menos blur composto = rolagem leve */
+@media(max-width:760px){
+  header{-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%)}
+  .card,.hero-side,.side .rankwrap,.ticker,.newsbox,.sourcebox,footer,.ranking-teaser{-webkit-backdrop-filter:none;backdrop-filter:none}
+  .drawer-backdrop{-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+  .overlay{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+
+/* desktop maior: container largo e escala premium (mobile intocado) */
+@media(min-width:1024px){
+  .wrap{max-width:1440px;padding-left:36px;padding-right:36px}
+  .meta-line{font-size:.84rem;padding-top:12px}
+  .header-in{padding:16px 36px 18px;gap:20px}
+  header.scrolled .header-in{padding:10px 36px 12px}
+  .brand{font-size:2.35rem;gap:15px}
+  .brand img{width:60px;height:60px;border-radius:17px}
+  header.scrolled .brand{font-size:1.85rem}
+  header.scrolled .brand img{width:46px;height:46px}
+  .brand small{font-size:.66rem}
+  .burger{width:50px;height:50px}
+  .icon-btn{width:48px;height:48px;font-size:1.2rem}
+  .lang button{padding:11px 13px;font-size:.95rem}
+  .btn-dispatch{font-size:1rem;padding:14px 26px}
+  .hero{padding:44px 0 14px}
+  .kicker{font-size:.8rem;margin-bottom:18px}
+  .hero-grid{grid-template-columns:1.9fr 1fr;gap:46px}
+  .lead h1{font-size:clamp(2.6rem,3.4vw,3.7rem)}
+  .lead p{font-size:1.14rem}
+  .hero-side h2,.side h3{font-size:.84rem}
+  .mini{grid-template-columns:114px 1fr;gap:16px;padding:18px 0}
+  .mini img{width:114px;height:86px}
+  .mini h4{font-size:1.06rem}
+  .layout{grid-template-columns:1fr 364px;gap:54px}
+  .section-title{font-size:1.72rem}
+  .grid{gap:36px 30px}
+  .card h3{font-size:1.3rem}
+  .card p{font-size:.98rem}
+  .ticker a{font-size:.9rem}
+  html{scroll-padding-top:168px}
+  .side{top:178px}
+}
+@media(min-width:1101px) and (max-width:1280px){
+  nav.sections{gap:20px}
+  nav.sections button,nav.sections a{font-size:.98rem;padding:14px 1px 13px}
+}
+@media(min-width:1281px){
+  nav.sections{gap:38px}
+  nav.sections button,nav.sections a{font-size:1.06rem;padding:16px 2px 15px}
+}
 </style>
 </head>
 <body>
@@ -528,8 +629,8 @@ html{scroll-padding-top:132px}
   <section class="hero">
     <div class="kicker" data-i18n="kicker">O fluxo da inteligência artificial, sem ruído</div>
     <div class="hero-grid">
-      <article class="lead" id="lead"></article>
-      <div class="hero-side"><h2 data-i18n="latest">Últimas notícias</h2><div id="heroSide"></div></div>
+      <article class="lead" id="lead" aria-busy="true"><div class="skel skel-img"></div><div class="skel skel-line w40"></div><div class="skel skel-line w95"></div><div class="skel skel-line w80"></div><div class="skel skel-line w60"></div></article>
+      <div class="hero-side"><h2 data-i18n="latest">Últimas notícias</h2><div id="heroSide" aria-busy="true"><div class="skel-mini"><div class="skel skel-thumb"></div><div><div class="skel skel-line w90"></div><div class="skel skel-line w55"></div></div></div><div class="skel-mini"><div class="skel skel-thumb"></div><div><div class="skel skel-line w85"></div><div class="skel skel-line w50"></div></div></div><div class="skel-mini"><div class="skel skel-thumb"></div><div><div class="skel skel-line w92"></div><div class="skel skel-line w45"></div></div></div><div class="skel-mini"><div class="skel skel-thumb"></div><div><div class="skel skel-line w78"></div><div class="skel skel-line w52"></div></div></div></div></div>
     </div>
   </section>
 
@@ -540,8 +641,8 @@ html{scroll-padding-top:132px}
   <div class="layout">
     <section>
       <h2 class="section-title" id="feedTitle">Todas as notícias</h2>
-      <div class="grid" id="grid"></div>
-      <div class="loadwrap"><button class="btn-ghost" id="loadMore" onclick="loadMore()" data-i18n="loadMore">Carregar mais notícias</button></div>
+      <div class="grid" id="grid" aria-busy="true"><div class="skel-card"><div class="skel skel-img"></div><div class="skel skel-line w40"></div><div class="skel skel-line w95"></div><div class="skel skel-line w70"></div></div><div class="skel-card"><div class="skel skel-img"></div><div class="skel skel-line w40"></div><div class="skel skel-line w90"></div><div class="skel skel-line w65"></div></div><div class="skel-card"><div class="skel skel-img"></div><div class="skel skel-line w40"></div><div class="skel skel-line w93"></div><div class="skel skel-line w72"></div></div><div class="skel-card"><div class="skel skel-img"></div><div class="skel skel-line w40"></div><div class="skel skel-line w88"></div><div class="skel skel-line w60"></div></div></div>
+      <div class="loadwrap"><button class="btn-ghost" id="loadMore" style="display:none" onclick="loadMore()" data-i18n="loadMore">Carregar mais notícias</button></div>
     </section>
     <aside class="side">
       <div><h3 data-i18n="mostRead">Mais lidas</h3><div id="mostRead"></div></div>
@@ -647,6 +748,7 @@ const imgSrc = a => hasImg(a) ? a.img : fallbackSrc(a.category);
 const dateOf = a => currentLang === 'pt' ? a.date_pt : a.date_en;
 const readOf = a => currentLang === 'pt' ? (a.read_time_pt || '5 min de leitura') : (a.read_time_en || '5 min read');
 
+let postsReady=false, postsFailed=false;
 function computeOrder(){
   const ids = Object.keys(ARTICLES);
   const dyn = ids.filter(id => +id >= 100).sort((a,b) => +a - +b);
@@ -655,17 +757,18 @@ function computeOrder(){
 }
 
 function renderHero(){
+  if(!postsReady && !postsFailed) return; // skeleton ate o posts.json: nunca hero antigo
   const [first, ...rest] = orderedIds;
   if(!first) return;
   const a = ARTICLES[first], d = a[currentLang];
   document.getElementById('lead').innerHTML =
-    `<div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
+    `<div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
      <span class="tag">${esc(d.tag)}</span><h1>${esc(d.title)}</h1><p>${esc(d.snip)}</p>
      <div class="meta"><b>${esc(I18N[currentLang].byline)}</b> · ${esc(dateOf(a))} · ${esc(readOf(a))}</div>`;
   document.getElementById('lead').onclick = () => readArticle(first);
   document.getElementById('heroSide').innerHTML = rest.slice(0,4).map(id => {
     const x = ARTICLES[id], y = x[currentLang];
-    return `<div class="mini reveal" style="--d:${rest.indexOf(id)*70}ms" onclick="readArticle('${id}')"><img src="${esc(imgSrc(x))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${x.category}')">
+    return `<div class="mini reveal" style="--d:${rest.indexOf(id)*70}ms" onclick="readArticle('${id}')"><img src="${esc(imgSrc(x))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=fallbackSrc('${x.category}')">
       <div><span class="tag">${esc(y.tag)}</span><h4>${esc(y.title)}</h4><div class="meta">${esc(dateOf(x))}</div></div></div>`;
   }).join('');
   document.getElementById('mostRead').innerHTML = orderedIds.slice(0,5).map((id,i) => {
@@ -704,6 +807,7 @@ function renderFilters(){
 }
 
 function renderGrid(){
+  if(!postsReady && !postsFailed) return;
   const t = I18N[currentLang];
   const catLabel = (CATS.find(c => c[0] === currentFilter) || CATS[0])[1][currentLang];
   document.getElementById('feedTitle').textContent = currentFilter === 'all' ? t.all : catLabel;
@@ -713,7 +817,7 @@ function renderGrid(){
   document.getElementById('grid').innerHTML = show.length ? show.map((id,idx) => {
     const a = ARTICLES[id], d = a[currentLang];
     return `<article class="card reveal" style="--d:${(idx%4)*80}ms" onclick="readArticle('${id}')">
-      <div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" loading="lazy" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
+      <div class="imgbox"><img src="${esc(imgSrc(a))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=fallbackSrc('${a.category}')"></div>
       <span class="tag">${esc(d.tag)}</span><h3>${esc(d.title)}</h3><p>${esc(d.snip)}</p>
       <div class="meta">${esc(dateOf(a))} · ${esc(readOf(a))}</div></article>`;
   }).join('') : `<div class="empty">${esc(t.empty)}</div>`;
@@ -847,11 +951,10 @@ const bodyHtml = (content, fallback) => {
 
 async function loadDynamicPosts(){
   try{
-    const res = await fetch('posts.json?t=' + Date.now());
-    if(!res.ok) return;
-    const posts = await res.json();
-    if(!Array.isArray(posts) || !posts.length) return;
-    posts.forEach((p, idx) => {
+    const posts = await (window.__cfPosts || fetch('posts.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}));
+    if(!Array.isArray(posts) || !posts.length) throw new Error('vazio');
+    const ts = p => { const m = String(p.date_pt||'').match(/(\d{2})\/(\d{2})\/(\d{4})(?:\s*•\s*(\d{2}):(\d{2}))?/); return m ? Date.UTC(+m[3],+m[2]-1,+m[1],+(m[4]||0),+(m[5]||0)) : 0; };
+    posts.map((p,i)=>[ts(p),i,p]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]).forEach((p, idx) => {
       ARTICLES[100 + idx] = {
         category: p.category || 'ai-models',
         date_pt: p.date_pt || 'Hoje', date_en: p.date_en || 'Today',
@@ -865,8 +968,10 @@ async function loadDynamicPosts(){
              links:[{name:'Original Source ↗', url:p.link || '#'}] }
       };
     });
+    postsReady = true;
+    ['lead','heroSide','grid'].forEach(id=>document.getElementById(id)?.removeAttribute('aria-busy'));
     renderAll();
-  }catch(err){ console.log('Catálogo embutido em uso:', err); }
+  }catch(err){ postsFailed = true; console.log('Catálogo embutido em uso:', err); renderAll(); }
 }
 
 function tickClock(){
@@ -940,7 +1045,7 @@ document.addEventListener('mouseout',  e => { if(e.target.closest?.('.card,.lead
 window.addEventListener('scroll', () => { if(!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }, {passive:true});
 window.addEventListener('resize', () => { if(!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); } }, {passive:true});
 function renderTicker(){
-  const track = document.getElementById('tickerTrack'); if(!track || REDUCED) return;
+  const track = document.getElementById('tickerTrack'); if(!track || REDUCED || (!postsReady && !postsFailed)) return;
   const items = orderedIds.slice(0,8).map(id =>
     `<a onclick="readArticle('${id}')">${esc(ARTICLES[id][currentLang].title)}</a>`).join('');
   track.innerHTML = items + items; // duplicado p/ loop contínuo
