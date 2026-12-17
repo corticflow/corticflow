@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 <title>CorticFlow — The Stream of AI & Tech Intelligence</title>
-<meta name="description" content="CorticFlow — inteligência em IA e tecnologia: semicondutores, modelos de linguagem, infraestrutura, cibersegurança e games, em português e inglês.">
+<meta name="description" content="CorticFlow — inteligência em IA e tecnologia: semicondutores, modelos de linguagem, infraestrutura, cibersegurança, Apple, PC & Windows e games, em português e inglês.">
 <meta name="theme-color" content="#0b0b10">
 <link rel="canonical" href="https://corticflow.github.io/corticflow/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CorticFlow">
 <meta property="og:title" content="CorticFlow — The Stream of AI & Tech Intelligence">
-<meta property="og:description" content="Inteligência em IA e tecnologia: semicondutores, modelos, infraestrutura, cibersegurança e games. PT/EN.">
+<meta property="og:description" content="Inteligência em IA e tecnologia: semicondutores, modelos, infraestrutura, cibersegurança, Apple, PC & Windows e games. PT/EN.">
 <meta property="og:url" content="https://corticflow.github.io/corticflow/">
 <meta property="og:image" content="https://corticflow.github.io/corticflow/og-corticflow.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -464,6 +464,8 @@ html{scroll-padding-top:148px}
       <li><a onclick="filterBy('infrastructure')" data-i18n="navInfra">Infraestrutura</a></li>
       <li><a onclick="filterBy('security')" data-i18n="navSec">Cibersegurança</a></li>
       <li><a onclick="filterBy('physical-ai')">Physical AI</a></li>
+      <li><a onclick="filterBy('apple')">Apple</a></li>
+      <li><a onclick="filterBy('pc-windows')">PC &amp; Windows</a></li>
       <li><a onclick="filterBy('games')">Games &amp; Tecnologia</a></li>
       <li><a onclick="filterBy('guides')">Guias &amp; DIY</a></li>
       <li><a href="gta-vi.html">GTA VI: tudo que sabemos</a></li></ul></div>
@@ -521,6 +523,8 @@ const CATS = [
   ['infrastructure', {pt:'Infraestrutura', en:'Infrastructure'}],
   ['security', {pt:'Cibersegurança', en:'Cybersecurity'}],
   ['physical-ai', {pt:'Physical AI', en:'Physical AI'}],
+  ['apple', {pt:'Apple', en:'Apple'}],
+  ['pc-windows', {pt:'PC & Windows', en:'PC & Windows'}],
   ['games', {pt:'Games & Tecnologia', en:'Games & Technology'}],
   ['guides', {pt:'Guias & DIY', en:'Guides & DIY'}]
 ];
@@ -528,7 +532,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const CAT_ART = {
   'ai-models':['🧠','#2a1b5e','#7c5cff'], 'semiconductors':['💾','#0b2e3d','#00a8c8'],
   'infrastructure':['🖥️','#10233f','#3d7bff'], 'security':['🛡️','#33102e','#c84bd8'],
-  'physical-ai':['🤖','#0d2f26','#00c2a8'], 'games':['🎮','#2e0d33','#e84bd8'], 'guides':['🛠️','#0d2b1a','#2ecc71']
+  'physical-ai':['🤖','#0d2f26','#00c2a8'], 'apple':['🍎','#1c1c22','#a8a8b8'], 'pc-windows':['🪟','#0a2540','#2ea6ff'], 'games':['🎮','#2e0d33','#e84bd8'], 'guides':['🛠️','#0d2b1a','#2ecc71']
 };
 const fallbackSrc = cat => {
   const [icon,c1,c2] = CAT_ART[cat] || CAT_ART['ai-models'];
@@ -574,6 +578,7 @@ const BAR_LABELS = {
   'infrastructure':{pt:'Infraestrutura',en:'Infrastructure'},
   'security':{pt:'Cibersegurança',en:'Cybersecurity'},
   'physical-ai':{pt:'Physical AI',en:'Physical AI'},
+  'apple':{pt:'Apple',en:'Apple'}, 'pc-windows':{pt:'PC & Windows',en:'PC & Windows'},
   'games':{pt:'Games',en:'Games'}, 'guides':{pt:'Guias',en:'Guides'}
 };
 function centerActivePill(){

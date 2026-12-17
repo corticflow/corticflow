@@ -62,3 +62,6 @@ Categoria `games` no site (menu/filtros/rodapé) com ângulo tecnológico — IA
 
 ## Seção Guias & DIY (17/12/2026)
 Categoria `guides` no site (menu/filtros/rodapé), recorte tecnologia/games apenas: guias práticos perenes, curados e revisados (data de revisão visível no texto), PT/EN, com fontes oficiais citadas. Pilotos: preparar o PC para o GTA VI, rodar IA local de graça (Ollama/LM Studio) e escolher SSD NVMe. Capas são ilustrações geradas por IA.
+
+## Seções Apple e PC & Windows (17/12/2026)
+Categorias `apple` (iPhone, Mac, chips M, iOS/macOS, Apple Intelligence) e `pc-windows` (Windows, hardware, GPU, montagem e desempenho) na barra fixa de seções, filtros e rodapé, entre Physical AI e Games. Fontes RSS validadas na automação com categoria forçada e teto de 1 matéria de cada seção por execução (`MAX_SECTION_PER_RUN`): Apple — 9to5Mac, MacRumors e Apple Newsroom; PC & Windows — Windows Central, Tom's Hardware e PCWorld.

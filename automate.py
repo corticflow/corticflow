@@ -20,7 +20,6 @@ RSS_FEEDS = {
     "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
     "The Verge": "https://www.theverge.com/rss/index.xml",
     "Engadget": "https://www.engadget.com/rss.xml",
-    "9to5Mac": "https://9to5mac.com/feed/",
     "TechCrunch": "https://techcrunch.com/feed/",
     "Wired": "https://www.wired.com/feed/rss",
     "IEEE Spectrum": "https://spectrum.ieee.org/feeds/feed.rss",
@@ -42,6 +41,22 @@ GAME_RSS_FEEDS = {
     "Game Developer": "https://www.gamedeveloper.com/rss.xml",
 }
 MAX_GAMES_PER_RUN = 1
+
+# Apple e PC & Windows (17/12/2026): fontes validadas por HTTP/parse,
+# categoria forçada e teto de 1 matéria de cada seção por execução.
+SECTION_RSS_FEEDS = {
+    "apple": {
+        "9to5Mac": "https://9to5mac.com/feed/",
+        "MacRumors": "https://feeds.macrumors.com/MacRumors-All",
+        "Apple Newsroom": "https://www.apple.com/newsroom/rss-feed.rss",
+    },
+    "pc-windows": {
+        "Windows Central": "https://www.windowscentral.com/feed",
+        "Tom's Hardware": "https://www.tomshardware.com/feeds/all",
+        "PCWorld": "https://www.pcworld.com/feed",
+    },
+}
+MAX_SECTION_PER_RUN = 1
 GAME_TECH_KEYWORDS = (
     "ai", "artificial intelligence", "npc", "hardware", "gpu", "cpu",
     "ps5", "playstation", "xbox", "pc", "steam", "cloud", "engine",
@@ -162,7 +177,7 @@ def generate_bilingual_post(
 
   prompt = f"""
 Atue como Editor-Chefe Sênior da publicação internacional CorticFlow (especializada em IA, semicondutores, infraestrutura e tecnologia).
-Se a pauta for de games, a categoria é "games" e o ângulo é tecnológico (IA de NPCs, motor gráfico, hardware, plataformas, indústria, patches, segurança): nada de review, detonado ou spoiler, e a imagem é ilustrativa, nunca parecendo screenshot oficial nem usando logos/personagens de franquias.
+Se a pauta for de Apple (iPhone, Mac, chips M, iOS/macOS, Apple Intelligence), a categoria é "apple"; se for de PC/Windows/hardware, "pc-windows". Se a pauta for de games, a categoria é "games" e o ângulo é tecnológico (IA de NPCs, motor gráfico, hardware, plataformas, indústria, patches, segurança): nada de review, detonado ou spoiler, e a imagem é ilustrativa, nunca parecendo screenshot oficial nem usando logos/personagens de franquias.
 Reescreva esta pauta 100% DO ZERO com voz editorial própria e autoral, sem copiar frases ou estruturas dos portais originais.
 {style_instruction}
 
@@ -175,7 +190,7 @@ Resumo: {original_summary}
 
 Retorne ESTRITAMENTE um objeto JSON válido (sem markdown):
 {{
-  "category": "semiconductors | ai-models | infrastructure | security | physical-ai | games",
+  "category": "semiconductors | ai-models | infrastructure | security | physical-ai | apple | pc-windows | games",
   "tag_pt": "Nome da Categoria em Português",
   "tag_en": "Category Name in English",
   "title_pt": "Título jornalístico autoral de impacto em Português",
@@ -225,7 +240,7 @@ def main():
       for entry in feed.entries[:4]:
         link = entry.get("link", "")
         if link and link not in existing_links:
-          candidates.append((source_name, entry, False))
+          candidates.append((source_name, entry, None))
     except Exception as e:
       print(f"Feed {source_name}: {e}")
 
@@ -239,7 +254,7 @@ def main():
                 entry.get("summary", entry.get("description", ""))).lower()
         if (link and link not in existing_links
                 and any(k in text for k in GAME_TECH_KEYWORDS)):
-          game_candidates.append((source_name, entry, True))
+          game_candidates.append((source_name, entry, "games"))
     except Exception as e:
       print(f"Feed games {source_name}: {e}")
 
@@ -247,11 +262,28 @@ def main():
     print("Nenhuma pauta inédita encontrada nesta rodada.")
     return
 
+  section_candidates = []
+  for forced_cat, feeds in SECTION_RSS_FEEDS.items():
+    for source_name, url in feeds.items():
+      try:
+        feed = feedparser.parse(url)
+        for entry in feed.entries[:4]:
+          link = entry.get("link", "")
+          if link and link not in existing_links:
+            section_candidates.append((source_name, entry, forced_cat))
+      except Exception as e:
+        print(f"Feed {source_name}: {e}")
+
   random.shuffle(candidates)
   random.shuffle(game_candidates)
+  random.shuffle(section_candidates)
   selected = candidates[:POSTS_PER_RUN * 3]  # margem: pautas seguradas sem capa boa são puladas
   # Games entra com teto: até MAX_GAMES_PER_RUN pauta(s) na fila da rodada
   selected = game_candidates[:MAX_GAMES_PER_RUN] + selected
+  # Apple e PC & Windows: até MAX_SECTION_PER_RUN de cada na fila
+  for forced_cat in SECTION_RSS_FEEDS:
+    selected = [c for c in section_candidates
+                if c[2] == forced_cat][:MAX_SECTION_PER_RUN] + selected
 
   now_utc = datetime.now(timezone.utc)
   date_pt_str = now_utc.strftime("%d/%m/%Y • %H:%M UTC")
@@ -260,9 +292,13 @@ def main():
 
   new_posts = []
   games_published = 0
+  section_published = {}
   cover_failures = 0
-  for i, (source, entry, is_game) in enumerate(selected):
-    if is_game and games_published >= MAX_GAMES_PER_RUN:
+  for i, (source, entry, forced_cat) in enumerate(selected):
+    if forced_cat == "games" and games_published >= MAX_GAMES_PER_RUN:
+      continue
+    if (forced_cat in SECTION_RSS_FEEDS
+            and section_published.get(forced_cat, 0) >= MAX_SECTION_PER_RUN):
       continue
     if len(new_posts) >= POSTS_PER_RUN:
       break
@@ -298,9 +334,12 @@ def main():
         break
       continue
     cover_failures = 0
-    if is_game:
-      games_published += 1
-      post_data["category"] = "games"
+    if forced_cat:
+      post_data["category"] = forced_cat
+      if forced_cat == "games":
+        games_published += 1
+      else:
+        section_published[forced_cat] = section_published.get(forced_cat, 0) + 1
 
     new_posts.append({
         "id": timestamp_id + len(new_posts),
