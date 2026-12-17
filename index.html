@@ -983,12 +983,12 @@ async function subscribeNewsletter(inputId, btn){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ alert(currentLang === 'pt' ? 'Digite um e-mail válido.' : 'Enter a valid email.'); return; }
   btn.disabled = true;
   try{
-    const r = await fetch('https://formsubmit.co/ajax/corticflow@gmail.com', {
-      method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body: JSON.stringify({ email, _subject:'Nova inscrição newsletter CorticFlow', origem:'site' })
+    const r = await fetch('https://buttondown.com/api/emails/embed-subscribe/corticflow', {
+      method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'},
+      body: new URLSearchParams({ email, embed:'1' })
     });
     if(!r.ok) throw new Error('falha');
-    btn.textContent = currentLang === 'pt' ? 'Inscrito ✓' : 'Subscribed ✓';
+    btn.textContent = currentLang === 'pt' ? 'Confirme no seu e-mail ✓' : 'Check your inbox ✓';
     input.value = '';
   }catch(e){
     btn.disabled = false;
