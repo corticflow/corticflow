@@ -316,7 +316,7 @@ header::after{content:"";display:block;height:2px;background:linear-gradient(90d
 .brand:hover img{transform:rotate(-6deg) scale(1.08)}
 .brand span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 nav.main{gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:5px;backdrop-filter:blur(12px)}
-nav.main a{padding:7px 13px;border-radius:999px;transition:all 1s cubic-bezier(.34,1.56,.64,1);white-space:nowrap}
+nav.main a{padding:7px 10px;border-radius:999px;transition:all 1s cubic-bezier(.34,1.56,.64,1);white-space:nowrap}
 nav.main a:hover{background:rgba(124,92,255,.18);color:var(--text);transform:translateY(-2px)}
 .ticker{background:linear-gradient(90deg,rgba(124,92,255,.10),transparent 40%,rgba(0,194,168,.08))}
 @media(max-width:900px){nav.main{display:none}}
@@ -395,6 +395,7 @@ a,button,.card,.mini,.rank,.lead{touch-action:manipulation}
     <a onclick="filterBy('infrastructure')" data-i18n="navInfra">Infraestrutura</a>
     <a onclick="filterBy('security')" data-i18n="navSec">Cibersegurança</a>
     <a onclick="filterBy('games')">Games</a>
+    <a onclick="filterBy('guides')" data-i18n="navGuides">Guias</a>
     <a href="gta-vi.html">GTA VI</a>
     <a href="ranking.html">Ranking de IAs</a>
     <a href="about.html" data-i18n="navAbout">Sobre</a>
@@ -419,6 +420,7 @@ a,button,.card,.mini,.rank,.lead{touch-action:manipulation}
 
   <section class="ranking-teaser"><div><h2>🏆 Ranking de IAs da semana</h2><p>As inteligências que mais moveram a cobertura — com matéria e fonte oficial de cada uma.</p></div><a href="ranking.html">Ver ranking →</a></section>
   <section class="ranking-teaser"><div><h2>🎮 GTA VI: tudo que sabemos</h2><p>Games &amp; Tecnologia — o hub do CorticFlow com o que é oficial, o que é rumor e o alerta dos downloads falsos para PC.</p></div><a href="gta-vi.html">Abrir o hub →</a></section>
+  <section class="ranking-teaser"><div><h2>🛠️ Guias &amp; DIY</h2><p>Guias práticos e revisados de tecnologia e games: preparar o PC, rodar IA local, escolher hardware sem pegadinha.</p></div><a onclick="filterBy('guides')">Ver guias →</a></section>
   <div class="filters" id="filters"></div>
 
   <div class="layout">
@@ -452,6 +454,7 @@ a,button,.card,.mini,.rank,.lead{touch-action:manipulation}
       <li><a onclick="filterBy('security')" data-i18n="navSec">Cibersegurança</a></li>
       <li><a onclick="filterBy('physical-ai')">Physical AI</a></li>
       <li><a onclick="filterBy('games')">Games &amp; Tecnologia</a></li>
+      <li><a onclick="filterBy('guides')">Guias &amp; DIY</a></li>
       <li><a href="gta-vi.html">GTA VI: tudo que sabemos</a></li></ul></div>
     <div><h5>CorticFlow</h5><ul>
       <li><a href="about.html" data-i18n="navAbout">Sobre</a></li>
@@ -497,8 +500,8 @@ let visibleCount = 8;
 let orderedIds = [];
 
 const I18N = {
-  pt:{navModels:'Modelos de IA',navSemi:'Semicondutores',navInfra:'Infraestrutura',navSec:'Cibersegurança',navAbout:'Sobre',dispatch:'Despacho Semanal',kicker:'O fluxo da inteligência artificial, sem ruído',latest:'Últimas notícias',mostRead:'Mais lidas',newsTitle:'Despacho Semanal',newsDesc:'Aos domingos, a síntese do que importa em IA e tecnologia — direto no seu e-mail.',subscribe:'Assinar grátis',newsSmall:'Sem spam. Cancele respondendo a qualquer edição.',topics:'Temas',loadMore:'Carregar mais notícias',footDesc:'Jornalismo técnico e inteligência estratégica sobre IA, semicondutores, a infraestrutura que move o futuro e games. Em português e inglês.',footSections:'Seções',contact:'Contato',privacy:'Privacidade',terms:'Termos',rights:'Todos os direitos reservados.',madeIn:'Publicação independente · Rio de Janeiro, Brasil',byline:'Equipe Editorial CorticFlow',all:'Todas as notícias',empty:'Nenhuma notícia nesta seção ainda.',searchPh:'Buscar notícias…',source:'Fonte original',sourceText:'Esta matéria foi produzida a partir de fontes públicas. Leia a cobertura completa na fonte:',stripSub:'· Jornalismo técnico em português e inglês',readMore:'Ler matéria →'},
-  en:{navModels:'AI Models',navSemi:'Semiconductors',navInfra:'Infrastructure',navSec:'Cybersecurity',navAbout:'About',dispatch:'Weekly Dispatch',kicker:'The flow of artificial intelligence, without the noise',latest:'Latest news',mostRead:'Most read',newsTitle:'Weekly Dispatch',newsDesc:'Every Sunday, the synthesis of what matters in AI and tech — straight to your inbox.',subscribe:'Subscribe free',newsSmall:'No spam. Unsubscribe by replying to any edition.',topics:'Topics',loadMore:'Load more stories',footDesc:'Technical journalism and strategic intelligence on AI, semiconductors, the infrastructure moving the future and games. In Portuguese and English.',footSections:'Sections',contact:'Contact',privacy:'Privacy',terms:'Terms',rights:'All rights reserved.',madeIn:'Independent publication · Rio de Janeiro, Brazil',byline:'CorticFlow Editorial Team',all:'All news',empty:'No stories in this section yet.',searchPh:'Search stories…',source:'Original source',sourceText:'This story was produced from public sources. Read the full coverage at the source:',stripSub:'· Technical journalism in Portuguese and English',readMore:'Read story →'}
+  pt:{navModels:'Modelos de IA',navSemi:'Semicondutores',navInfra:'Infraestrutura',navSec:'Cibersegurança',navGuides:'Guias',navAbout:'Sobre',dispatch:'Despacho Semanal',kicker:'O fluxo da inteligência artificial, sem ruído',latest:'Últimas notícias',mostRead:'Mais lidas',newsTitle:'Despacho Semanal',newsDesc:'Aos domingos, a síntese do que importa em IA e tecnologia — direto no seu e-mail.',subscribe:'Assinar grátis',newsSmall:'Sem spam. Cancele respondendo a qualquer edição.',topics:'Temas',loadMore:'Carregar mais notícias',footDesc:'Jornalismo técnico e inteligência estratégica sobre IA, semicondutores, a infraestrutura que move o futuro e games. Em português e inglês.',footSections:'Seções',contact:'Contato',privacy:'Privacidade',terms:'Termos',rights:'Todos os direitos reservados.',madeIn:'Publicação independente · Rio de Janeiro, Brasil',byline:'Equipe Editorial CorticFlow',all:'Todas as notícias',empty:'Nenhuma notícia nesta seção ainda.',searchPh:'Buscar notícias…',source:'Fonte original',sourceText:'Esta matéria foi produzida a partir de fontes públicas. Leia a cobertura completa na fonte:',stripSub:'· Jornalismo técnico em português e inglês',readMore:'Ler matéria →'},
+  en:{navModels:'AI Models',navSemi:'Semiconductors',navInfra:'Infrastructure',navSec:'Cybersecurity',navGuides:'Guides',navAbout:'About',dispatch:'Weekly Dispatch',kicker:'The flow of artificial intelligence, without the noise',latest:'Latest news',mostRead:'Most read',newsTitle:'Weekly Dispatch',newsDesc:'Every Sunday, the synthesis of what matters in AI and tech — straight to your inbox.',subscribe:'Subscribe free',newsSmall:'No spam. Unsubscribe by replying to any edition.',topics:'Topics',loadMore:'Load more stories',footDesc:'Technical journalism and strategic intelligence on AI, semiconductors, the infrastructure moving the future and games. In Portuguese and English.',footSections:'Sections',contact:'Contact',privacy:'Privacy',terms:'Terms',rights:'All rights reserved.',madeIn:'Independent publication · Rio de Janeiro, Brazil',byline:'CorticFlow Editorial Team',all:'All news',empty:'No stories in this section yet.',searchPh:'Search stories…',source:'Original source',sourceText:'This story was produced from public sources. Read the full coverage at the source:',stripSub:'· Technical journalism in Portuguese and English',readMore:'Read story →'}
 };
 const CATS = [
   ['all', {pt:'Todas', en:'All'}],
@@ -507,13 +510,14 @@ const CATS = [
   ['infrastructure', {pt:'Infraestrutura', en:'Infrastructure'}],
   ['security', {pt:'Cibersegurança', en:'Cybersecurity'}],
   ['physical-ai', {pt:'Physical AI', en:'Physical AI'}],
-  ['games', {pt:'Games & Tecnologia', en:'Games & Technology'}]
+  ['games', {pt:'Games & Tecnologia', en:'Games & Technology'}],
+  ['guides', {pt:'Guias & DIY', en:'Guides & DIY'}]
 ];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CAT_ART = {
   'ai-models':['🧠','#2a1b5e','#7c5cff'], 'semiconductors':['💾','#0b2e3d','#00a8c8'],
   'infrastructure':['🖥️','#10233f','#3d7bff'], 'security':['🛡️','#33102e','#c84bd8'],
-  'physical-ai':['🤖','#0d2f26','#00c2a8'], 'games':['🎮','#2e0d33','#e84bd8']
+  'physical-ai':['🤖','#0d2f26','#00c2a8'], 'games':['🎮','#2e0d33','#e84bd8'], 'guides':['🛠️','#0d2b1a','#2ecc71']
 };
 const fallbackSrc = cat => {
   const [icon,c1,c2] = CAT_ART[cat] || CAT_ART['ai-models'];

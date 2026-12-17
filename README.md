@@ -59,3 +59,6 @@ Matéria só é publicada com capa fotorealista contextual de qualidade, sem tex
 
 ## Seção Games & Tecnologia (16/12/2026)
 Categoria `games` no site (menu/filtros/rodapé) com ângulo tecnológico — IA de NPCs, hardware, plataformas, indústria, patches e segurança — e hub permanente `gta-vi.html` ("GTA VI: tudo que sabemos"), separando confirmado de rumor. Fontes RSS de games validadas na automação: Eurogamer, PC Gamer, GamesIndustry.biz, IGN e Game Developer, filtradas por palavras-chave tecnológicas e com teto de 1 matéria de games por execução (`MAX_GAMES_PER_RUN`), para não diluir a identidade principal. Capas de games são ilustrações geradas por IA, nunca screenshots oficiais.
+
+## Seção Guias & DIY (17/12/2026)
+Categoria `guides` no site (menu/filtros/rodapé), recorte tecnologia/games apenas: guias práticos perenes, curados e revisados (data de revisão visível no texto), PT/EN, com fontes oficiais citadas. Pilotos: preparar o PC para o GTA VI, rodar IA local de graça (Ollama/LM Studio) e escolher SSD NVMe. Capas são ilustrações geradas por IA.
