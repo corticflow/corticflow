@@ -1,0 +1,41 @@
+name: Ticker Ao Vivo
+
+on:
+  schedule:
+    # A cada 15 min, das 6h as 23h no horario de Brasilia (09h as 02h UTC)
+    - cron: '*/15 9-23,0-2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: ticker-ao-vivo
+  cancel-in-progress: false
+
+jobs:
+  headlines:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Gerar headlines.json dos RSS
+        run: python scripts/headlines.py
+
+      - name: Commit and Push Changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add headlines.json
+          if git diff --staged --quiet; then
+            echo "Sem alteracoes no ticker"
+            exit 0
+          fi
+          git commit -m "chore: ticker ao vivo atualizado"
+          git pull --rebase origin main || true
+          git push origin main
