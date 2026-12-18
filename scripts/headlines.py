@@ -2,7 +2,7 @@
 """Gera headlines.json: leads ao vivo do ticker do CorticFlow.
 
 Busca os RSS ja usados pelo automate.py, extrai manchete curta + fonte +
-horario + link + tema, deduplica e mantem ~20 itens recentes.
+horario + link + tema + title_pt (manchete traduzida p/ o ticker em PT), deduplica e mantem ~20 itens recentes.
 Os leads ficam em campo claro ("leads") para a rotina diaria das 06:30
 usa-los como pauta: lead forte vira materia nossa, e o ticker passa a
 linkar para a nossa noticia (match por link/titulo no index.html).
@@ -148,6 +148,100 @@ def fetch_feed(source, url, tema):
     return items
 
 
+# --- Traducao PT das manchetes (ticker em portugues) ---
+# Cache: reaproveita title_pt do headlines.json anterior (so traduz lead novo).
+# Rota principal sem custo: Gemini texto em lote (GEMINI_API_KEY no ambiente;
+# o workflow do ticker precisa expor o secret ja existente no repo).
+# Fallbacks publicos com pausa e parada em 429. Se tudo falhar, title_pt
+# fica ausente e o site mostra o titulo original (nunca quebra o ticker).
+import time
+
+
+def _http_json(url, data=None, headers=None, timeout=20):
+    req = urllib.request.Request(url, data=data, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=timeout) as res:
+        return json.loads(res.read().decode("utf-8", "replace"))
+
+
+def _valid_pt(text):
+    text = clean(text)
+    if not text or len(text) > 220:
+        return None
+    if "MYMEMORY WARNING" in text.upper() or "QUERY LENGTH LIMIT" in text.upper():
+        return None
+    return text
+
+
+def _gemini_batch(titles):
+    key = os.getenv("GEMINI_API_KEY")
+    if not key or not titles:
+        return {}
+    prompt = (
+        "Traduza cada manchete de tecnologia abaixo para portugues brasileiro, "
+        "mantendo nomes proprios e marcas. Responda SOMENTE um array JSON de "
+        "strings, na mesma ordem e quantidade.\n" + json.dumps(titles, ensure_ascii=False)
+    )
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
+    data = _http_json(
+        "https://generativelanguage.googleapis.com/v1beta/models/"
+        "gemini-3.8-flash:generateContent",
+        data=body,
+        headers={"Content-Type": "application/json", "x-goog-api-key": key},
+    )
+    text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+    text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
+    arr = json.loads(text)
+    if not isinstance(arr, list) or len(arr) != len(titles):
+        return {}
+    return {t: _valid_pt(v) for t, v in zip(titles, arr) if _valid_pt(v)}
+
+
+def _public_one(title):
+    q = urllib.parse.quote(title)
+    data = _http_json(
+        "https://translate.googleapis.com/translate_a/single"
+        f"?client=gtx&sl=en&tl=pt&dt=t&q={q}",
+        headers={"User-Agent": "Mozilla/5.0 (CorticFlowTicker)"},
+    )
+    return _valid_pt("".join(seg[0] for seg in data[0] if seg and seg[0]))
+
+
+def add_title_pt(leads):
+    cache = {}
+    try:
+        with open(OUTPUT, encoding="utf-8") as fh:
+            for old in json.load(fh).get("leads", []):
+                if old.get("title_pt"):
+                    cache[norm_link(old.get("link", ""))] = old["title_pt"]
+                    cache[old.get("title", "")] = old["title_pt"]
+    except Exception:
+        pass
+    missing = []
+    for lead in leads:
+        cached = cache.get(norm_link(lead["link"])) or cache.get(lead["title"])
+        if cached:
+            lead["title_pt"] = cached
+        else:
+            missing.append(lead)
+    if not missing:
+        return
+    translated = {}
+    try:
+        translated = _gemini_batch([l["title"] for l in missing])
+    except Exception as exc:
+        print(f"traducao Gemini falhou: {exc}", file=sys.stderr)
+    for lead in missing:
+        pt = translated.get(lead["title"])
+        if not pt:
+            try:
+                time.sleep(1.2)
+                pt = _public_one(lead["title"])
+            except Exception:
+                break  # 429/bloqueio: para, mantem original nos demais
+        if pt:
+            lead["title_pt"] = pt
+
+
 def main():
     now = datetime.now(timezone.utc)
     collected, failures = [], []
@@ -193,6 +287,7 @@ def main():
             print("  falha:", failure, file=sys.stderr)
         return 0
 
+    add_title_pt(leads)
     payload = {
         "generated_at": now.isoformat(),
         "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; "

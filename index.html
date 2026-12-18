@@ -610,18 +610,34 @@ html[data-theme="light"] .ticker a.ours .t-src{color:#5b3df0}
   .ticker-track{animation:none!important}
   .live-badge i{animation:none}
 }
+
+/* ===== idioma aparente + ticker no idioma escolhido (2026-12-18) ===== */
+.lang{border:1.5px solid var(--accent);background:var(--surface);box-shadow:0 4px 18px rgba(124,92,255,.22)}
+.lang button{color:var(--text);opacity:.62;transition:opacity .25s,background .25s,color .25s}
+.lang button:hover{opacity:1}
+.lang button.active{background:linear-gradient(135deg,#6d28d9,#0e7490);color:#fff;opacity:1}
+html[data-theme="light"] .lang{border-color:#5b3df0;background:#fff}
+html[data-theme="light"] .lang button{color:#141419}
+html[data-theme="light"] .lang button.active{background:linear-gradient(135deg,#5b3df0,#00705f);color:#fff}
+.lang-meta{display:none}
+@media(max-width:640px){
+  .meta-line{gap:10px}
+  .lang-meta{display:flex;flex:none}
+  .lang-meta button{padding:5px 10px;font-size:.74rem;line-height:1.15}
+  .meta-line #clock{font-size:.68rem}
+}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap meta-line"><span id="strip-date">IA, semicondutores, infraestrutura e games</span><span id="clock">Brasília --:--</span></div>
+  <div class="wrap meta-line"><span id="strip-date">IA, semicondutores, infraestrutura e games</span><div class="lang lang-meta" role="group" aria-label="Idioma / Language"><button data-lang="pt" onclick="switchLang('pt')" aria-label="Português">PT</button><button data-lang="en" onclick="switchLang('en')" aria-label="English">EN</button></div><span id="clock">Brasília --:--</span></div>
   <div class="wrap header-in">
     <button class="burger" onclick="toggleDrawer(true)" aria-label="Abrir menu" aria-controls="drawer" aria-expanded="false" id="burgerBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
     <a class="brand" onclick="filterBy('all');window.scrollTo({top:0,behavior:'smooth'})"><img src="logo.svg" alt="CorticFlow"><span style="color:inherit">Cortic<span>Flow</span><small>AI &amp; Tech Intelligence</small></span></a>
     <div class="actions">
       <button class="icon-btn" onclick="toggleSearch()" aria-label="Buscar" title="Buscar (Ctrl+K)">🔍</button>
       <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" aria-label="Tema" title="Claro / escuro">☀️</button>
-      <div class="lang"><button id="btn-pt" onclick="switchLang('pt')">PT</button><button id="btn-en" onclick="switchLang('en')">EN</button></div>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button data-lang="pt" id="btn-pt" onclick="switchLang('pt')">PT</button><button data-lang="en" id="btn-en" onclick="switchLang('en')">EN</button></div>
       <button class="btn btn-dispatch" onclick="document.getElementById('newsletter').scrollIntoView({behavior:'smooth'})" data-i18n="dispatch">Despacho Semanal</button>
     </div>
   </div>
@@ -644,7 +660,7 @@ html[data-theme="light"] .ticker a.ours .t-src{color:#5b3df0}
     <a href="contact.html" data-i18n="contact">Contato</a>
     <a href="https://www.instagram.com/corticflow/" target="_blank" rel="noopener">Instagram @corticflow</a>
   </nav>
-  <div class="drawer-foot"><span id="drawerClock">Brasília --:--</span><div class="lang" style="display:flex"><button id="btn-pt-d" onclick="switchLang('pt')">PT</button><button id="btn-en-d" onclick="switchLang('en')">EN</button></div></div>
+  <div class="drawer-foot"><span id="drawerClock">Brasília --:--</span><div class="lang" style="display:flex"><button data-lang="pt" id="btn-pt-d" onclick="switchLang('pt')">PT</button><button data-lang="en" id="btn-en-d" onclick="switchLang('en')">EN</button></div></div>
 </aside>
 
 <div class="ticker" id="ticker" aria-label="Manchetes ao vivo"><span class="live-badge" id="liveBadge" hidden><i></i><span id="liveBadgeText">AO VIVO</span></span><div class="ticker-viewport"><div class="ticker-track" id="tickerTrack"></div></div></div>
@@ -966,8 +982,11 @@ function switchLang(lang){
   currentLang = lang;
   localStorage.setItem('corticflow_lang', lang);
   document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en-US';
-  document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
-  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.querySelectorAll('[data-lang]').forEach(b => {
+    const on = b.dataset.lang === lang;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
   const t = I18N[lang];
   document.querySelectorAll('[data-i18n]').forEach(el => { if(t[el.dataset.i18n]) el.textContent = t[el.dataset.i18n]; });
   const ss = document.getElementById('strip-sub'); if(ss) ss.textContent = t.stripSub;
@@ -1136,7 +1155,9 @@ function renderTicker(){
     items = liveLeads.map(lead => {
       const ours = (postsReady || postsFailed) ? matchOurArticle(lead) : null;
       const time = leadTime(lead.published_at);
-      const inner = `<span class="t-time">${esc(time)}</span><span>${esc(lead.title)}</span><span class="t-src">${esc(ours ? 'CorticFlow' : (lead.source || ''))}${ours ? '' : ' ↗'}</span>`;
+      const shownTitle = ours ? ARTICLES[ours][currentLang].title
+        : (currentLang === 'pt' ? (lead.title_pt || lead.title) : lead.title);
+      const inner = `<span class="t-time">${esc(time)}</span><span>${esc(shownTitle)}</span><span class="t-src">${esc(ours ? 'CorticFlow' : (lead.source || ''))}${ours ? '' : ' ↗'}</span>`;
       return ours
         ? `<a class="ours" onclick="readArticle('${ours}')" title="${esc(lead.source || '')}">${inner}</a>`
         : `<a href="${esc(lead.link)}" target="_blank" rel="noopener">${inner}</a>`;
