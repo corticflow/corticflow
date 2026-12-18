@@ -1,166 +1,166 @@
 {
-  "generated_at": "2026-12-18T10:05:56.538511+00:00",
+  "generated_at": "2026-12-18T16:16:29.848278+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents",
-      "published_at": "2026-12-18T09:02:13+00:00",
-      "tema": "infrastructure",
-      "title_pt": "ChatGPT no Apple Watch dá acesso aos agentes pessoais Dots da OpenAI"
-    },
-    {
-      "title": "Get your Friday afternoons back with Microsoft Project 2024, now $40 for life",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3311765/get-your-friday-afternoons-back-with-microsoft-project-2024-now-40-for-life.html",
-      "published_at": "2026-12-18T08:00:58+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Recupere suas tardes de sexta-feira com o Microsoft Project 2024, agora por US$ 40 vitalício"
-    },
-    {
-      "title": "New PC or Mac? Office 2024 is just $115",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3313991/new-pc-or-mac-office-2024-is-just-115.html",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "PC ou Mac novo? O Office 2024 custa apenas US$ 115"
-    },
-    {
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions",
-      "published_at": "2026-12-18T07:09:56+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Processo acusa Grok de incentivar jogos de azar e dar instruções de suicídio"
-    },
-    {
-      "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money",
-      "published_at": "2026-12-18T06:11:10+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Block é multada em quase US$ 1 bilhão por permitir que o Cash App se tornasse 'uma via rápida para dinheiro sujo'"
-    },
-    {
-      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown",
-      "published_at": "2026-12-18T03:18:29+00:00",
-      "tema": "apple",
-      "title_pt": "Desmontagem do iPad Mini OLED revela bateria menor e reparos mais fáceis"
-    },
-    {
-      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar",
-      "published_at": "2026-12-18T02:58:07+00:00",
+      "link": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing",
+      "published_at": "2026-12-18T16:15:00+00:00",
       "tema": "apple",
-      "title_pt": "OpenAI lança seu primeiro app do ChatGPT para Apple Watch, com suporte ao Dots"
+      "title_pt": "ChatGPT Voice obtém dois recursos do iPhone que faltavam no GPT-Live no lançamento"
     },
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published_at": "2026-12-18T02:01:55+00:00",
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "source": "9to5Mac",
+      "link": "https://9to5google.com/2026/12/18/gemini-helium",
+      "published_at": "2026-12-18T16:10:54+00:00",
+      "tema": "apple",
+      "title_pt": "Google anuncia ‘Gemini Helium’ para substituir o hidrogênio com um mês de idade"
+    },
+    {
+      "title": "A mini PC using the Xbox Ally's AMD chip has been revealed by a Chinese brand",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/hardware/desktops/a-new-mini-pc-using-the-xbox-allys-amd-chip-has-been-revealed-but-most-of-us-probably-cant-buy-it",
+      "published_at": "2026-12-18T16:07:07+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Um mini PC usando o chip AMD do Xbox Ally foi revelado por uma marca chinesa"
+    },
+    {
+      "title": "ChatGPT's voice mode can see now too",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too",
+      "published_at": "2026-12-18T16:03:45+00:00",
       "tema": "infrastructure",
-      "title_pt": "Data center gigante de IA da Meta põe à prova a nova lei de licenciamento do Congresso dos EUA"
+      "title_pt": "O modo de voz do ChatGPT também pode ser visto agora"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "published_at": "2026-12-18T01:32:25+00:00",
-      "tema": "ai-models",
-      "title_pt": "Thinking Machines lança seu modelo de IA em tempo real em prévia limitada, cerca de sete meses após mostrá-lo"
-    },
-    {
-      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write",
-      "published_at": "2026-12-18T01:10:44+00:00",
-      "tema": "apple",
-      "title_pt": "Claude, da Anthropic, ganha ditado Quick Write e tradução ao vivo"
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "Ambições indianas em deep tech colidem com o apetite por risco dos fundos de venture capital"
-    },
-    {
-      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island",
-      "published_at": "2026-12-18T00:46:09+00:00",
-      "tema": "apple",
-      "title_pt": "iPhone 18e pode ganhar tela de 6,3 polegadas e Dynamic Island"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "published_at": "2026-12-18T00:37:57+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Pessoas estão viralizando ao transformar o GPT-6.3 Astra numa máquina de vigilância"
-    },
-    {
-      "title": "6 underappreciated games to buy in the Steam Winter Sale",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale",
-      "published_at": "2026-12-18T00:27:20+00:00",
+      "title": "Give yourself a game security primer with GDC's anti-cheat report",
+      "source": "Game Developer",
+      "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+      "published_at": "2026-12-18T16:03:06+00:00",
       "tema": "games",
-      "title_pt": "6 jogos subestimados para comprar na promoção de inverno do Steam"
+      "title_pt": "Dê a si mesmo uma introdução à segurança do jogo com o relatório anti-cheat da GDC"
     },
     {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "published_at": "2026-12-17T23:52:44+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Nova York aprova lei de proteção a entregas que limitaria entregas de terceiros da Amazon"
-    },
-    {
-      "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/daily-december-17-2026",
-      "published_at": "2026-12-17T23:25:09+00:00",
-      "tema": "apple",
-      "title_pt": "9to5Mac Daily: 17 de dezembro de 2026 – o que vem a seguir para o Vision Pro?"
-    },
-    {
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
-      "published_at": "2026-12-17T23:18:08+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os equipamentos que estão me ajudando a virar um viajante minimalista"
-    },
-    {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "title": "OpenAI adds live video chat to ChatGPT",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
-      "published_at": "2026-12-17T22:55:45+00:00",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "published_at": "2026-12-18T16:00:00+00:00",
       "tema": "ai-models",
-      "title_pt": "Acidente com Cybercab da Tesla no Texas ocorre em meio à expansão dos robotáxis"
+      "title_pt": "OpenAI adiciona chat de vídeo ao vivo ao ChatGPT"
     },
     {
-      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed",
-      "published_at": "2026-12-17T22:38:11+00:00",
-      "tema": "apple",
-      "title_pt": "Apple TV teve seu maior ano até aqui: veja o que você pode ter perdido"
-    },
-    {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
-      "published_at": "2026-12-17T21:45:45+00:00",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "published_at": "2026-12-18T16:00:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "OpenAI teria adiado alto-falante inteligente enquanto avalia uso empresarial"
+      "title_pt": "Um Kill Switch para chips AI é um pesadelo de segurança"
+    },
+    {
+      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Pesquisadores do Texas mostram que o resfriamento de data center de IA em circuito fechado reduz o consumo de água a quase zero com modelo digital 3D"
+    },
+    {
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+      "published_at": "2026-12-18T15:47:52+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os smartphones são dispositivos para duas mãos há anos – dobráveis ​​largos tornam isso oficial"
+    },
+    {
+      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features",
+      "published_at": "2026-12-18T15:47:10+00:00",
+      "tema": "apple",
+      "title_pt": "ChatGPT Dots obtém três novos recursos no iPhone, Mac e Apple Watch"
+    },
+    {
+      "title": "When is having two built-in drives better than one for your PC?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc",
+      "published_at": "2026-12-18T15:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Quando é melhor ter duas unidades integradas do que uma para o seu PC?"
+    },
+    {
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "published_at": "2026-12-18T15:42:36+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os dispositivos de streaming mais recentes da Amazon estão com mais de 50% de desconto no momento"
+    },
+    {
+      "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting",
+      "published_at": "2026-12-18T15:37:47+00:00",
+      "tema": "apple",
+      "title_pt": "O novo Siri AI do watchOS 27 é uma atualização, mas mudei esta configuração"
+    },
+    {
+      "title": "007 First Light is getting a sequel",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "published_at": "2026-12-18T15:22:32+00:00",
+      "tema": "infrastructure",
+      "title_pt": "007 First Light ganhará sequência"
+    },
+    {
+      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+      "published_at": "2026-12-18T15:15:59+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Strix Halo e Gorgon Halo ainda estão conquistando novas vitórias em design, mas RAM extra não pode resolver a lacuna computacional da AMD"
+    },
+    {
+      "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+      "source": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+      "published_at": "2026-12-18T15:12:30+00:00",
+      "tema": "games",
+      "title_pt": "GTA 6 ajuda a impulsionar o índice de vendas no varejo do Reino Unido em 0,3% em novembro, informa o ONS"
+    },
+    {
+      "title": "The Snap Specs are a disaster",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "published_at": "2026-12-18T15:09:21+00:00",
+      "tema": "infrastructure",
+      "title_pt": "As Snap Specs são um desastre"
+    },
+    {
+      "title": "How does a ‘Gaming PC’ Company Handle Mini PC Workstations?",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3309975/how-does-a-gaming-pc-company-handle-mini-pc-workstations.html",
+      "published_at": "2026-12-18T14:28:15+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Como uma empresa de ‘PC para jogos’ lida com estações de trabalho Mini PC?"
+    },
+    {
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "published_at": "2026-12-18T14:00:01+00:00",
+      "tema": "physical-ai",
+      "title_pt": "Por que Tonga está apostando na energia vulcânica subaquática"
+    },
+    {
+      "title": "Disney picked an IMAX fight with Dune. Avengers fans lost",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3311459/disney-sacrificed-avengers-doomsdays-imax-debut-fans-deserve-better.html",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A Disney escolheu uma briga IMAX com Dune. Fãs dos Vingadores perdidos"
     }
   ]
 }
