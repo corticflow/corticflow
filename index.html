@@ -626,6 +626,20 @@ html[data-theme="light"] .lang button.active{background:linear-gradient(135deg,#
   .lang-meta button{padding:5px 10px;font-size:.74rem;line-height:1.15}
   .meta-line #clock{font-size:.68rem}
 }
+
+/* ===== glitch header mobile: shrink sem salto (2026-12-18) ===== */
+/* causa: header sticky no fluxo encolhia ~40px de uma vez (meta-line display:none)
+   e o scroll anchoring puxava scrollY de volta abaixo do limiar, ligando/desligando
+   .scrolled em loop bem quando o ticker comecava a sumir. Correcao: colapso suave
+   da meta-line, transicoes de layout sem overshoot elastico, sem scroll anchoring
+   e histerese no JS (liga >96px, desliga <28px). */
+html,body{overflow-anchor:none}
+.meta-line{max-height:44px;overflow:hidden;transition:max-height .5s cubic-bezier(.22,1,.36,1),opacity .32s ease,padding .5s cubic-bezier(.22,1,.36,1)}
+header.scrolled .meta-line{display:flex;max-height:0;opacity:0;padding-top:0;padding-bottom:0;pointer-events:none}
+.header-in{transition:padding .5s cubic-bezier(.22,1,.36,1)}
+.brand{transition:font-size .5s cubic-bezier(.22,1,.36,1)}
+.brand img{transition:width .5s cubic-bezier(.22,1,.36,1),height .5s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.34,1.56,.64,1)}
+@media(prefers-reduced-motion:reduce){.meta-line,.header-in,.brand,.brand img{transition:none}}
 </style>
 </head>
 <body>
@@ -1095,7 +1109,8 @@ function parallaxLoop(){
 function onScrollFrame(){
   ticking = false;
   const y = window.scrollY || 0;
-  document.querySelector('header')?.classList.toggle('scrolled', y > 70);
+  const headerEl = document.querySelector('header');
+  if(headerEl){ if(y > 96) headerEl.classList.add('scrolled'); else if(y < 28) headerEl.classList.remove('scrolled'); }
   if(REDUCED) return;
   const vh = window.innerHeight;
   const strength = window.innerWidth <= 760 ? 0.022 : 0.09;
