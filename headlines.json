@@ -1,166 +1,147 @@
 {
-  "generated_at": "2026-12-18T16:16:29.848278+00:00",
+  "generated_at": "2026-12-18T20:43:52.219198+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing",
-      "published_at": "2026-12-18T16:15:00+00:00",
-      "tema": "apple",
-      "title_pt": "ChatGPT Voice obtém dois recursos do iPhone que faltavam no GPT-Live no lançamento"
+      "link": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model",
+      "published_at": "2026-12-18T20:42:33+00:00",
+      "tema": "apple"
     },
     {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-      "source": "9to5Mac",
-      "link": "https://9to5google.com/2026/12/18/gemini-helium",
-      "published_at": "2026-12-18T16:10:54+00:00",
-      "tema": "apple",
-      "title_pt": "Google anuncia ‘Gemini Helium’ para substituir o hidrogênio com um mês de idade"
-    },
-    {
-      "title": "A mini PC using the Xbox Ally's AMD chip has been revealed by a Chinese brand",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/hardware/desktops/a-new-mini-pc-using-the-xbox-allys-amd-chip-has-been-revealed-but-most-of-us-probably-cant-buy-it",
-      "published_at": "2026-12-18T16:07:07+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Um mini PC usando o chip AMD do Xbox Ally foi revelado por uma marca chinesa"
-    },
-    {
-      "title": "ChatGPT's voice mode can see now too",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too",
-      "published_at": "2026-12-18T16:03:45+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O modo de voz do ChatGPT também pode ser visto agora"
-    },
-    {
-      "title": "Give yourself a game security primer with GDC's anti-cheat report",
-      "source": "Game Developer",
-      "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
-      "published_at": "2026-12-18T16:03:06+00:00",
-      "tema": "games",
-      "title_pt": "Dê a si mesmo uma introdução à segurança do jogo com o relatório anti-cheat da GDC"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "OpenAI adiciona chat de vídeo ao vivo ao ChatGPT"
-    },
-    {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Um Kill Switch para chips AI é um pesadelo de segurança"
-    },
-    {
-      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Pesquisadores do Texas mostram que o resfriamento de data center de IA em circuito fechado reduz o consumo de água a quase zero com modelo digital 3D"
-    },
-    {
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
-      "published_at": "2026-12-18T15:47:52+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os smartphones são dispositivos para duas mãos há anos – dobráveis ​​largos tornam isso oficial"
-    },
-    {
-      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "title": "Apple Ordered to Pay $2 in Legal Dispute",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features",
-      "published_at": "2026-12-18T15:47:10+00:00",
-      "tema": "apple",
-      "title_pt": "ChatGPT Dots obtém três novos recursos no iPhone, Mac e Apple Watch"
+      "link": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute",
+      "published_at": "2026-12-18T20:40:27+00:00",
+      "tema": "apple"
     },
     {
-      "title": "When is having two built-in drives better than one for your PC?",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc",
-      "published_at": "2026-12-18T15:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Quando é melhor ter duas unidades integradas do que uma para o seu PC?"
-    },
-    {
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "published_at": "2026-12-18T15:42:36+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os dispositivos de streaming mais recentes da Amazon estão com mais de 50% de desconto no momento"
-    },
-    {
-      "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+      "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting",
-      "published_at": "2026-12-18T15:37:47+00:00",
-      "tema": "apple",
-      "title_pt": "O novo Siri AI do watchOS 27 é uma atualização, mas mudei esta configuração"
+      "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute",
+      "published_at": "2026-12-18T20:30:50+00:00",
+      "tema": "apple"
     },
     {
-      "title": "007 First Light is getting a sequel",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "published_at": "2026-12-18T15:22:32+00:00",
-      "tema": "infrastructure",
-      "title_pt": "007 First Light ganhará sequência"
-    },
-    {
-      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
-      "published_at": "2026-12-18T15:15:59+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Strix Halo e Gorgon Halo ainda estão conquistando novas vitórias em design, mas RAM extra não pode resolver a lacuna computacional da AMD"
+      "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "published_at": "2026-12-18T20:30:00+00:00",
+      "tema": "pc-windows"
     },
     {
-      "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
-      "source": "GamesIndustry.biz",
-      "link": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-      "published_at": "2026-12-18T15:12:30+00:00",
-      "tema": "games",
-      "title_pt": "GTA 6 ajuda a impulsionar o índice de vendas no varejo do Reino Unido em 0,3% em novembro, informa o ONS"
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "published_at": "2026-12-18T20:18:18+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "SpaceX will attempt a Starship double catch again this weekend",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend",
+      "published_at": "2026-12-18T20:16:46+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
+      "published_at": "2026-12-18T20:04:21+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+      "published_at": "2026-12-18T20:02:02+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "published_at": "2026-12-18T20:01:20+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "Apple TV has five hit shows named TV’s best of the year",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year",
+      "published_at": "2026-12-18T19:58:53+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood",
+      "published_at": "2026-12-18T19:40:03+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
+      "published_at": "2026-12-18T19:29:10+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery",
+      "published_at": "2026-12-18T19:09:19+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Our picks for the best Play Anywhere titles you should get in the XBOX Countdown Sale",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/these-are-the-best-games-to-buy-in-the-xbox-countdown-sale-and-they-all-have-play-anywhere-support",
+      "published_at": "2026-12-18T19:00:09+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Powering Progress With Renewable Energy",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "published_at": "2026-12-18T19:00:01+00:00",
+      "tema": "physical-ai"
+    },
+    {
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands",
+      "published_at": "2026-12-18T18:41:54+00:00",
+      "tema": "infrastructure"
     },
     {
       "title": "The Snap Specs are a disaster",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "published_at": "2026-12-18T15:09:21+00:00",
+      "published_at": "2026-12-18T18:26:10+00:00",
       "tema": "infrastructure",
       "title_pt": "As Snap Specs são um desastre"
     },
     {
-      "title": "How does a ‘Gaming PC’ Company Handle Mini PC Workstations?",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3309975/how-does-a-gaming-pc-company-handle-mini-pc-workstations.html",
-      "published_at": "2026-12-18T14:28:15+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Como uma empresa de ‘PC para jogos’ lida com estações de trabalho Mini PC?"
+      "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et",
+      "published_at": "2026-12-18T18:14:42+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "published_at": "2026-12-18T14:00:01+00:00",
-      "tema": "physical-ai",
-      "title_pt": "Por que Tonga está apostando na energia vulcânica subaquática"
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+      "published_at": "2026-12-18T17:59:32+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "Disney picked an IMAX fight with Dune. Avengers fans lost",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3311459/disney-sacrificed-avengers-doomsdays-imax-debut-fans-deserve-better.html",
-      "published_at": "2026-12-18T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A Disney escolheu uma briga IMAX com Dune. Fãs dos Vingadores perdidos"
+      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "published_at": "2026-12-18T17:55:10+00:00",
+      "tema": "games"
     }
   ]
 }
