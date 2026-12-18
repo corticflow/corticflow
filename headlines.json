@@ -1,13 +1,69 @@
 {
-  "generated_at": "2026-12-18T00:25:57.718288+00:00",
+  "generated_at": "2026-12-18T05:49:54.320829+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump",
-      "published_at": "2026-12-18T00:09:50+00:00",
+      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown",
+      "published_at": "2026-12-18T03:18:29+00:00",
       "tema": "apple"
+    },
+    {
+      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar",
+      "published_at": "2026-12-18T02:58:07+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published_at": "2026-12-18T02:01:55+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write",
+      "published_at": "2026-12-18T01:10:44+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "published_at": "2026-12-18T01:02:00+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island",
+      "published_at": "2026-12-18T00:46:09+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published_at": "2026-12-18T00:37:57+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "6 underappreciated games to buy in the Steam Winter Sale",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale",
+      "published_at": "2026-12-18T00:27:20+00:00",
+      "tema": "games"
     },
     {
       "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
@@ -21,13 +77,6 @@
       "source": "The Verge",
       "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
       "published_at": "2026-12-17T23:52:44+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "published_at": "2026-12-17T23:25:50+00:00",
       "tema": "infrastructure"
     },
     {
@@ -52,25 +101,11 @@
       "tema": "infrastructure"
     },
     {
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "published_at": "2026-12-17T23:04:20+00:00",
-      "tema": "infrastructure"
-    },
-    {
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
       "published_at": "2026-12-17T22:55:45+00:00",
       "tema": "ai-models"
-    },
-    {
-      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259",
-      "published_at": "2026-12-17T22:44:08+00:00",
-      "tema": "apple"
     },
     {
       "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
@@ -80,32 +115,11 @@
       "tema": "apple"
     },
     {
-      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico",
-      "published_at": "2026-12-17T22:35:28+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
-      "published_at": "2026-12-17T22:16:36+00:00",
-      "tema": "ai-models"
-    },
-    {
       "title": "NYC passes bill limiting Amazon's control over delivery drivers",
       "source": "Engadget",
       "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers",
       "published_at": "2026-12-17T22:15:00+00:00",
       "tema": "infrastructure"
-    },
-    {
-      "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app",
-      "published_at": "2026-12-17T22:14:07+00:00",
-      "tema": "apple"
     },
     {
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -127,20 +141,6 @@
       "link": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not",
       "published_at": "2026-12-17T21:04:26+00:00",
       "tema": "games"
-    },
-    {
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
-      "published_at": "2026-12-17T21:03:48+00:00",
-      "tema": "ai-models"
-    },
-    {
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
-      "published_at": "2026-12-17T20:51:14+00:00",
-      "tema": "infrastructure"
     }
   ]
 }
