@@ -1,147 +1,166 @@
 {
-  "generated_at": "2026-12-18T20:43:52.219198+00:00",
+  "generated_at": "2026-12-18T23:56:26.561438+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model",
-      "published_at": "2026-12-18T20:42:33+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Apple Ordered to Pay $2 in Legal Dispute",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute",
-      "published_at": "2026-12-18T20:40:27+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute",
-      "published_at": "2026-12-18T20:30:50+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-      "published_at": "2026-12-18T20:30:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
       "source": "The Verge",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "published_at": "2026-12-18T20:18:18+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "SpaceX will attempt a Starship double catch again this weekend",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend",
-      "published_at": "2026-12-18T20:16:46+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
-      "published_at": "2026-12-18T20:04:21+00:00",
-      "tema": "games"
-    },
-    {
-      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-      "published_at": "2026-12-18T20:02:02+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-      "published_at": "2026-12-18T20:01:20+00:00",
-      "tema": "games"
-    },
-    {
-      "title": "Apple TV has five hit shows named TV’s best of the year",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year",
-      "published_at": "2026-12-18T19:58:53+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood",
-      "published_at": "2026-12-18T19:40:03+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
-      "published_at": "2026-12-18T19:29:10+00:00",
-      "tema": "ai-models"
-    },
-    {
-      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery",
-      "published_at": "2026-12-18T19:09:19+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Our picks for the best Play Anywhere titles you should get in the XBOX Countdown Sale",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/these-are-the-best-games-to-buy-in-the-xbox-countdown-sale-and-they-all-have-play-anywhere-support",
-      "published_at": "2026-12-18T19:00:09+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Powering Progress With Renewable Energy",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-      "published_at": "2026-12-18T19:00:01+00:00",
-      "tema": "physical-ai"
-    },
-    {
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands",
-      "published_at": "2026-12-18T18:41:54+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "The Snap Specs are a disaster",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "published_at": "2026-12-18T18:26:10+00:00",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "published_at": "2026-12-18T23:47:42+00:00",
       "tema": "infrastructure",
-      "title_pt": "As Snap Specs são um desastre"
+      "title_pt": "O suporte a aplicativos Linux corrige um dos maiores problemas do Google Books"
     },
     {
-      "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
+      "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/18/daily-december-18-2026",
+      "published_at": "2026-12-18T23:46:40+00:00",
+      "tema": "apple",
+      "title_pt": "9to5Mac Daily: 18 de dezembro de 2026 – detalhes do iPhone 18, atualização do Apple Sports"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "tema": "ai-models",
+      "title_pt": "A estrela de a16z, Martin Casado, explica por que não devemos temer um apocalipse de segurança de IA"
+    },
+    {
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case",
+      "published_at": "2026-12-18T23:41:56+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Soldado absolvido de acusações de uso de informações privilegiadas em caso histórico da Polymarket"
+    },
+    {
+      "title": "6 tech gifts for the dad who has everything",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et",
-      "published_at": "2026-12-18T18:14:42+00:00",
-      "tema": "infrastructure"
+      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything",
+      "published_at": "2026-12-18T23:36:58+00:00",
+      "tema": "infrastructure",
+      "title_pt": "6 presentes tecnológicos para o pai que tem tudo"
     },
     {
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "source": "Ars Technica",
-      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
-      "published_at": "2026-12-18T17:59:32+00:00",
-      "tema": "infrastructure"
+      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
+      "published_at": "2026-12-18T23:23:02+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Químicos transformam dióxido de carbono do ar em plástico reciclável"
     },
     {
-      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "published_at": "2026-12-18T17:55:10+00:00",
-      "tema": "games"
+      "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video",
+      "published_at": "2026-12-18T23:07:29+00:00",
+      "tema": "apple",
+      "title_pt": "ChatGPT Voice obtém vídeo ao vivo com o novo modelo GPT-Live-1.2"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-18T23:04:08+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O controle de voz Skydive do ChatGPT agora está no Windows"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+      "published_at": "2026-12-18T22:55:08+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A estação PBS aprendeu “lições importantes” após perder acesso a 50 TB de dados"
+    },
+    {
+      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection",
+      "published_at": "2026-12-18T22:49:55+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Fender altera as instruções de sua loja online para agentes de IA após acusações de injeção imediata"
+    },
+    {
+      "title": "Apple News+ puzzles are now available in more countries",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries",
+      "published_at": "2026-12-18T22:42:00+00:00",
+      "tema": "apple",
+      "title_pt": "Os quebra-cabeças do Apple News+ agora estão disponíveis em mais países"
+    },
+    {
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+      "published_at": "2026-12-18T22:30:13+00:00",
+      "tema": "ai-models",
+      "title_pt": "Os retornos da Sequoia se sustentam, mas a maioria de seus pares não, indica o portfólio da UC"
+    },
+    {
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion",
+      "published_at": "2026-12-18T22:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A Verizon está oferecendo pacotes em nossos telefones Android favoritos"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "tema": "ai-models",
+      "title_pt": "EFF pede ao Google para permitir que todos desliguem a IA na Pesquisa e lança uma extensão de remoção de IA"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "published_at": "2026-12-18T21:59:31+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Mãe processa o Google, diz que Gêmeos incentivou a filha adolescente a fugir"
+    },
+    {
+      "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios",
+      "published_at": "2026-12-18T21:34:12+00:00",
+      "tema": "apple",
+      "title_pt": "O WhatsApp está testando uma reformulação bem-vinda de sua barra de bate-papo no iOS"
+    },
+    {
+      "title": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
+      "published_at": "2026-12-18T21:33:11+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Um bug ‘sujo’ do Linux de 8 anos acabou de obter uma exploração de root funcional"
+    },
+    {
+      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+      "published_at": "2026-12-18T21:30:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "GPUs AMD de 15 anos recebem uma atualização Vulkan graças a um desenvolvedor solitário da Valve"
+    },
+    {
+      "title": "Why you shouldn't trust every CAPTCHA you see",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha",
+      "published_at": "2026-12-18T21:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Por que você não deve confiar em cada CAPTCHA que vê"
+    },
+    {
+      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+      "published_at": "2026-12-18T21:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A Micron atinge uma impressionante margem bruta de 86,7% após um salto de 621% impulsionado pelo aumento do preço da memória"
     }
   ]
 }
