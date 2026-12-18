@@ -25,7 +25,9 @@ jobs:
           python-version: '3.11'
 
       - name: Gerar headlines.json dos RSS
-        run: python scripts/headlines.py
+        env:
+            GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          run: python scripts/headlines.py
 
       - name: Commit and Push Changes
         run: |
