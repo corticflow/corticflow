@@ -1,19 +1,138 @@
 {
-  "generated_at": "2026-12-17T20:58:55.838163+00:00",
+  "generated_at": "2026-12-18T00:25:57.718288+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Mercor acknowledges customers paused projects after security incident",
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump",
+      "published_at": "2026-12-18T00:09:50+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+      "published_at": "2026-12-18T00:09:49+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "published_at": "2026-12-17T23:52:44+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "published_at": "2026-12-17T23:25:50+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us",
+      "published_at": "2026-12-17T23:25:27+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/17/daily-december-17-2026",
+      "published_at": "2026-12-17T23:25:09+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
+      "published_at": "2026-12-17T23:18:08+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "published_at": "2026-12-17T23:04:20+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
-      "published_at": "2026-12-17T20:58:38+00:00",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+      "published_at": "2026-12-17T22:55:45+00:00",
       "tema": "ai-models"
     },
     {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259",
+      "published_at": "2026-12-17T22:44:08+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed",
+      "published_at": "2026-12-17T22:38:11+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico",
+      "published_at": "2026-12-17T22:35:28+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
-      "published_at": "2026-12-17T20:52:29+00:00",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "published_at": "2026-12-17T22:16:36+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers",
+      "published_at": "2026-12-17T22:15:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app",
+      "published_at": "2026-12-17T22:14:07+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "published_at": "2026-12-17T21:45:45+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "published_at": "2026-12-17T21:19:42+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not",
+      "published_at": "2026-12-17T21:04:26+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+      "published_at": "2026-12-17T21:03:48+00:00",
       "tema": "ai-models"
     },
     {
@@ -22,125 +141,6 @@
       "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
       "published_at": "2026-12-17T20:51:14+00:00",
       "tema": "infrastructure"
-    },
-    {
-      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
-      "published_at": "2026-12-17T20:49:56+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him",
-      "published_at": "2026-12-17T20:47:10+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award",
-      "published_at": "2026-12-17T20:46:05+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "GTA VI had the biggest game launch in US history",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "published_at": "2026-12-17T20:38:38+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-      "published_at": "2026-12-17T20:30:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
-      "published_at": "2026-12-17T20:17:58+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Apple says iPhone XS Max is now obsolete",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete",
-      "published_at": "2026-12-17T20:06:07+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "published_at": "2026-12-17T20:01:21+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Consumer external SSD prices plunge by up to 60% in Japan",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-      "published_at": "2026-12-17T20:00:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Micron announces $25 billion HBM packaging facility in New York state",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
-      "published_at": "2026-12-17T20:00:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-      "published_at": "2026-12-17T19:55:41+00:00",
-      "tema": "ai-models"
-    },
-    {
-      "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits",
-      "published_at": "2026-12-17T19:38:52+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own",
-      "published_at": "2026-12-17T19:36:49+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "RTX Spark Laptops Are Built for Creating, Local AI, and Gaming. Here’s How",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3313432/rtx-spark-laptops-are-built-for-creating-local-ai-and-gaming-heres-how.html",
-      "published_at": "2026-12-17T19:30:27+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
-      "published_at": "2026-12-17T19:18:22+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "published_at": "2026-12-17T19:13:08+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete",
-      "published_at": "2026-12-17T19:06:04+00:00",
-      "tema": "apple"
     }
   ]
 }
