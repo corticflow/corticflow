@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-18T23:56:26.561438+00:00",
+  "generated_at": "2026-12-19T04:41:58.747547+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+      "published_at": "2026-12-19T02:45:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Os líderes de segurança cibernética não estão bem"
+    },
+    {
+      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+      "published_at": "2026-12-19T02:24:49+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Meta pode usar suas conversas do Muse para personalizar anúncios no Facebook e Instagram"
+    },
+    {
+      "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit",
+      "published_at": "2026-12-19T01:54:37+00:00",
+      "tema": "apple",
+      "title_pt": "Apple cita a própria defesa da OpenAI contra xAI na tentativa de rejeitar a contra-ação"
+    },
+    {
+      "title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/18/govee-security-flaws",
+      "published_at": "2026-12-19T01:15:37+00:00",
+      "tema": "apple",
+      "title_pt": "Falhas de segurança do Govee expuseram 37 milhões de dispositivos domésticos inteligentes"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
+      "published_at": "2026-12-19T01:10:18+00:00",
+      "tema": "ai-models",
+      "title_pt": "O que Colossal não disse sobre seus lobos terríveis"
+    },
+    {
+      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on",
+      "published_at": "2026-12-19T00:11:02+00:00",
+      "tema": "games",
+      "title_pt": "Dean Hall lançou um novo jogo de gerenciamento de submarinos e uma nova plataforma de jogos para lançá-lo"
+    },
     {
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
       "source": "The Verge",
@@ -91,28 +139,12 @@
       "title_pt": "Os quebra-cabeças do Apple News+ agora estão disponíveis em mais países"
     },
     {
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
-      "published_at": "2026-12-18T22:30:13+00:00",
-      "tema": "ai-models",
-      "title_pt": "Os retornos da Sequoia se sustentam, mas a maioria de seus pares não, indica o portfólio da UC"
-    },
-    {
       "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
       "source": "Wired",
       "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion",
       "published_at": "2026-12-18T22:30:00+00:00",
       "tema": "infrastructure",
       "title_pt": "A Verizon está oferecendo pacotes em nossos telefones Android favoritos"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-      "published_at": "2026-12-18T22:19:44+00:00",
-      "tema": "ai-models",
-      "title_pt": "EFF pede ao Google para permitir que todos desliguem a IA na Pesquisa e lança uma extensão de remoção de IA"
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -123,44 +155,12 @@
       "title_pt": "Mãe processa o Google, diz que Gêmeos incentivou a filha adolescente a fugir"
     },
     {
-      "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios",
-      "published_at": "2026-12-18T21:34:12+00:00",
-      "tema": "apple",
-      "title_pt": "O WhatsApp está testando uma reformulação bem-vinda de sua barra de bate-papo no iOS"
-    },
-    {
       "title": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
       "source": "PCWorld",
       "link": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
       "published_at": "2026-12-18T21:33:11+00:00",
       "tema": "pc-windows",
       "title_pt": "Um bug ‘sujo’ do Linux de 8 anos acabou de obter uma exploração de root funcional"
-    },
-    {
-      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
-      "published_at": "2026-12-18T21:30:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "GPUs AMD de 15 anos recebem uma atualização Vulkan graças a um desenvolvedor solitário da Valve"
-    },
-    {
-      "title": "Why you shouldn't trust every CAPTCHA you see",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha",
-      "published_at": "2026-12-18T21:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Por que você não deve confiar em cada CAPTCHA que vê"
-    },
-    {
-      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-      "published_at": "2026-12-18T21:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A Micron atinge uma impressionante margem bruta de 86,7% após um salto de 621% impulsionado pelo aumento do preço da memória"
     }
   ]
 }
