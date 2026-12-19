@@ -1,146 +1,166 @@
 {
-  "generated_at": "2026-12-19T19:01:31.561371+00:00",
+  "generated_at": "2026-12-19T22:11:19.661378+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "These Android apps can stop video playback when you accidentally fall asleep",
+      "title": "Apple says its Siri team is building the ‘next generation of agents’",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
+      "published_at": "2026-12-19T22:11:01+00:00",
+      "tema": "apple",
+      "title_pt": "A Apple diz que sua equipe Siri está construindo a ‘próxima geração de agentes’"
+    },
+    {
+      "title": "What's the difference between a power strip and a surge protector?",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep",
-      "published_at": "2026-12-19T18:45:00+00:00",
-      "tema": "infrastructure"
+      "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences",
+      "published_at": "2026-12-19T22:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Qual é a diferença entre um filtro de linha e um filtro de linha?"
+    },
+    {
+      "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive",
+      "published_at": "2026-12-19T21:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Tudo no seu PS5 você pode (e não pode) armazenar em uma unidade externa USB"
+    },
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
+      "published_at": "2026-12-19T21:26:42+00:00",
+      "tema": "ai-models",
+      "title_pt": "O veto de Kathy Hochul parece uma boa notícia para a proibição de preços de vigilância em Nova York"
+    },
+    {
+      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup",
+      "published_at": "2026-12-19T21:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "4 truques úteis para aproveitar ao máximo o botão rápido do seu Samsung Galaxy Watch"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "tema": "ai-models",
+      "title_pt": "O denunciante da FAA diz que o lançamento da IA ​​está deixando os controladores de tráfego aéreo ‘confusos e frustrados’"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data",
+      "published_at": "2026-12-19T20:30:00+00:00",
+      "tema": "apple",
+      "title_pt": "Indie App Spotlight: ‘Health Stats’ oferece uma recapitulação de final de ano dos dados do Apple Health"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "tema": "ai-models",
+      "title_pt": "A Anthropic está restringindo a pesquisa de IA por segurança – ou para “dar uma cotovelada” em seus concorrentes?"
     },
     {
       "title": "Our favorite Installer things of 2026",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "published_at": "2026-12-19T18:42:05+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "How your phone's photos reveal your location through metadata",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata",
-      "published_at": "2026-12-19T18:15:00+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Nossos itens de instalação favoritos de 2026"
     },
     {
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
       "source": "The Verge",
       "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
       "published_at": "2026-12-19T18:00:18+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "6 Subaru Trailseeker features we wish every car had",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had",
-      "published_at": "2026-12-19T18:00:00+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
-      "published_at": "2026-12-19T18:00:00+00:00",
-      "tema": "ai-models"
+      "tema": "infrastructure",
+      "title_pt": "Estes são nossos presentes favoritos em promoção que você ainda pode comprar antes do Natal"
     },
     {
       "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
       "source": "PC Gamer",
       "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone",
       "published_at": "2026-12-19T18:00:00+00:00",
-      "tema": "games"
+      "tema": "games",
+      "title_pt": "Metal Gear Solid 1 obtém renderização de 60fps enquanto fãs heróicos atingem um novo marco no mod"
     },
     {
       "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code",
       "published_at": "2026-12-19T17:55:45+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season",
-      "published_at": "2026-12-19T17:23:18+00:00",
-      "tema": "ai-models"
-    },
-    {
-      "title": "Grok Build can now run Xcode on a virtual Mac",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps",
-      "published_at": "2026-12-19T17:00:55+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Perplexity for Mac agora pode importar sua configuração do Codex e Claude Code"
     },
     {
       "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
       "published_at": "2026-12-19T16:50:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar",
-      "published_at": "2026-12-19T16:30:57+00:00",
-      "tema": "apple"
+      "tema": "pc-windows",
+      "title_pt": "Raspberry Pi confirma que fechará sua loja principal em Cambridge"
     },
     {
       "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
       "published_at": "2026-12-19T16:20:00+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "A escassez de memória faz com que novos PCs para jogos sejam enviados com RAM usada"
     },
     {
       "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
       "published_at": "2026-12-19T15:50:00+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "As novas regras da Nvidia forçam as nuvens de IA a rastrear quem realmente aluga suas GPUs de IA"
     },
     {
       "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations",
-      "published_at": "2026-12-19T15:34:46+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "The next Avengers film is coming… but what is Secret Wars?",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html",
-      "published_at": "2026-12-19T14:00:20+00:00",
-      "tema": "pc-windows"
+      "published_at": "2026-12-19T15:34:35+00:00",
+      "tema": "apple",
+      "title_pt": "Apple Store na área da Filadélfia fechando temporariamente no próximo mês"
     },
     {
       "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released",
       "published_at": "2026-12-19T14:00:12+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Notícias principais: iOS 27.3 lançado, iOS 27.4 Beta, reformulações do Apple Watch e muito mais"
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/california-deepfake-law",
+      "published_at": "2026-12-19T14:00:01+00:00",
+      "tema": "physical-ai",
+      "title_pt": "Califórnia obriga Big Tech a rotular mídia para revelar deepfakes"
     },
     {
       "title": "ASUS's XG34 OLED ultrawide is ideal for gamers, but is it worth a $100 upcharge?",
       "source": "Windows Central",
       "link": "https://www.windowscentral.com/hardware/asus/asus-rog-strix-oled-xg34wcdms-review",
       "published_at": "2026-12-19T14:00:00+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "O XG34 OLED ultralargo da ASUS é ideal para jogadores, mas vale a pena um aumento de US$ 100?"
     },
     {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
-      "published_at": "2026-12-19T13:00:00+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-      "source": "GamesIndustry.biz",
-      "link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-      "published_at": "2026-12-19T12:23:20+00:00",
-      "tema": "games"
+      "title": "The next Avengers film is coming… but what is Secret Wars?",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O próximo filme dos Vingadores está chegando… mas o que são Guerras Secretas?"
     }
   ]
 }
