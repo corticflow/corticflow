@@ -1,7 +1,133 @@
 {
-  "generated_at": "2026-12-19T04:41:58.747547+00:00",
+  "generated_at": "2026-12-19T14:54:17.936786+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+      "published_at": "2026-12-19T14:50:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
+      "published_at": "2026-12-19T14:30:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "The next Avengers film is coming… but what is Secret Wars?",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html",
+      "published_at": "2026-12-19T14:00:20+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released",
+      "published_at": "2026-12-19T14:00:12+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "5 family-friendly Apple TV features you should know about",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "ASUS's XG34 OLED ultrawide is ideal for gamers, but is it worth a $100 upcharge?",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/hardware/asus/asus-rog-strix-oled-xg34wcdms-review",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/3d-printing/save-up-to-39-percent-on-a-new-elegoo-3d-printer-before-the-holidays-starting-from-usd159-score-christmas-sale-discounts-on-top-resin-and-fdm-models-with-extra-savings-on-bundles-and-consumables",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "4 things to try when your Windows 11 search bar isn't working",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes",
+      "published_at": "2026-12-19T13:45:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "How long do LTO batteries last?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345037/lto-battery-how-long-last",
+      "published_at": "2026-12-19T13:30:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+      "source": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+      "published_at": "2026-12-19T12:23:20+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+      "published_at": "2026-12-19T12:15:32+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness",
+      "published_at": "2026-12-19T12:00:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "published_at": "2026-12-19T11:33:50+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "Best AT&T Plan (2026): From Value to Elite",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/best-atandt-plan",
+      "published_at": "2026-12-19T11:30:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Compare 20+ AI models side by side for life for a one-time $55.30 through 12/20",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314020/compare-20-ai-models-side-by-side-for-life-for-a-one-time-55-30-through-12-20.html",
+      "published_at": "2026-12-19T08:01:02+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "QuickBooks Desktop Pro Plus 2024 drops to $289.97 for a year of bookkeeping",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314002/quickbooks-desktop-pro-plus-2024-drops-to-289-97-for-a-year-of-bookkeeping.html",
+      "published_at": "2026-12-19T08:00:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Xbox's 'XP' teams up with Skydance for Warcraft, Halo cinematic adaptations",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/xboxs-xp-is-partnering-with-skydance-for-warcraft-halo-cinematic-adaptations-our-goal-with-every-adaptation-and-expansion-is-to-help-our-franchises-reach-more-people-create-deeper-connections-with-players",
+      "published_at": "2026-12-19T07:06:07+00:00",
+      "tema": "pc-windows"
+    },
     {
       "title": "Cybersecurity leaders are not alright",
       "source": "TechCrunch",
@@ -11,156 +137,11 @@
       "title_pt": "Os líderes de segurança cibernética não estão bem"
     },
     {
-      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
-      "published_at": "2026-12-19T02:24:49+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Meta pode usar suas conversas do Muse para personalizar anúncios no Facebook e Instagram"
-    },
-    {
-      "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit",
-      "published_at": "2026-12-19T01:54:37+00:00",
-      "tema": "apple",
-      "title_pt": "Apple cita a própria defesa da OpenAI contra xAI na tentativa de rejeitar a contra-ação"
-    },
-    {
-      "title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
+      "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/18/govee-security-flaws",
-      "published_at": "2026-12-19T01:15:37+00:00",
-      "tema": "apple",
-      "title_pt": "Falhas de segurança do Govee expuseram 37 milhões de dispositivos domésticos inteligentes"
-    },
-    {
-      "title": "What Colossal didn’t say about its dire wolves",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
-      "published_at": "2026-12-19T01:10:18+00:00",
-      "tema": "ai-models",
-      "title_pt": "O que Colossal não disse sobre seus lobos terríveis"
-    },
-    {
-      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on",
-      "published_at": "2026-12-19T00:11:02+00:00",
-      "tema": "games",
-      "title_pt": "Dean Hall lançou um novo jogo de gerenciamento de submarinos e uma nova plataforma de jogos para lançá-lo"
-    },
-    {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "published_at": "2026-12-18T23:47:42+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O suporte a aplicativos Linux corrige um dos maiores problemas do Google Books"
-    },
-    {
-      "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/daily-december-18-2026",
-      "published_at": "2026-12-18T23:46:40+00:00",
-      "tema": "apple",
-      "title_pt": "9to5Mac Daily: 18 de dezembro de 2026 – detalhes do iPhone 18, atualização do Apple Sports"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-      "published_at": "2026-12-18T23:43:27+00:00",
-      "tema": "ai-models",
-      "title_pt": "A estrela de a16z, Martin Casado, explica por que não devemos temer um apocalipse de segurança de IA"
-    },
-    {
-      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case",
-      "published_at": "2026-12-18T23:41:56+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Soldado absolvido de acusações de uso de informações privilegiadas em caso histórico da Polymarket"
-    },
-    {
-      "title": "6 tech gifts for the dad who has everything",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything",
-      "published_at": "2026-12-18T23:36:58+00:00",
-      "tema": "infrastructure",
-      "title_pt": "6 presentes tecnológicos para o pai que tem tudo"
-    },
-    {
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
-      "published_at": "2026-12-18T23:23:02+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Químicos transformam dióxido de carbono do ar em plástico reciclável"
-    },
-    {
-      "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video",
-      "published_at": "2026-12-18T23:07:29+00:00",
-      "tema": "apple",
-      "title_pt": "ChatGPT Voice obtém vídeo ao vivo com o novo modelo GPT-Live-1.2"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published_at": "2026-12-18T23:04:08+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O controle de voz Skydive do ChatGPT agora está no Windows"
-    },
-    {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-      "published_at": "2026-12-18T22:55:08+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A estação PBS aprendeu “lições importantes” após perder acesso a 50 TB de dados"
-    },
-    {
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection",
-      "published_at": "2026-12-18T22:49:55+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Fender altera as instruções de sua loja online para agentes de IA após acusações de injeção imediata"
-    },
-    {
-      "title": "Apple News+ puzzles are now available in more countries",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries",
-      "published_at": "2026-12-18T22:42:00+00:00",
-      "tema": "apple",
-      "title_pt": "Os quebra-cabeças do Apple News+ agora estão disponíveis em mais países"
-    },
-    {
-      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion",
-      "published_at": "2026-12-18T22:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A Verizon está oferecendo pacotes em nossos telefones Android favoritos"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
-      "published_at": "2026-12-18T21:59:31+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Mãe processa o Google, diz que Gêmeos incentivou a filha adolescente a fugir"
-    },
-    {
-      "title": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
-      "published_at": "2026-12-18T21:33:11+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Um bug ‘sujo’ do Linux de 8 anos acabou de obter uma exploração de root funcional"
+      "link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting",
+      "published_at": "2026-12-19T01:56:53+00:00",
+      "tema": "apple"
     }
   ]
 }
