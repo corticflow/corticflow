@@ -1,46 +1,110 @@
 {
-  "generated_at": "2026-12-20T15:06:52.645137+00:00",
+  "generated_at": "2026-12-20T19:20:35.775690+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+      "title": "This common mistake could be eating gigabytes of your MacBook's storage",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage",
+      "published_at": "2026-12-20T18:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Este erro comum pode consumir gigabytes de armazenamento do seu MacBook"
+    },
+    {
+      "title": "The underrated pleasures of an internet radio",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio",
+      "published_at": "2026-12-20T18:34:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Os prazeres subestimados de uma rádio na Internet"
+    },
+    {
+      "title": "3 ways to reduce cord clutter in your car",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips",
+      "published_at": "2026-12-20T18:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "3 maneiras de reduzir a confusão de cabos em seu carro"
+    },
+    {
+      "title": "What are those white squares on top of traffic lights actually for?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose",
+      "published_at": "2026-12-20T18:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Para que servem aqueles quadrados brancos no topo dos semáforos?"
+    },
+    {
+      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan",
+      "published_at": "2026-12-20T17:44:44+00:00",
+      "tema": "apple",
+      "title_pt": "A Apple planeja abrir três recursos do iPhone para smartwatches de terceiros no Japão"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "tema": "ai-models",
+      "title_pt": "Timothée Chalamet fecha SNL com um apelo por proteções de IA"
+    },
+    {
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "published_at": "2026-12-20T17:18:10+00:00",
+      "tema": "games",
+      "title_pt": "Apenas 10 por cento do tempo de jogo do Steam em 2026 foi para novos lançamentos, já que os jogadores optam por jogos mais antigos"
+    },
+    {
+      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad",
+      "published_at": "2026-12-20T17:17:42+00:00",
+      "tema": "apple",
+      "title_pt": "iPhone Duo: três melhorias inspiradas no iPad que gostaria de ver no iOS 28"
+    },
+    {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business",
+      "published_at": "2026-12-20T17:05:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Mobilidade TechCrunch: de uma cervejaria a um negócio de caminhões sem motorista"
+    },
+    {
+      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
-      "published_at": "2026-12-20T14:50:00+00:00",
+      "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+      "published_at": "2026-12-20T16:31:45+00:00",
       "tema": "pc-windows",
-      "title_pt": "Dev cria um observador de impressão Bambu Lab melhor que não usa IA para impedir impressões com falha"
+      "title_pt": "Os EUA colocam na lista negra três empresas japonesas de IA apoiadas pela Nvidia por contrabando de chips e as adicionam à lista de entidades"
     },
     {
-      "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws",
-      "published_at": "2026-12-20T14:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os motoristas do Uber podem ter câmeras em seus carros e eles podem gravar você legalmente?"
-    },
-    {
-      "title": "How a Nest thermostat can help explain your energy bill",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill",
-      "published_at": "2026-12-20T14:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Como um termostato Nest pode ajudar a explicar sua conta de energia"
-    },
-    {
-      "title": "Open-source Stuttometer pinpoints PC game stutter causes in real time",
+      "title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers",
-      "published_at": "2026-12-20T14:30:00+00:00",
+      "link": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "published_at": "2026-12-20T16:25:00+00:00",
       "tema": "pc-windows",
-      "title_pt": "Stuttometer de código aberto identifica causas de travamento em jogos de PC em tempo real"
+      "title_pt": "As novas fontes de alimentação para PC incluem uma bateria integrada para manter o PC funcionando durante interrupções e apagões"
     },
     {
-      "title": "Change these Outlook settings to make it more like Gmail",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail",
-      "published_at": "2026-12-20T14:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Altere essas configurações do Outlook para torná-lo mais parecido com o Gmail"
+      "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+      "published_at": "2026-12-20T16:05:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Ucrânia lança robôs terrestres explosivos de drones aéreos para explodir abrigos russos"
+    },
+    {
+      "title": "Windows 11 Legacy BIOS retirement: 15 questions answered",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-is-retiring-legacy-bios-support-15-questions-answered",
+      "published_at": "2026-12-20T15:47:12+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Aposentadoria do BIOS legado do Windows 11: 15 perguntas respondidas"
     },
     {
       "title": "I tested and compared the ASUS XG34 and Alienware AW3426DW QD-OLED monitors",
@@ -49,14 +113,6 @@
       "published_at": "2026-12-20T14:00:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Testei e comparei os monitores ASUS XG34 e Alienware AW3426DW QD-OLED"
-    },
-    {
-      "title": "Redditor says a stranger keeps hijacking their 3D printer",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours",
-      "published_at": "2026-12-20T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Redditor diz que um estranho continua sequestrando sua impressora 3D"
     },
     {
       "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
@@ -105,62 +161,6 @@
       "published_at": "2026-12-20T11:06:00+00:00",
       "tema": "infrastructure",
       "title_pt": "10 melhores assinaturas de café (2026), testadas por Caffeine Hounds"
-    },
-    {
-      "title": "Windows 11 Pro & Office 2024 Pro Plus are just $43.98 for life through 12/20 with this code",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3314052/windows-11-pro-office-2024-pro-plus-are-just-43-98-for-life-through-12-20-with-this-code.html",
-      "published_at": "2026-12-20T08:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Windows 11 Pro e Office 2024 Pro Plus custam apenas US $ 43,98 vitalícios até 20/12 com este código"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published_at": "2026-12-20T00:06:08+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O ano em que a IA melhorou e a reação piorou"
-    },
-    {
-      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead",
-      "published_at": "2026-12-19T22:50:57+00:00",
-      "tema": "games",
-      "title_pt": "O programa Halo e o filme Warcraft não deram em nada, então o Xbox anuncia um filme Halo e um programa Warcraft"
-    },
-    {
-      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
-      "published_at": "2026-12-19T22:41:42+00:00",
-      "tema": "games",
-      "title_pt": "Os novos gráficos do Persona 4 Revival vêm com alguns hardwares robustos recomendados"
-    },
-    {
-      "title": "Apple says its Siri team is building the ‘next generation of agents’",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
-      "published_at": "2026-12-19T22:11:01+00:00",
-      "tema": "apple",
-      "title_pt": "A Apple diz que sua equipe Siri está construindo a ‘próxima geração de agentes’"
-    },
-    {
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
-      "published_at": "2026-12-19T21:26:42+00:00",
-      "tema": "ai-models",
-      "title_pt": "O veto de Kathy Hochul parece uma boa notícia para a proibição de preços de vigilância em Nova York"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "published_at": "2026-12-19T20:43:28+00:00",
-      "tema": "ai-models",
-      "title_pt": "O denunciante da FAA diz que o lançamento da IA ​​está deixando os controladores de tráfego aéreo ‘confusos e frustrados’"
     }
   ]
 }
