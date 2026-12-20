@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-20T01:01:44.424679+00:00",
+  "generated_at": "2026-12-20T06:21:58.306233+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "What do the different lines mean on Google Maps?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning",
+      "published_at": "2026-12-20T01:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que significam as diferentes linhas no Google Maps?"
+    },
+    {
+      "title": "What does it mean when your Roku player has a red light?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning",
+      "published_at": "2026-12-20T01:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que significa quando o seu player Roku está com luz vermelha?"
+    },
     {
       "title": "These Chromebooks will stop getting updates in 2027",
       "source": "Engadget",
@@ -11,28 +27,12 @@
       "title_pt": "Esses Chromebooks deixarão de receber atualizações em 2027"
     },
     {
-      "title": "9 things you should never do with lithium-ion batteries",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do",
-      "published_at": "2026-12-20T00:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "9 coisas que você nunca deve fazer com baterias de íon de lítio"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "source": "The Verge",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "published_at": "2026-12-20T00:06:08+00:00",
       "tema": "infrastructure",
       "title_pt": "O ano em que a IA melhorou e a reação piorou"
-    },
-    {
-      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi",
-      "published_at": "2026-12-20T00:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Você pode transformar seu antigo DVD player em uma central de mídia usando Raspberry Pi"
     },
     {
       "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
