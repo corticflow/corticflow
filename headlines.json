@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-19T22:11:19.661378+00:00",
+  "generated_at": "2026-12-20T01:01:44.424679+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027",
+      "published_at": "2026-12-20T00:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Esses Chromebooks deixarão de receber atualizações em 2027"
+    },
+    {
+      "title": "9 things you should never do with lithium-ion batteries",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do",
+      "published_at": "2026-12-20T00:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "9 coisas que você nunca deve fazer com baterias de íon de lítio"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published_at": "2026-12-20T00:06:08+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O ano em que a IA melhorou e a reação piorou"
+    },
+    {
+      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Você pode transformar seu antigo DVD player em uma central de mídia usando Raspberry Pi"
+    },
+    {
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead",
+      "published_at": "2026-12-19T22:50:57+00:00",
+      "tema": "games",
+      "title_pt": "O programa Halo e o filme Warcraft não deram em nada, então o Xbox anuncia um filme Halo e um programa Warcraft"
+    },
+    {
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
+      "published_at": "2026-12-19T22:41:42+00:00",
+      "tema": "games",
+      "title_pt": "Os novos gráficos do Persona 4 Revival vêm com alguns hardwares robustos recomendados"
+    },
     {
       "title": "Apple says its Siri team is building the ‘next generation of agents’",
       "source": "9to5Mac",
@@ -11,36 +59,12 @@
       "title_pt": "A Apple diz que sua equipe Siri está construindo a ‘próxima geração de agentes’"
     },
     {
-      "title": "What's the difference between a power strip and a surge protector?",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences",
-      "published_at": "2026-12-19T22:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Qual é a diferença entre um filtro de linha e um filtro de linha?"
-    },
-    {
-      "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive",
-      "published_at": "2026-12-19T21:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Tudo no seu PS5 você pode (e não pode) armazenar em uma unidade externa USB"
-    },
-    {
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
       "published_at": "2026-12-19T21:26:42+00:00",
       "tema": "ai-models",
       "title_pt": "O veto de Kathy Hochul parece uma boa notícia para a proibição de preços de vigilância em Nova York"
-    },
-    {
-      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup",
-      "published_at": "2026-12-19T21:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "4 truques úteis para aproveitar ao máximo o botão rápido do seu Samsung Galaxy Watch"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -137,30 +161,6 @@
       "published_at": "2026-12-19T14:00:12+00:00",
       "tema": "apple",
       "title_pt": "Notícias principais: iOS 27.3 lançado, iOS 27.4 Beta, reformulações do Apple Watch e muito mais"
-    },
-    {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/california-deepfake-law",
-      "published_at": "2026-12-19T14:00:01+00:00",
-      "tema": "physical-ai",
-      "title_pt": "Califórnia obriga Big Tech a rotular mídia para revelar deepfakes"
-    },
-    {
-      "title": "ASUS's XG34 OLED ultrawide is ideal for gamers, but is it worth a $100 upcharge?",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/hardware/asus/asus-rog-strix-oled-xg34wcdms-review",
-      "published_at": "2026-12-19T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O XG34 OLED ultralargo da ASUS é ideal para jogadores, mas vale a pena um aumento de US$ 100?"
-    },
-    {
-      "title": "The next Avengers film is coming… but what is Secret Wars?",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html",
-      "published_at": "2026-12-19T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O próximo filme dos Vingadores está chegando… mas o que são Guerras Secretas?"
     }
   ]
 }
