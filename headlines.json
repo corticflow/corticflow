@@ -1,30 +1,118 @@
 {
-  "generated_at": "2026-12-20T06:21:58.306233+00:00",
+  "generated_at": "2026-12-20T15:06:52.645137+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "What do the different lines mean on Google Maps?",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning",
-      "published_at": "2026-12-20T01:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O que significam as diferentes linhas no Google Maps?"
+      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
+      "published_at": "2026-12-20T14:50:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Dev cria um observador de impressão Bambu Lab melhor que não usa IA para impedir impressões com falha"
     },
     {
-      "title": "What does it mean when your Roku player has a red light?",
+      "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning",
-      "published_at": "2026-12-20T01:00:00+00:00",
+      "link": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws",
+      "published_at": "2026-12-20T14:45:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "O que significa quando o seu player Roku está com luz vermelha?"
+      "title_pt": "Os motoristas do Uber podem ter câmeras em seus carros e eles podem gravar você legalmente?"
     },
     {
-      "title": "These Chromebooks will stop getting updates in 2027",
+      "title": "How a Nest thermostat can help explain your energy bill",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027",
-      "published_at": "2026-12-20T00:30:00+00:00",
+      "link": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill",
+      "published_at": "2026-12-20T14:30:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Esses Chromebooks deixarão de receber atualizações em 2027"
+      "title_pt": "Como um termostato Nest pode ajudar a explicar sua conta de energia"
+    },
+    {
+      "title": "Open-source Stuttometer pinpoints PC game stutter causes in real time",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers",
+      "published_at": "2026-12-20T14:30:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Stuttometer de código aberto identifica causas de travamento em jogos de PC em tempo real"
+    },
+    {
+      "title": "Change these Outlook settings to make it more like Gmail",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail",
+      "published_at": "2026-12-20T14:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Altere essas configurações do Outlook para torná-lo mais parecido com o Gmail"
+    },
+    {
+      "title": "I tested and compared the ASUS XG34 and Alienware AW3426DW QD-OLED monitors",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/accessories/monitors/asus-xg34-vs-alienware-aw3426dw-qd-oled",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Testei e comparei os monitores ASUS XG34 e Alienware AW3426DW QD-OLED"
+    },
+    {
+      "title": "Redditor says a stranger keeps hijacking their 3D printer",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Redditor diz que um estranho continua sequestrando sua impressora 3D"
+    },
+    {
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "published_at": "2026-12-20T13:56:10+00:00",
+      "tema": "games",
+      "title_pt": "Tim Sweeney diz que o conselho de IA do Kotaku levará os desenvolvedores à “arruína”, depois que o ex-executivo da Epic chama os críticos de “a turma de baixo QI”"
+    },
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+      "published_at": "2026-12-20T12:05:36+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que motivou o extraordinário calor e as tempestades de 2026? El Niño é apenas parte da resposta."
+    },
+    {
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Esta câmera digital sem tela torna a impressão de fotos fácil"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published_at": "2026-12-20T11:59:15+00:00",
+      "tema": "infrastructure",
+      "title_pt": "OpenAI afirma ter resolvido outro prestigioso problema do Prêmio Millennium em matemática"
+    },
+    {
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse",
+      "published_at": "2026-12-20T11:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os EUA têm um problema de cocô e o Congresso acabou de piorar a situação"
+    },
+    {
+      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/best-coffee-subscription",
+      "published_at": "2026-12-20T11:06:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "10 melhores assinaturas de café (2026), testadas por Caffeine Hounds"
+    },
+    {
+      "title": "Windows 11 Pro & Office 2024 Pro Plus are just $43.98 for life through 12/20 with this code",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314052/windows-11-pro-office-2024-pro-plus-are-just-43-98-for-life-through-12-20-with-this-code.html",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Windows 11 Pro e Office 2024 Pro Plus custam apenas US $ 43,98 vitalícios até 20/12 com este código"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -73,94 +161,6 @@
       "published_at": "2026-12-19T20:43:28+00:00",
       "tema": "ai-models",
       "title_pt": "O denunciante da FAA diz que o lançamento da IA ​​está deixando os controladores de tráfego aéreo ‘confusos e frustrados’"
-    },
-    {
-      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data",
-      "published_at": "2026-12-19T20:30:00+00:00",
-      "tema": "apple",
-      "title_pt": "Indie App Spotlight: ‘Health Stats’ oferece uma recapitulação de final de ano dos dados do Apple Health"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "published_at": "2026-12-19T20:05:57+00:00",
-      "tema": "ai-models",
-      "title_pt": "A Anthropic está restringindo a pesquisa de IA por segurança – ou para “dar uma cotovelada” em seus concorrentes?"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "published_at": "2026-12-19T18:42:05+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Nossos itens de instalação favoritos de 2026"
-    },
-    {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "published_at": "2026-12-19T18:00:18+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Estes são nossos presentes favoritos em promoção que você ainda pode comprar antes do Natal"
-    },
-    {
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone",
-      "published_at": "2026-12-19T18:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Metal Gear Solid 1 obtém renderização de 60fps enquanto fãs heróicos atingem um novo marco no mod"
-    },
-    {
-      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code",
-      "published_at": "2026-12-19T17:55:45+00:00",
-      "tema": "apple",
-      "title_pt": "Perplexity for Mac agora pode importar sua configuração do Codex e Claude Code"
-    },
-    {
-      "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
-      "published_at": "2026-12-19T16:50:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Raspberry Pi confirma que fechará sua loja principal em Cambridge"
-    },
-    {
-      "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-      "published_at": "2026-12-19T16:20:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A escassez de memória faz com que novos PCs para jogos sejam enviados com RAM usada"
-    },
-    {
-      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-      "published_at": "2026-12-19T15:50:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "As novas regras da Nvidia forçam as nuvens de IA a rastrear quem realmente aluga suas GPUs de IA"
-    },
-    {
-      "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations",
-      "published_at": "2026-12-19T15:34:35+00:00",
-      "tema": "apple",
-      "title_pt": "Apple Store na área da Filadélfia fechando temporariamente no próximo mês"
-    },
-    {
-      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released",
-      "published_at": "2026-12-19T14:00:12+00:00",
-      "tema": "apple",
-      "title_pt": "Notícias principais: iOS 27.3 lançado, iOS 27.4 Beta, reformulações do Apple Watch e muito mais"
     }
   ]
 }
