@@ -1,166 +1,166 @@
 {
-  "generated_at": "2026-12-21T07:55:32.948959+00:00",
+  "generated_at": "2026-12-21T18:42:49.502401+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "published_at": "2026-12-21T02:08:49+00:00",
-      "tema": "infrastructure",
-      "title_pt": "OpenAI diz que um modelo experimental de IA treinou inesperadamente uma ‘filha’ e escreveu poesia"
+      "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new",
+      "published_at": "2026-12-21T18:39:21+00:00",
+      "tema": "apple",
+      "title_pt": "Apple lança iOS 27.3.1 para iPhone, aqui estão as novidades"
     },
     {
-      "title": "5 important Microsoft 365 security settings you should set up",
+      "title": "Apple Releases iOS 27.3.1 With Security Fixes",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/21/apple-releases-ios-27-3-1-with-bug-fixes",
+      "published_at": "2026-12-21T18:38:34+00:00",
+      "tema": "apple",
+      "title_pt": "Apple lança iOS 27.3.1 com correções de segurança"
+    },
+    {
+      "title": "How much does a refurbished PlayStation 5 typically cost?",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up",
-      "published_at": "2026-12-21T01:30:00+00:00",
+      "link": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs",
+      "published_at": "2026-12-21T18:15:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "5 configurações de segurança importantes do Microsoft 365 que você deve definir"
+      "title_pt": "Quanto custa normalmente um PlayStation 5 recondicionado?"
     },
     {
-      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "tema": "ai-models",
+      "title_pt": "Outro funcionário de IA deixa o Google por questões de ritmo de fronteira"
+    },
+    {
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance",
+      "published_at": "2026-12-21T18:11:26+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Um herói de extrema direita surgiu no Arizona no fim de semana. Não foi JD Vance"
+    },
+    {
+      "title": "Windows Defender crash bug may finally be fixed",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3318982/windows-10-is-now-more-secure-again-the-reason.html",
+      "published_at": "2026-12-21T18:07:58+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Bug de travamento do Windows Defender pode finalmente ser corrigido"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "tema": "ai-models",
+      "title_pt": "OpenAI quer parceiros para GPT-Ada, um poderoso modelo de IA inédito"
+    },
+    {
+      "title": "Proton built a translator around privacy, but Apple still has one big advantage",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy",
+      "published_at": "2026-12-21T18:03:05+00:00",
+      "tema": "apple",
+      "title_pt": "Proton construiu um tradutor em torno da privacidade, mas a Apple ainda tem uma grande vantagem"
+    },
+    {
+      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
       "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports",
-      "published_at": "2026-12-21T01:05:14+00:00",
+      "link": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio",
+      "published_at": "2026-12-21T17:49:40+00:00",
       "tema": "games",
-      "title_pt": "Clássicos do PS1 aparecem no Steam sem menção de seus criadores originais, os jogadores os acusam de serem portas “codificadas com vibração de baixo esforço”"
+      "title_pt": "Depois de ser demitida pelo Xbox em 2024, a designer do Portal Kim Swift fundou um novo estúdio"
     },
     {
-      "title": "This website sells Apple products you can't buy from Apple itself",
+      "title": "5 ways your AirPods changed with iOS 27",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2345214/apple-unsold-products",
-      "published_at": "2026-12-21T01:00:00+00:00",
+      "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27",
+      "published_at": "2026-12-21T17:45:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Este site vende produtos Apple que você não pode comprar da própria Apple"
+      "title_pt": "5 maneiras pelas quais seus AirPods mudaram com o iOS 27"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "published_at": "2026-12-21T01:00:00+00:00",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "published_at": "2026-12-21T17:42:29+00:00",
       "tema": "ai-models",
-      "title_pt": "Na Índia, os aplicativos de astrologia ultrapassaram os aplicativos de namoro, com o impulso da IA"
+      "title_pt": "Proton enfrenta o Google Translate com um serviço de tradução focado na privacidade"
     },
     {
-      "title": "How you can give your old Apple Watch a new purpose around your home",
+      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home",
-      "published_at": "2026-12-21T00:30:00+00:00",
+      "link": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models",
+      "published_at": "2026-12-21T17:17:57+00:00",
       "tema": "infrastructure",
-      "title_pt": "Como você pode dar ao seu antigo Apple Watch um novo propósito em sua casa"
+      "title_pt": "OpenAI acaba de anunciar um programa que dará a empresas selecionadas acesso aos seus modelos mais avançados"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published_at": "2026-12-20T23:34:02+00:00",
+      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+      "published_at": "2026-12-21T17:02:09+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A 'programação de máquina dinâmica e estranha' da OpenAI mostra como o GPT-6 Cyber ​​pode retrabalhar e ajustar o código de exploração de corrupção de memória em tempo real - reduz ainda mais o tempo de RCE"
+    },
+    {
+      "title": "The best USB-C cables for charging and data transfers — tested and approved!",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/395115/the-best-usb-c-cables-for-charging-and-transferring-data.html",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Os melhores cabos USB-C para carregamento e transferência de dados – testados e aprovados!"
+    },
+    {
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+      "published_at": "2026-12-21T16:54:31+00:00",
       "tema": "infrastructure",
-      "title_pt": "O ano em que a IA melhorou e a reação piorou"
+      "title_pt": "Podemos ter avistado um aglomerado das primeiras estrelas do Universo"
     },
     {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "published_at": "2026-12-20T21:48:42+00:00",
-      "tema": "ai-models",
-      "title_pt": "O diretor de ‘Duna’ diz que ‘não há IA no filme’"
-    },
-    {
-      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "title": "Google releases Antigravity app on Android and iPhone",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
-      "published_at": "2026-12-20T21:40:12+00:00",
+      "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone",
+      "published_at": "2026-12-21T16:53:06+00:00",
       "tema": "apple",
-      "title_pt": "Comprou um desses iPhones? Você tem até segunda-feira para reivindicar uma parte do acordo de US$ 250 milhões da Apple"
+      "title_pt": "Google lança aplicativo Antigravity no Android e iPhone"
     },
     {
-      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
-      "source": "9to5Mac",
-      "link": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo",
-      "published_at": "2026-12-20T21:24:16+00:00",
-      "tema": "apple",
-      "title_pt": "Motorola Razr Flex obtém data de lançamento e preço nos EUA, especificações e comparação do iPhone Duo [Galeria]"
+      "title": "What to Look For in a High-End Gaming Laptop",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3318943/what-to-look-for-in-a-high-end-gaming-laptop.html",
+      "published_at": "2026-12-21T16:50:09+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O que procurar em um laptop para jogos de última geração"
     },
     {
-      "title": "US Senate passes new chip export controls",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-      "published_at": "2026-12-20T21:05:06+00:00",
-      "tema": "ai-models",
-      "title_pt": "Senado dos EUA aprova novos controles de exportação de chips"
-    },
-    {
-      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window",
-      "published_at": "2026-12-20T20:41:10+00:00",
-      "tema": "games",
-      "title_pt": "O jogo Pearl Abyss que parece uma criatura coletando GTA ressurge após 5 anos para confirmar uma janela de lançamento em 2028"
-    },
-    {
-      "title": "XGIMI built a laser engraver with a projector inside",
+      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
-      "published_at": "2026-12-20T20:00:00+00:00",
+      "link": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+      "published_at": "2026-12-21T16:30:00+00:00",
       "tema": "pc-windows",
-      "title_pt": "XGIMI construiu um gravador a laser com um projetor dentro"
+      "title_pt": "O modder Renegade desbloqueia um NVIDIA A30X para dobrar a contagem de núcleos da GPU usando um Raspberry Pi de US$ 5 – o GA100 hackeado salta de 56 para 112 SMs, superando as especificações de um A100 padrão"
     },
     {
-      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan",
-      "published_at": "2026-12-20T17:44:44+00:00",
-      "tema": "apple",
-      "title_pt": "A Apple planeja abrir três recursos do iPhone para smartwatches de terceiros no Japão"
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
+      "published_at": "2026-12-21T16:23:31+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Hacker ShinyHunters acusado de supostamente ter tentado matar um pesquisador do Google"
     },
     {
-      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-      "published_at": "2026-12-20T17:18:10+00:00",
-      "tema": "games",
-      "title_pt": "Apenas 10 por cento do tempo de jogo do Steam em 2026 foi para novos lançamentos, já que os jogadores optam por jogos mais antigos"
-    },
-    {
-      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
-      "published_at": "2026-12-20T16:31:45+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Os EUA colocam na lista negra três empresas japonesas de IA apoiadas pela Nvidia por contrabando de chips e as adicionam à lista de entidades"
-    },
-    {
-      "title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
-      "published_at": "2026-12-20T16:25:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "As novas fontes de alimentação para PC incluem uma bateria integrada para manter o PC funcionando durante interrupções e apagões"
-    },
-    {
-      "title": "Windows 11 Legacy BIOS retirement: 15 questions answered",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-is-retiring-legacy-bios-support-15-questions-answered",
-      "published_at": "2026-12-20T15:47:12+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Aposentadoria do BIOS legado do Windows 11: 15 perguntas respondidas"
-    },
-    {
-      "title": "I tested and compared the ASUS XG34 and Alienware AW3426DW QD-OLED monitors",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/accessories/monitors/asus-xg34-vs-alienware-aw3426dw-qd-oled",
-      "published_at": "2026-12-20T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Testei e comparei os monitores ASUS XG34 e Alienware AW3426DW QD-OLED"
-    },
-    {
-      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "published_at": "2026-12-20T13:56:10+00:00",
-      "tema": "games",
-      "title_pt": "Tim Sweeney diz que o conselho de IA do Kotaku levará os desenvolvedores à “arruína”, depois que o ex-executivo da Epic chama os críticos de “a turma de baixo QI”"
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe",
+      "published_at": "2026-12-21T16:00:33+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Estilo divisor, dinâmica divina: o Mercedes-AMG GT 55 cupê de 4 portas"
     }
   ]
 }
