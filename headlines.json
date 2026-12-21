@@ -1,90 +1,110 @@
 {
-  "generated_at": "2026-12-21T01:34:47.808762+00:00",
+  "generated_at": "2026-12-21T07:55:32.948959+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published_at": "2026-12-21T02:08:49+00:00",
+      "tema": "infrastructure",
+      "title_pt": "OpenAI diz que um modelo experimental de IA treinou inesperadamente uma ‘filha’ e escreveu poesia"
+    },
+    {
+      "title": "5 important Microsoft 365 security settings you should set up",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up",
+      "published_at": "2026-12-21T01:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "5 configurações de segurança importantes do Microsoft 365 que você deve definir"
+    },
     {
       "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
       "source": "PC Gamer",
       "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports",
       "published_at": "2026-12-21T01:05:14+00:00",
-      "tema": "games"
+      "tema": "games",
+      "title_pt": "Clássicos do PS1 aparecem no Steam sem menção de seus criadores originais, os jogadores os acusam de serem portas “codificadas com vibração de baixo esforço”"
     },
     {
       "title": "This website sells Apple products you can't buy from Apple itself",
       "source": "Engadget",
       "link": "https://www.engadget.com/2345214/apple-unsold-products",
       "published_at": "2026-12-21T01:00:00+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Este site vende produtos Apple que você não pode comprar da própria Apple"
     },
     {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
       "published_at": "2026-12-21T01:00:00+00:00",
-      "tema": "ai-models"
+      "tema": "ai-models",
+      "title_pt": "Na Índia, os aplicativos de astrologia ultrapassaram os aplicativos de namoro, com o impulso da IA"
     },
     {
       "title": "How you can give your old Apple Watch a new purpose around your home",
       "source": "Engadget",
       "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home",
       "published_at": "2026-12-21T00:30:00+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "8 popular '90s gadgets you can still experience today",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today",
-      "published_at": "2026-12-21T00:15:00+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Como você pode dar ao seu antigo Apple Watch um novo propósito em sua casa"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
       "source": "The Verge",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "published_at": "2026-12-20T23:34:02+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "O ano em que a IA melhorou e a reação piorou"
     },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
       "published_at": "2026-12-20T21:48:42+00:00",
-      "tema": "ai-models"
+      "tema": "ai-models",
+      "title_pt": "O diretor de ‘Duna’ diz que ‘não há IA no filme’"
     },
     {
       "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
       "published_at": "2026-12-20T21:40:12+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Comprou um desses iPhones? Você tem até segunda-feira para reivindicar uma parte do acordo de US$ 250 milhões da Apple"
     },
     {
       "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
       "source": "9to5Mac",
       "link": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo",
       "published_at": "2026-12-20T21:24:16+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Motorola Razr Flex obtém data de lançamento e preço nos EUA, especificações e comparação do iPhone Duo [Galeria]"
     },
     {
       "title": "US Senate passes new chip export controls",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
       "published_at": "2026-12-20T21:05:06+00:00",
-      "tema": "ai-models"
+      "tema": "ai-models",
+      "title_pt": "Senado dos EUA aprova novos controles de exportação de chips"
     },
     {
       "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
       "source": "PC Gamer",
       "link": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window",
       "published_at": "2026-12-20T20:41:10+00:00",
-      "tema": "games"
+      "tema": "games",
+      "title_pt": "O jogo Pearl Abyss que parece uma criatura coletando GTA ressurge após 5 anos para confirmar uma janela de lançamento em 2028"
     },
     {
       "title": "XGIMI built a laser engraver with a projector inside",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
       "published_at": "2026-12-20T20:00:00+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "XGIMI construiu um gravador a laser com um projetor dentro"
     },
     {
       "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
@@ -141,14 +161,6 @@
       "published_at": "2026-12-20T13:56:10+00:00",
       "tema": "games",
       "title_pt": "Tim Sweeney diz que o conselho de IA do Kotaku levará os desenvolvedores à “arruína”, depois que o ex-executivo da Epic chama os críticos de “a turma de baixo QI”"
-    },
-    {
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
-      "published_at": "2026-12-20T12:05:36+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O que motivou o extraordinário calor e as tempestades de 2026? El Niño é apenas parte da resposta."
     }
   ]
 }
