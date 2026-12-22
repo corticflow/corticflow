@@ -1,146 +1,166 @@
 {
-  "generated_at": "2026-12-22T01:02:30.080267+00:00",
+  "generated_at": "2026-12-22T07:34:46.002940+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act",
+      "published_at": "2026-12-22T05:00:39+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Câmara vota a favor de projeto de lei que proíbe apostas de previsão do mercado em mortes e guerras"
+    },
+    {
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
+      "published_at": "2026-12-22T03:49:39+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A nave estelar da SpaceX está finalmente “operacional”? Sim, com algumas ressalvas."
+    },
+    {
+      "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit",
+      "published_at": "2026-12-22T03:11:41+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A FTC acusa Roblox de fazer alegações de segurança enganosas para atrair as crianças e seus pais"
+    },
+    {
+      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+      "published_at": "2026-12-22T02:11:05+00:00",
+      "tema": "infrastructure",
+      "title_pt": "SpaceX recupera booster Super Heavy em sua segunda tentativa de captura dupla de nave estelar"
+    },
     {
       "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/21/meta-muse-network",
       "published_at": "2026-12-22T00:43:15+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Improve your Apple TV 4K experience by doing these simple things",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things",
-      "published_at": "2026-12-22T00:30:00+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
-      "published_at": "2026-12-21T23:50:55+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "Why the difference between Ethernet cable types and categories matter",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained",
-      "published_at": "2026-12-21T23:30:00+00:00",
-      "tema": "infrastructure"
+      "tema": "apple",
+      "title_pt": "Sua meta musa agora pode fazer planos com a musa do seu amigo"
     },
     {
       "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls",
       "published_at": "2026-12-21T23:27:55+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "O WhatsApp está testando uma nova maneira de alertá-lo sobre mensagens e chamadas recebidas"
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "source": "Krebs on Security",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge",
       "published_at": "2026-12-21T23:05:56+00:00",
-      "tema": "security"
+      "tema": "security",
+      "title_pt": "Supostos membros do ShinyHunters indiciados como detalhes de assassinato por aluguel emergem"
     },
     {
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "source": "The Verge",
       "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "published_at": "2026-12-21T23:05:26+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Escândalo da Nvidia leva Congresso a reprimir exportações de chips"
     },
     {
       "title": "Congress approves warrantless surveillance — but swears change is coming",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
       "published_at": "2026-12-21T22:41:50+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Congresso aprova vigilância sem mandado – mas jura que mudanças estão chegando"
     },
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
       "published_at": "2026-12-21T22:11:56+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "A nova extensão de navegador da EFF reduz o Google e o Bing a apenas os links"
     },
     {
       "title": "This hidden Safari setting is a must for anyone who uses profiles",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles",
       "published_at": "2026-12-21T22:08:13+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Esta configuração oculta do Safari é obrigatória para quem usa perfis"
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
       "published_at": "2026-12-21T21:55:48+00:00",
-      "tema": "ai-models"
+      "tema": "ai-models",
+      "title_pt": "O CEO da Microsoft critica os laboratórios de IA por criarem uma crise de segurança cibernética – e depois lucrar com isso"
     },
     {
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
       "source": "Wired",
       "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
       "published_at": "2026-12-21T21:52:38+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "O Congresso acaba de tomar a guerra dos chips de IA contra a China em suas próprias mãos"
     },
     {
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
       "published_at": "2026-12-21T21:46:02+00:00",
-      "tema": "ai-models"
+      "tema": "ai-models",
+      "title_pt": "Este alto-falante Bluetooth de aparência retrô da Syitren é meu novo acessório de mesa favorito"
     },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
       "published_at": "2026-12-21T21:44:38+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Os programadores Vibe assumem o acesso pago \"Year in Sport\" de US$ 80 do Strava"
     },
     {
       "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
       "published_at": "2026-12-21T21:42:20+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "Linux 7.4 é lançado com suporte HDMI 2.1 para placas gráficas AMD"
     },
     {
       "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
       "published_at": "2026-12-21T21:41:00+00:00",
-      "tema": "ai-models"
-    },
-    {
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
-      "published_at": "2026-12-21T21:31:05+00:00",
-      "tema": "infrastructure"
+      "tema": "ai-models",
+      "title_pt": "Menos diligência, participações menores – como o VC mudou na última década"
     },
     {
       "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for",
       "published_at": "2026-12-21T21:22:23+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "O aplicativo Find My do iOS 27 adiciona um recurso conveniente que eu desejava há muito tempo"
     },
     {
       "title": "Apple's 2026 Product of the Year",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year",
       "published_at": "2026-12-21T21:04:20+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Produto do ano de 2026 da Apple"
     },
     {
       "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
       "source": "PC Gamer",
       "link": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
       "published_at": "2026-12-21T20:37:14+00:00",
-      "tema": "games"
+      "tema": "games",
+      "title_pt": "Sony vence processo que busca reembolso de tarifas sobre aumentos de preços do PlayStation"
     }
   ]
 }
