@@ -1,166 +1,146 @@
 {
-  "generated_at": "2026-12-21T18:42:49.502401+00:00",
+  "generated_at": "2026-12-22T01:02:30.080267+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new",
-      "published_at": "2026-12-21T18:39:21+00:00",
-      "tema": "apple",
-      "title_pt": "Apple lança iOS 27.3.1 para iPhone, aqui estão as novidades"
-    },
-    {
-      "title": "Apple Releases iOS 27.3.1 With Security Fixes",
+      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/21/apple-releases-ios-27-3-1-with-bug-fixes",
-      "published_at": "2026-12-21T18:38:34+00:00",
-      "tema": "apple",
-      "title_pt": "Apple lança iOS 27.3.1 com correções de segurança"
+      "link": "https://www.macrumors.com/2026/12/21/meta-muse-network",
+      "published_at": "2026-12-22T00:43:15+00:00",
+      "tema": "apple"
     },
     {
-      "title": "How much does a refurbished PlayStation 5 typically cost?",
+      "title": "Improve your Apple TV 4K experience by doing these simple things",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs",
-      "published_at": "2026-12-21T18:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Quanto custa normalmente um PlayStation 5 recondicionado?"
+      "link": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things",
+      "published_at": "2026-12-22T00:30:00+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
-      "published_at": "2026-12-21T18:13:37+00:00",
-      "tema": "ai-models",
-      "title_pt": "Outro funcionário de IA deixa o Google por questões de ritmo de fronteira"
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "published_at": "2026-12-21T23:50:55+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance",
-      "published_at": "2026-12-21T18:11:26+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Um herói de extrema direita surgiu no Arizona no fim de semana. Não foi JD Vance"
+      "title": "Why the difference between Ethernet cable types and categories matter",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained",
+      "published_at": "2026-12-21T23:30:00+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "Windows Defender crash bug may finally be fixed",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3318982/windows-10-is-now-more-secure-again-the-reason.html",
-      "published_at": "2026-12-21T18:07:58+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Bug de travamento do Windows Defender pode finalmente ser corrigido"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "published_at": "2026-12-21T18:05:35+00:00",
-      "tema": "ai-models",
-      "title_pt": "OpenAI quer parceiros para GPT-Ada, um poderoso modelo de IA inédito"
-    },
-    {
-      "title": "Proton built a translator around privacy, but Apple still has one big advantage",
+      "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy",
-      "published_at": "2026-12-21T18:03:05+00:00",
-      "tema": "apple",
-      "title_pt": "Proton construiu um tradutor em torno da privacidade, mas a Apple ainda tem uma grande vantagem"
+      "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls",
+      "published_at": "2026-12-21T23:27:55+00:00",
+      "tema": "apple"
     },
     {
-      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "source": "Krebs on Security",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge",
+      "published_at": "2026-12-21T23:05:56+00:00",
+      "tema": "security"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "published_at": "2026-12-21T22:41:50+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+      "published_at": "2026-12-21T22:11:56+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "This hidden Safari setting is a must for anyone who uses profiles",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles",
+      "published_at": "2026-12-21T22:08:13+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "published_at": "2026-12-21T21:52:38+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
+      "published_at": "2026-12-21T21:46:02+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+      "published_at": "2026-12-21T21:44:38+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "published_at": "2026-12-21T21:42:20+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      "published_at": "2026-12-21T21:41:00+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
+      "published_at": "2026-12-21T21:31:05+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for",
+      "published_at": "2026-12-21T21:22:23+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Apple's 2026 Product of the Year",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year",
+      "published_at": "2026-12-21T21:04:20+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
       "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio",
-      "published_at": "2026-12-21T17:49:40+00:00",
-      "tema": "games",
-      "title_pt": "Depois de ser demitida pelo Xbox em 2024, a designer do Portal Kim Swift fundou um novo estúdio"
-    },
-    {
-      "title": "5 ways your AirPods changed with iOS 27",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27",
-      "published_at": "2026-12-21T17:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "5 maneiras pelas quais seus AirPods mudaram com o iOS 27"
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
-      "published_at": "2026-12-21T17:42:29+00:00",
-      "tema": "ai-models",
-      "title_pt": "Proton enfrenta o Google Translate com um serviço de tradução focado na privacidade"
-    },
-    {
-      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models",
-      "published_at": "2026-12-21T17:17:57+00:00",
-      "tema": "infrastructure",
-      "title_pt": "OpenAI acaba de anunciar um programa que dará a empresas selecionadas acesso aos seus modelos mais avançados"
-    },
-    {
-      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
-      "published_at": "2026-12-21T17:02:09+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A 'programação de máquina dinâmica e estranha' da OpenAI mostra como o GPT-6 Cyber ​​pode retrabalhar e ajustar o código de exploração de corrupção de memória em tempo real - reduz ainda mais o tempo de RCE"
-    },
-    {
-      "title": "The best USB-C cables for charging and data transfers — tested and approved!",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/395115/the-best-usb-c-cables-for-charging-and-transferring-data.html",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Os melhores cabos USB-C para carregamento e transferência de dados – testados e aprovados!"
-    },
-    {
-      "title": "We may have spotted a cluster of the Universe's first stars",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
-      "published_at": "2026-12-21T16:54:31+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Podemos ter avistado um aglomerado das primeiras estrelas do Universo"
-    },
-    {
-      "title": "Google releases Antigravity app on Android and iPhone",
-      "source": "9to5Mac",
-      "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone",
-      "published_at": "2026-12-21T16:53:06+00:00",
-      "tema": "apple",
-      "title_pt": "Google lança aplicativo Antigravity no Android e iPhone"
-    },
-    {
-      "title": "What to Look For in a High-End Gaming Laptop",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3318943/what-to-look-for-in-a-high-end-gaming-laptop.html",
-      "published_at": "2026-12-21T16:50:09+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O que procurar em um laptop para jogos de última geração"
-    },
-    {
-      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-      "published_at": "2026-12-21T16:30:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O modder Renegade desbloqueia um NVIDIA A30X para dobrar a contagem de núcleos da GPU usando um Raspberry Pi de US$ 5 – o GA100 hackeado salta de 56 para 112 SMs, superando as especificações de um A100 padrão"
-    },
-    {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
-      "published_at": "2026-12-21T16:23:31+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Hacker ShinyHunters acusado de supostamente ter tentado matar um pesquisador do Google"
-    },
-    {
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe",
-      "published_at": "2026-12-21T16:00:33+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Estilo divisor, dinâmica divina: o Mercedes-AMG GT 55 cupê de 4 portas"
+      "link": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
+      "published_at": "2026-12-21T20:37:14+00:00",
+      "tema": "games"
     }
   ]
 }
