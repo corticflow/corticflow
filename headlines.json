@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-23T01:48:23.771208+00:00",
+  "generated_at": "2026-12-23T08:28:24.051013+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Cancel your AI subscriptions and get EveryAI Box for a flat $59.99",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314321/cancel-your-ai-subscriptions-and-get-everyai-box-for-a-flat-59-99.html",
+      "published_at": "2026-12-23T08:00:20+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
+      "published_at": "2026-12-23T07:00:00+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "This free Mac app lets you fling snow off your Dock and windows",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters",
+      "published_at": "2026-12-23T03:34:27+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors",
+      "published_at": "2026-12-23T02:08:58+00:00",
+      "tema": "apple"
+    },
     {
       "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
       "source": "Engadget",
@@ -67,28 +95,12 @@
       "title_pt": "SpaceX acaba de conquistar o \"santo graal\" dos foguetes nas planícies lamacentas do sul do Texas"
     },
     {
-      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage",
-      "published_at": "2026-12-22T22:26:02+00:00",
-      "tema": "apple",
-      "title_pt": "Este recurso oculto do Apple Photos permite compartilhar fotos de fim de ano sem usar o armazenamento do iCloud"
-    },
-    {
       "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review",
       "published_at": "2026-12-22T22:24:53+00:00",
       "tema": "apple",
       "title_pt": "Exame laboratorial de US$ 119 do Apple Health: o que ele acerta e erra"
-    },
-    {
-      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada",
-      "published_at": "2026-12-22T22:00:35+00:00",
-      "tema": "apple",
-      "title_pt": "Apple expande os Enhanced Safety Alerts para o Canadá com o iOS 27.3"
     },
     {
       "title": "FTC sues Roblox for allegedly misleading parents about child safety",
@@ -145,22 +157,6 @@
       "published_at": "2026-12-22T19:54:24+00:00",
       "tema": "infrastructure",
       "title_pt": "Matemáticos desafiam OpenAI a mostrar suas receitas"
-    },
-    {
-      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "published_at": "2026-12-22T19:33:58+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O Xbox está fora do ar, impedindo os usuários de fazer login e jogar"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI Blog",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "O novo ChatGPT para serviços financeiros fica mais inteligente com GPT-6.3 Astra"
     }
   ]
 }
