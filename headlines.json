@@ -1,162 +1,146 @@
 {
-  "generated_at": "2026-12-23T08:28:24.051013+00:00",
+  "generated_at": "2026-12-23T16:22:57.431859+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Cancel your AI subscriptions and get EveryAI Box for a flat $59.99",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3314321/cancel-your-ai-subscriptions-and-get-everyai-box-for-a-flat-59-99.html",
-      "published_at": "2026-12-23T08:00:20+00:00",
+      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power cap",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+      "published_at": "2026-12-23T16:20:00+00:00",
       "tema": "pc-windows"
     },
     {
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
-      "published_at": "2026-12-23T07:00:00+00:00",
+      "title": "That AI wearable you don't like just got worse (again)",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again",
+      "published_at": "2026-12-23T16:14:04+00:00",
       "tema": "infrastructure"
     },
     {
-      "title": "This free Mac app lets you fling snow off your Dock and windows",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters",
-      "published_at": "2026-12-23T03:34:27+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors",
-      "published_at": "2026-12-23T02:08:58+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
-      "published_at": "2026-12-23T01:40:59+00:00",
-      "tema": "infrastructure",
-      "title_pt": "SpaceX recupera todo o seu veículo de lançamento Starship pela primeira vez"
-    },
-    {
-      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg",
-      "published_at": "2026-12-23T00:53:40+00:00",
-      "tema": "apple",
-      "title_pt": "ChatGPT Skydive tem um easter egg de luzes de Natal"
-    },
-    {
-      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls",
-      "published_at": "2026-12-23T00:27:32+00:00",
-      "tema": "games",
-      "title_pt": "O mini-sucesso da Steam, Standard Procedures, é um FPS de negociação de reféns com ragdolls desajeitados"
-    },
-    {
-      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O melhor recurso de privacidade da One UI 9 está escondido onde quase ninguém vai encontrar"
-    },
-    {
-      "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-      "source": "Game Developer",
-      "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-      "published_at": "2026-12-22T23:45:57+00:00",
-      "tema": "games",
-      "title_pt": "Steam endurece regras para eventos de terceiros e elimina substitutos do Next Fest"
-    },
-    {
-      "title": "Google Home received an update in time for Christmas: Here's what's different",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different",
-      "published_at": "2026-12-22T23:29:46+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Google Home recebeu uma atualização a tempo para o Natal: veja o que mudou"
-    },
-    {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
-      "published_at": "2026-12-22T23:14:44+00:00",
-      "tema": "infrastructure",
-      "title_pt": "NASA agenda caminhadas espaciais de emergência na estação espacial devido a problema térmico"
-    },
-    {
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
-      "published_at": "2026-12-22T22:30:19+00:00",
-      "tema": "infrastructure",
-      "title_pt": "SpaceX acaba de conquistar o \"santo graal\" dos foguetes nas planícies lamacentas do sul do Texas"
-    },
-    {
-      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review",
-      "published_at": "2026-12-22T22:24:53+00:00",
-      "tema": "apple",
-      "title_pt": "Exame laboratorial de US$ 119 do Apple Health: o que ele acerta e erra"
+      "link": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash",
+      "published_at": "2026-12-23T16:11:52+00:00",
+      "tema": "apple"
     },
     {
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
       "source": "The Verge",
-      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "published_at": "2026-12-22T21:27:12+00:00",
-      "tema": "infrastructure",
-      "title_pt": "FTC processa Roblox por supostamente enganar os pais sobre a segurança infantil"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published_at": "2026-12-23T16:08:29+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "published_at": "2026-12-22T21:13:30+00:00",
-      "tema": "ai-models",
-      "title_pt": "O pingente de IA do amigo agora faz tarefas – por incríveis US$ 999 por mês"
-    },
-    {
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "title": "US AI regulations, from principles to (a lack of) actions",
       "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
-      "published_at": "2026-12-22T20:54:28+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Ajudantes incomuns: podadores de árvores de helicóptero e robôs ferroviários com motosserras"
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "published_at": "2026-12-23T16:01:07+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-      "published_at": "2026-12-22T20:43:51+00:00",
-      "tema": "ai-models",
-      "title_pt": "Agentes de IA estão fazendo perguntas sobre sua consciência"
+      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest",
+      "published_at": "2026-12-23T16:00:54+00:00",
+      "tema": "infrastructure"
     },
     {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
-      "published_at": "2026-12-22T20:30:12+00:00",
-      "tema": "ai-models",
-      "title_pt": "A SpaceX recuperou a Starship e seu impulsionador juntos pela primeira vez"
+      "title": "AirPods With Cameras Could Be Apple's 'Flagship AI Device'",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device",
+      "published_at": "2026-12-23T16:00:13+00:00",
+      "tema": "apple"
     },
     {
-      "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
+      "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes",
+      "published_at": "2026-12-23T15:59:03+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it",
+      "published_at": "2026-12-23T15:57:53+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw — RSS headlines and calendar invites can execute malicious commands, with no stable patch yet",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
-      "published_at": "2026-12-22T20:24:05+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Rede de roubo de componentes de computador de US$ 8 milhões desmantelada, 15 suspeitos indiciados após a batida em armazéns e caminhões na Califórnia"
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "published_at": "2026-12-23T15:51:50+00:00",
+      "tema": "pc-windows"
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title": "Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/amazon-christmas-macbooks",
+      "published_at": "2026-12-23T15:47:14+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
       "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "published_at": "2026-12-22T19:54:24+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Matemáticos desafiam OpenAI a mostrar suas receitas"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "published_at": "2026-12-23T15:45:35+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it",
+      "published_at": "2026-12-23T15:38:28+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
+      "published_at": "2026-12-23T15:34:47+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
+      "published_at": "2026-12-23T15:30:14+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "published_at": "2026-12-23T15:30:08+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2",
+      "published_at": "2026-12-23T15:19:47+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life",
+      "published_at": "2026-12-23T15:15:57+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Steam is a strip mall now",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "tema": "games"
+    },
+    {
+      "title": "This free site lets you hop aboard any live flight in 3D",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3316627/this-free-site-lets-you-hop-aboard-any-live-flight-in-3d.html",
+      "published_at": "2026-12-23T14:57:00+00:00",
+      "tema": "pc-windows"
     }
   ]
 }
