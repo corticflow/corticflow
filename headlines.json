@@ -1,146 +1,166 @@
 {
-  "generated_at": "2026-12-23T16:22:57.431859+00:00",
+  "generated_at": "2026-12-23T21:27:15.317610+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power cap",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
-      "published_at": "2026-12-23T16:20:00+00:00",
-      "tema": "pc-windows"
+      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026",
+      "published_at": "2026-12-23T21:18:04+00:00",
+      "tema": "apple",
+      "title_pt": "Aqui estão todos os Emmy, Grammy, Oscar e Tony que a Apple TV ganhou em 2026"
     },
     {
-      "title": "That AI wearable you don't like just got worse (again)",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "published_at": "2026-12-23T21:15:48+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Tesla entrega primeiro Cybercab sem volante para comprador privado"
+    },
+    {
+      "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused",
+      "published_at": "2026-12-23T21:11:01+00:00",
+      "tema": "apple",
+      "title_pt": "Apple detalha requisitos de garantia de idade para implementação pausada na Califórnia e Alabama"
+    },
+    {
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+      "published_at": "2026-12-23T21:00:50+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Enfrentando investigações do Congresso, a SpaceX detalha suas restrições ao Starlink na Ucrânia"
+    },
+    {
+      "title": "Ways you can improve your Google search results",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again",
-      "published_at": "2026-12-23T16:14:04+00:00",
-      "tema": "infrastructure"
+      "link": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results",
+      "published_at": "2026-12-23T21:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Maneiras de melhorar seus resultados de pesquisa do Google"
     },
     {
-      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash",
-      "published_at": "2026-12-23T16:11:52+00:00",
-      "tema": "apple"
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "published_at": "2026-12-23T19:48:39+00:00",
+      "tema": "games",
+      "title_pt": "Brotato suspende o suporte do Steam Workshop por causa de mods maliciosos feitos com IA: ‘Tememos pela segurança dos jogadores modificados por Brotato’"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published_at": "2026-12-23T16:08:29+00:00",
-      "tema": "infrastructure"
+      "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features",
+      "published_at": "2026-12-23T19:45:07+00:00",
+      "tema": "apple",
+      "title_pt": "Data de lançamento do iOS 27.4: é quando esperar novos recursos do iPhone"
     },
     {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
-      "published_at": "2026-12-23T16:01:07+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+      "title": "LG is updating the webOS home screen for 2027",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest",
-      "published_at": "2026-12-23T16:00:54+00:00",
-      "tema": "infrastructure"
+      "link": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027",
+      "published_at": "2026-12-23T19:40:41+00:00",
+      "tema": "infrastructure",
+      "title_pt": "LG está atualizando a tela inicial do webOS para 2027"
     },
     {
-      "title": "AirPods With Cameras Could Be Apple's 'Flagship AI Device'",
+      "title": "Apple TV Show 'Severance' Now Has Playing Cards",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device",
-      "published_at": "2026-12-23T16:00:13+00:00",
-      "tema": "apple"
+      "link": "https://www.macrumors.com/2026/12/23/severance-playing-cards",
+      "published_at": "2026-12-23T19:30:31+00:00",
+      "tema": "apple",
+      "title_pt": "O programa de TV da Apple ‘Severance’ agora tem cartas de baralho"
     },
     {
-      "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes",
-      "published_at": "2026-12-23T15:59:03+00:00",
-      "tema": "apple"
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
+      "published_at": "2026-12-23T19:00:10+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Uma das missões planetárias mais complexas já afetadas pela sua própria complexidade"
     },
     {
-      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it",
-      "published_at": "2026-12-23T15:57:53+00:00",
-      "tema": "games"
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "tema": "ai-models",
+      "title_pt": "Dentro do Anthropic, agentes de IA comandam o show e os humanos tentam alcançá-lo"
     },
     {
-      "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw — RSS headlines and calendar invites can execute malicious commands, with no stable patch yet",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
-      "published_at": "2026-12-23T15:51:50+00:00",
-      "tema": "pc-windows"
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "published_at": "2026-12-23T18:47:35+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O Kobo Libra Color é uma ótima alternativa ao Kindle com US$ 30 de desconto hoje"
     },
     {
-      "title": "Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air",
+      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/amazon-christmas-macbooks",
-      "published_at": "2026-12-23T15:47:14+00:00",
-      "tema": "apple"
+      "link": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase",
+      "published_at": "2026-12-23T18:46:02+00:00",
+      "tema": "apple",
+      "title_pt": "O colar AI atualizado de um amigo custará US$ 12.000 por ano"
     },
     {
-      "title": "Friend’s AI pendant is now $999 per month",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
       "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "published_at": "2026-12-23T15:45:35+00:00",
-      "tema": "infrastructure"
+      "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "published_at": "2026-12-23T18:42:25+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Pikmin 4 é um dos melhores jogos Switch da Nintendo e tem US$ 20 de desconto"
     },
     {
-      "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it",
-      "published_at": "2026-12-23T15:38:28+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
-      "published_at": "2026-12-23T15:34:47+00:00",
-      "tema": "infrastructure"
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "published_at": "2026-12-23T18:30:32+00:00",
+      "tema": "infrastructure",
+      "title_pt": "\"Evite americanismos\": afogado em reclamações sobre IA, juiz do Reino Unido sugere instruções melhores"
     },
     {
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
-      "published_at": "2026-12-23T15:30:14+00:00",
-      "tema": "infrastructure"
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "published_at": "2026-12-23T18:12:10+00:00",
+      "tema": "ai-models",
+      "title_pt": "Palo Alto Networks adquirirá Terra Security para enfrentar ameaças à segurança de IA"
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published_at": "2026-12-23T15:30:08+00:00",
-      "tema": "infrastructure"
+      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k",
+      "published_at": "2026-12-23T17:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Qual caixa de streaming do Android é mais parecida com o Apple TV 4K?"
     },
     {
-      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2",
-      "published_at": "2026-12-23T15:19:47+00:00",
-      "tema": "apple"
-    },
-    {
-      "title": "No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life",
-      "published_at": "2026-12-23T15:15:57+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Steam is a strip mall now",
+      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
       "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "tema": "games"
+      "link": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at",
+      "published_at": "2026-12-23T17:42:30+00:00",
+      "tema": "games",
+      "title_pt": "Elon Musk disse que produziria um “ótimo jogo gerado por IA” até o final deste ano. Onde está?"
     },
     {
-      "title": "This free site lets you hop aboard any live flight in 3D",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3316627/this-free-site-lets-you-hop-aboard-any-live-flight-in-3d.html",
-      "published_at": "2026-12-23T14:57:00+00:00",
-      "tema": "pc-windows"
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+      "published_at": "2026-12-23T17:23:59+00:00",
+      "tema": "games",
+      "title_pt": "PlatinumGames finalmente dá uma atualização oficial sobre o Projeto GG de Hideki Kamiya, e isso não é bom"
+    },
+    {
+      "title": "Xbox dominated 2026 media headlines despite being the \"smallest\" platform🤔",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/xbox-dominated-2026-media-headlines-despite-being-the-smallest-platform",
+      "published_at": "2026-12-23T17:19:47+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O Xbox dominou as manchetes da mídia em 2026, apesar de ser a plataforma “menor”🤔"
     }
   ]
 }
