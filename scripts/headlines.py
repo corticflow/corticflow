@@ -155,6 +155,7 @@ def fetch_feed(source, url, tema):
 # Fallbacks publicos com pausa e parada em 429. Se tudo falhar, title_pt
 # fica ausente e o site mostra o titulo original (nunca quebra o ticker).
 import time
+import urllib.error
 
 
 def _http_json(url, data=None, headers=None, timeout=20):
@@ -172,6 +173,13 @@ def _valid_pt(text):
     return text
 
 
+def _err_desc(exc):
+    """Descricao curta do erro p/ log, com status HTTP, sem segredo."""
+    if isinstance(exc, urllib.error.HTTPError):
+        return f"HTTP {exc.code} {exc.reason}"
+    return f"{type(exc).__name__}: {str(exc)[:160]}"
+
+
 def _gemini_batch(titles):
     key = os.getenv("GEMINI_API_KEY")
     if not key or not titles:
@@ -182,18 +190,40 @@ def _gemini_batch(titles):
         "strings, na mesma ordem e quantidade.\n" + json.dumps(titles, ensure_ascii=False)
     )
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
-    data = _http_json(
+    url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
-        "gemini-3.8-flash:generateContent",
-        data=body,
-        headers={"Content-Type": "application/json", "x-goog-api-key": key},
+        "gemini-3.8-flash:generateContent"
     )
+    headers = {"Content-Type": "application/json", "x-goog-api-key": key}
+    data = None
+    for attempt in (1, 2):  # 1 retry com backoff em 429/5xx
+        try:
+            data = _http_json(url, data=body, headers=headers)
+            break
+        except urllib.error.HTTPError as exc:
+            if attempt == 1 and (exc.code == 429 or exc.code >= 500):
+                print(f"traducao Gemini {_err_desc(exc)}; retry em 5s",
+                      file=sys.stderr)
+                time.sleep(5)
+                continue
+            raise
     text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
     text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
-    arr = json.loads(text)
-    if not isinstance(arr, list) or len(arr) != len(titles):
+    # Parsing tolerante: isola o array mesmo se vier texto ao redor.
+    start, end = text.find("["), text.rfind("]")
+    if start < 0 or end <= start:
+        print("traducao Gemini: resposta sem array JSON", file=sys.stderr)
         return {}
-    return {t: _valid_pt(v) for t, v in zip(titles, arr) if _valid_pt(v)}
+    arr = json.loads(text[start:end + 1])
+    if not isinstance(arr, list):
+        return {}
+    if len(arr) != len(titles):
+        print(f"traducao Gemini: array com {len(arr)} itens p/ "
+              f"{len(titles)} titulos; aproveitando o que casar",
+              file=sys.stderr)
+    # Casa por posicao ate onde der; o resto cai p/ os fallbacks.
+    return {t: _valid_pt(v) for t, v in zip(titles, arr)
+            if isinstance(v, str) and _valid_pt(v)}
 
 
 def _public_one(title):
@@ -204,6 +234,17 @@ def _public_one(title):
         headers={"User-Agent": "Mozilla/5.0 (CorticFlowTicker)"},
     )
     return _valid_pt("".join(seg[0] for seg in data[0] if seg and seg[0]))
+
+
+def _mymemory_one(title):
+    """Segunda rota gratuita (MyMemory), sem chave."""
+    q = urllib.parse.quote(title)
+    data = _http_json(
+        "https://api.mymemory.translated.net/get"
+        f"?q={q}&langpair=en|pt-BR",
+        headers={"User-Agent": "Mozilla/5.0 (CorticFlowTicker)"},
+    )
+    return _valid_pt((data.get("responseData") or {}).get("translatedText", ""))
 
 
 def add_title_pt(leads):
@@ -225,21 +266,43 @@ def add_title_pt(leads):
             missing.append(lead)
     if not missing:
         return
+    # Gemini em lotes pequenos: erro num lote nao zera os demais.
     translated = {}
-    try:
-        translated = _gemini_batch([l["title"] for l in missing])
-    except Exception as exc:
-        print(f"traducao Gemini falhou: {exc}", file=sys.stderr)
+    titles = [l["title"] for l in missing]
+    for i in range(0, len(titles), 5):
+        chunk = titles[i:i + 5]
+        try:
+            translated.update(_gemini_batch(chunk))
+        except Exception as exc:
+            print(f"traducao Gemini lote {i // 5 + 1} falhou: "
+                  f"{_err_desc(exc)}", file=sys.stderr)
+    # Fallbacks publicos lead a lead: um erro nao abandona os demais;
+    # so para apos 3 falhas consecutivas nas duas rotas (bloqueio real).
+    consecutive_failures = 0
     for lead in missing:
         pt = translated.get(lead["title"])
-        if not pt:
-            try:
-                time.sleep(1.2)
-                pt = _public_one(lead["title"])
-            except Exception:
-                break  # 429/bloqueio: para, mantem original nos demais
+        if not pt and consecutive_failures < 3:
+            errors = []
+            for route in (_public_one, _mymemory_one):
+                try:
+                    time.sleep(1.2)
+                    pt = route(lead["title"])
+                except Exception as exc:
+                    errors.append(f"{route.__name__}: {_err_desc(exc)}")
+                    pt = None
+                if pt:
+                    break
+            if pt:
+                consecutive_failures = 0
+            else:
+                consecutive_failures += 1
+                print(f"traducao fallback falhou ({consecutive_failures}/3): "
+                      + "; ".join(errors), file=sys.stderr)
         if pt:
             lead["title_pt"] = pt
+    done = sum(1 for l in leads if l.get("title_pt"))
+    print(f"traducao PT: {done}/{len(leads)} leads com title_pt "
+          f"({len(missing)} novos nesta rodada).", file=sys.stderr)
 
 
 def main():
