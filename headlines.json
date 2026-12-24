@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-23T21:27:15.317610+00:00",
+  "generated_at": "2026-12-24T01:46:07.749187+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026",
+      "published_at": "2026-12-24T00:10:57+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Should You Upgrade to the 2026 Apple TV 4K?",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video",
+      "published_at": "2026-12-23T23:34:11+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "In Memoriam: Clint Eastwood",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
+      "published_at": "2026-12-23T23:10:59+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "New Apple Account Rules for California Teens Start January 1",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/apple-account-rules-california",
+      "published_at": "2026-12-23T23:10:58+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month",
+      "published_at": "2026-12-23T22:26:32+00:00",
+      "tema": "apple"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "published_at": "2026-12-23T22:19:38+00:00",
+      "tema": "ai-models"
+    },
+    {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "published_at": "2026-12-23T21:40:44+00:00",
+      "tema": "infrastructure"
+    },
+    {
+      "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
+      "published_at": "2026-12-23T21:36:57+00:00",
+      "tema": "pc-windows"
+    },
     {
       "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
       "source": "9to5Mac",
@@ -51,28 +107,12 @@
       "title_pt": "Brotato suspende o suporte do Steam Workshop por causa de mods maliciosos feitos com IA: ‘Tememos pela segurança dos jogadores modificados por Brotato’"
     },
     {
-      "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features",
-      "published_at": "2026-12-23T19:45:07+00:00",
-      "tema": "apple",
-      "title_pt": "Data de lançamento do iOS 27.4: é quando esperar novos recursos do iPhone"
-    },
-    {
       "title": "LG is updating the webOS home screen for 2027",
       "source": "Engadget",
       "link": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027",
       "published_at": "2026-12-23T19:40:41+00:00",
       "tema": "infrastructure",
       "title_pt": "LG está atualizando a tela inicial do webOS para 2027"
-    },
-    {
-      "title": "Apple TV Show 'Severance' Now Has Playing Cards",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/severance-playing-cards",
-      "published_at": "2026-12-23T19:30:31+00:00",
-      "tema": "apple",
-      "title_pt": "O programa de TV da Apple ‘Severance’ agora tem cartas de baralho"
     },
     {
       "title": "One of the most intricate planetary missions ever stung by its own complexity",
@@ -99,30 +139,6 @@
       "title_pt": "O Kobo Libra Color é uma ótima alternativa ao Kindle com US$ 30 de desconto hoje"
     },
     {
-      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase",
-      "published_at": "2026-12-23T18:46:02+00:00",
-      "tema": "apple",
-      "title_pt": "O colar AI atualizado de um amigo custará US$ 12.000 por ano"
-    },
-    {
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "published_at": "2026-12-23T18:42:25+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Pikmin 4 é um dos melhores jogos Switch da Nintendo e tem US$ 20 de desconto"
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
-      "published_at": "2026-12-23T18:30:32+00:00",
-      "tema": "infrastructure",
-      "title_pt": "\"Evite americanismos\": afogado em reclamações sobre IA, juiz do Reino Unido sugere instruções melhores"
-    },
-    {
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
@@ -137,30 +153,6 @@
       "published_at": "2026-12-23T17:45:00+00:00",
       "tema": "infrastructure",
       "title_pt": "Qual caixa de streaming do Android é mais parecida com o Apple TV 4K?"
-    },
-    {
-      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at",
-      "published_at": "2026-12-23T17:42:30+00:00",
-      "tema": "games",
-      "title_pt": "Elon Musk disse que produziria um “ótimo jogo gerado por IA” até o final deste ano. Onde está?"
-    },
-    {
-      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
-      "published_at": "2026-12-23T17:23:59+00:00",
-      "tema": "games",
-      "title_pt": "PlatinumGames finalmente dá uma atualização oficial sobre o Projeto GG de Hideki Kamiya, e isso não é bom"
-    },
-    {
-      "title": "Xbox dominated 2026 media headlines despite being the \"smallest\" platform🤔",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/xbox-dominated-2026-media-headlines-despite-being-the-smallest-platform",
-      "published_at": "2026-12-23T17:19:47+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O Xbox dominou as manchetes da mídia em 2026, apesar de ser a plataforma “menor”🤔"
     }
   ]
 }
