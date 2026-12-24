@@ -1,166 +1,165 @@
 {
-  "generated_at": "2026-12-24T11:15:02.568779+00:00",
+  "generated_at": "2026-12-24T16:12:40.940101+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
-      "published_at": "2026-12-24T11:05:54+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Roblox pagará US$ 75 milhões para resolver o processo movido pelo Texas AG Ken Paxton"
-    },
-    {
-      "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe",
-      "published_at": "2026-12-24T11:02:31+00:00",
-      "tema": "apple",
-      "title_pt": "iPhone 20 pode ser mais fino com bateria maior e MagSafe redesenhado"
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content",
-      "published_at": "2026-12-24T11:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O ano em que a Internet aprendeu a parar de se preocupar e a amar conteúdo falso"
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion",
-      "published_at": "2026-12-24T11:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O Vale do Silício está tendo um ajuste de contas espiritual. Tudo começa com o Papa"
-    },
-    {
-      "title": "Nvidia servers that were 'destroyed in a fire' reportedly turn up in China in great condition",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-      "published_at": "2026-12-24T11:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Servidores Nvidia que foram ‘destruídos em um incêndio’ supostamente aparecem na China em ótimas condições"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published_at": "2026-12-24T10:50:37+00:00",
-      "tema": "infrastructure",
-      "title_pt": "OpenAI retoma testes de modelo que escreveu poesia e realizou casamento"
-    },
-    {
-      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "published_at": "2026-12-24T10:00:50+00:00",
-      "tema": "games",
-      "title_pt": "Crimson Desert está chegando ao Switch 2, e o estúdio Pearl Abyss está fazendo um novo “Desert MMO”"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "MIT Tech Review",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "A IA está dando às pessoas um caso extremo de choque futuro"
-    },
-    {
-      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Uma misteriosa explosão de rádio vinda do espaço profundo viajou 11 bilhões de anos para chegar à Terra"
-    },
-    {
-      "title": "Tesla makes its first Cybercab delivery to an external customer",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
-      "published_at": "2026-12-24T09:29:46+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Tesla faz sua primeira entrega de Cybercab para um cliente externo"
-    },
-    {
-      "title": "'Twas The Night Before Tom's Christmas 2026",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
-      "published_at": "2026-12-24T08:01:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "'Foi na noite anterior ao Natal de Tom em 2026"
-    },
-    {
-      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
-      "published_at": "2026-12-24T07:53:55+00:00",
-      "tema": "infrastructure",
-      "title_pt": "SpaceX diz que estrangulou a conexão Starlink da Ucrânia devido ao uso não autorizado de drones"
-    },
-    {
-      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026",
-      "published_at": "2026-12-24T00:10:57+00:00",
-      "tema": "apple",
-      "title_pt": "Apple oferece entrega gratuita em duas horas até o meio-dia de amanhã"
-    },
-    {
-      "title": "Should You Upgrade to the 2026 Apple TV 4K?",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video",
-      "published_at": "2026-12-23T23:34:11+00:00",
-      "tema": "apple",
-      "title_pt": "Você deve atualizar para o 2026 Apple TV 4K?"
-    },
-    {
-      "title": "In Memoriam: Clint Eastwood",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
-      "published_at": "2026-12-23T23:10:59+00:00",
-      "tema": "infrastructure",
-      "title_pt": "In Memoriam: Clint Eastwood"
-    },
-    {
-      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month",
-      "published_at": "2026-12-23T22:26:32+00:00",
-      "tema": "apple",
-      "title_pt": "OpenAI está abandonando o suporte Intel Mac para ChatGPT e Codex no próximo mês"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title": "Why tech made us feel insane this year",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "published_at": "2026-12-23T22:19:38+00:00",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "published_at": "2026-12-24T16:01:28+00:00",
       "tema": "ai-models",
-      "title_pt": "Sam Altman propõe uma nova agência federal, diz que a segurança da IA ​​“requer a atenção do governo federal”"
+      "title_pt": "Por que a tecnologia nos deixou loucos este ano"
     },
     {
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "published_at": "2026-12-23T21:40:44+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A SpaceX diz que desacelerou deliberadamente o Starlink na Ucrânia ‘para evitar o uso indevido’"
-    },
-    {
-      "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
+      "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks — investors turn to offline paper and Kodak's 500-year microfilm as",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
-      "published_at": "2026-12-23T21:36:57+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O mouse para jogos sem fio G6 HE Ultralight da Keychron já está disponível para encomenda – apenas 49 gramas com pesquisa de 8K e 40K DPI"
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+      "published_at": "2026-12-24T15:50:00+00:00",
+      "tema": "pc-windows"
     },
     {
-      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026",
-      "published_at": "2026-12-23T21:18:04+00:00",
+      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first",
+      "published_at": "2026-12-24T15:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O novo chefe móvel da Samsung diz que colocará os usuários existentes do Galaxy em primeiro lugar"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "published_at": "2026-12-24T15:40:17+00:00",
+      "tema": "ai-models",
+      "title_pt": "Roblox pagará US$ 75 milhões para resolver processo de segurança infantil no Texas"
+    },
+    {
+      "title": "Breakaway wireless mod kit for original Xbox controllers available until February",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/your-original-xbox-duke-controller-can-finally-go-wireless",
+      "published_at": "2026-12-24T15:38:38+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Kit de mod sem fio Breakaway para controladores originais do Xbox disponível até fevereiro"
+    },
+    {
+      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+      "published_at": "2026-12-24T15:20:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O Pentágono proíbe militares dos EUA de comprar impressoras 3D Bambu Lab, Creality e Elegoo – proíbe compras militares de marcas chinesas populares sem data de validade, sem renúncia geral"
+    },
+    {
+      "title": "Xbox Wireless Controller drops to $42 at Amazon, with discounts on multiple colors",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/accessories/still-need-another-xbox-controller-amazon-just-dropped-the-price",
+      "published_at": "2026-12-24T15:17:51+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O Xbox Wireless Controller cai para US $ 42 na Amazon, com descontos em várias cores"
+    },
+    {
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "published_at": "2026-12-24T15:07:42+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O termostato inteligente rico em recursos da Aqara tem 25% de desconto apenas hoje"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "O popular aplicativo de tarefas Things agora funciona com ChatGPT e Claude"
+    },
+    {
+      "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027",
+      "published_at": "2026-12-24T14:59:53+00:00",
       "tema": "apple",
-      "title_pt": "Aqui estão todos os Emmy, Grammy, Oscar e Tony que a Apple TV ganhou em 2026"
+      "title_pt": "Walmart concluirá implementação do Apple Pay até o início de 2027"
+    },
+    {
+      "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption",
+      "published_at": "2026-12-24T14:56:39+00:00",
+      "tema": "apple",
+      "title_pt": "WhatsApp lança criptografia resistente a quantum"
+    },
+    {
+      "title": "Grab Apple's MacBook Air with M5 at $300 off",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
+      "published_at": "2026-12-24T14:49:45+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Compre o MacBook Air da Apple com M5 com desconto de US $ 300"
+    },
+    {
+      "title": "Meet Scarlett, the free Windows gaming launcher with Xbox-style Quick Resume",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/pc-gaming/this-free-windows-gaming-launcher-brings-xbox-style-quick-resume-to-pc-handhelds-and-its-just-getting-started",
+      "published_at": "2026-12-24T14:24:09+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Conheça Scarlett, o iniciador gratuito de jogos do Windows com Quick Resume estilo Xbox"
+    },
+    {
+      "title": "Your PC is allowed to be fun, too",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3320627/your-pc-is-allowed-to-be-fun-too.html",
+      "published_at": "2026-12-24T14:00:36+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Seu PC também pode ser divertido"
+    },
+    {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "published_at": "2026-12-24T14:00:03+00:00",
+      "tema": "physical-ai",
+      "title_pt": "Robôs humanóides dão um passo atrás nas pernas"
+    },
+    {
+      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year",
+      "published_at": "2026-12-24T14:00:00+00:00",
+      "tema": "games",
+      "title_pt": "Eu tolamente pensei que todo o ecossistema da Valve poderia completar os jogos para PC este ano"
+    },
+    {
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras",
+      "published_at": "2026-12-24T13:55:27+00:00",
+      "tema": "infrastructure",
+      "title_pt": "FCC proíbe importações e vendas de drones e câmeras DJI ‘renomeados’"
+    },
+    {
+      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch",
+      "published_at": "2026-12-24T13:22:14+00:00",
+      "tema": "apple",
+      "title_pt": "A reação dos óculos inteligentes continua, com proibição antes do lançamento dos óculos Apple"
+    },
+    {
+      "title": "The popular tablets that are losing software support in 2027",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027",
+      "published_at": "2026-12-24T13:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os tablets populares que estão perdendo suporte de software em 2027"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os funcionários da Meta sabiam que as respostas da IA ​​poderiam “afastar o tráfego dos editores”"
     }
   ]
 }
