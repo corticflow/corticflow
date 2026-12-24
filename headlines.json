@@ -1,7 +1,159 @@
 {
-  "generated_at": "2026-12-24T16:12:40.940101+00:00",
+  "generated_at": "2026-12-24T21:20:40.774256+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately",
+      "published_at": "2026-12-24T21:04:38+00:00",
+      "tema": "apple",
+      "title_pt": "O iOS 27 adicionou um recurso útil do iCloud Photos que é perfeito para as férias"
+    },
+    {
+      "title": "4 new Tesla models making their debut in 2027",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027",
+      "published_at": "2026-12-24T21:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "4 novos modelos Tesla fazendo sua estreia em 2027"
+    },
+    {
+      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to sec",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+      "published_at": "2026-12-24T21:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "As empresas de tecnologia de IA agora buscam acordos de fornecimento de memória de longo prazo de até 7 anos, diz o relatório – clientes das indústrias automotiva e móvel também fecham contratos plurianuais para sec."
+    },
+    {
+      "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps",
+      "published_at": "2026-12-24T20:41:10+00:00",
+      "tema": "apple",
+      "title_pt": "Dois aplicativos de lareira da Apple TV para deixar sua casa um pouco mais festiva"
+    },
+    {
+      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+      "published_at": "2026-12-24T20:30:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O comprador abre o MSI GTX 1650 usado para encontrar fita dupla-face ‘resfriando’ os chips VRAM – tiras irregulares ficam sobre o material restante da almofada térmica"
+    },
+    {
+      "title": "Watch out, credit card skimmers are now showing up online",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3321042/watch-out-credit-card-skimmers-are-spreading-through-the-internet.html",
+      "published_at": "2026-12-24T20:19:12+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Cuidado, skimmers de cartão de crédito agora estão aparecendo online"
+    },
+    {
+      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+      "published_at": "2026-12-24T20:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Os novos dispositivos portáteis Android são fornecidos com até 60% de desgaste de armazenamento, apontando para flash reutilizado em novos dispositivos – FlashScope sinaliza chips Samsung UFS de 2021 e 2022"
+    },
+    {
+      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot",
+      "published_at": "2026-12-24T19:29:29+00:00",
+      "tema": "apple",
+      "title_pt": "A Apple TV supostamente cancela vários programas, incluindo ‘Dark Matter’ e ‘Loot’"
+    },
+    {
+      "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable",
+      "published_at": "2026-12-24T18:51:53+00:00",
+      "tema": "apple",
+      "title_pt": "Apple diz que ‘desistir é confortável’ em novo anúncio do Apple Watch"
+    },
+    {
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+      "published_at": "2026-12-24T18:44:38+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Celebre as criaturas selvagens e malucas da natureza com Animal Oddballs"
+    },
+    {
+      "title": "4 downsides of using solar thermal energy you should know about",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy",
+      "published_at": "2026-12-24T17:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "4 desvantagens do uso de energia solar térmica que você deve conhecer"
+    },
+    {
+      "title": "Qualcomm Adreno driver fixes Snapdragon X2 local AI slowdown (driver 2026.12.1)",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
+      "published_at": "2026-12-24T17:30:09+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O driver Qualcomm Adreno corrige a lentidão da IA ​​local do Snapdragon X2 (driver 2026.12.1)"
+    },
+    {
+      "title": "The best Xbox and PC games we played in 2026 (that weren't GTA 6)",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/the-best-xbox-and-pc-games-we-played-in-2026-that-werent-gta-6",
+      "published_at": "2026-12-24T17:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Os melhores jogos de Xbox e PC que jogamos em 2026 (que não eram GTA 6)"
+    },
+    {
+      "title": "Best free VPN for Android: 5 top picks you can trust",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/695190/best-free-vpn-for-android.html",
+      "published_at": "2026-12-24T17:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Melhor VPN grátis para Android: 5 opções principais em que você pode confiar"
+    },
+    {
+      "title": "Remember Apple's Christmas '12 Days of Gifts'?",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts",
+      "published_at": "2026-12-24T16:51:31+00:00",
+      "tema": "apple",
+      "title_pt": "Lembra-se dos '12 dias de presentes' de Natal da Apple?"
+    },
+    {
+      "title": "The xllama project turns an Xbox Series X|S console into a local AI server",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/this-open-source-project-turns-an-xbox-series-x-s-console-into-a-local-ai-server-with-fascinating-results",
+      "published_at": "2026-12-24T16:42:42+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O projeto xllama transforma um console Xbox Series X|S em um servidor local de IA"
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+      "published_at": "2026-12-24T16:38:02+00:00",
+      "tema": "ai-models",
+      "title_pt": "Maven Pet rastreia os sinais vitais do seu cão para que você possa mastigá-los com IA"
+    },
+    {
+      "title": "Singapore plans charges against Megaspeed",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed",
+      "published_at": "2026-12-24T16:13:19+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Cingapura planeja acusações contra Megaspeed"
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published_at": "2026-12-24T16:13:17+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Rabbit R1 ‘renasce’ com revisão do software OS3"
+    },
     {
       "title": "Why tech made us feel insane this year",
       "source": "TechCrunch",
@@ -9,157 +161,6 @@
       "published_at": "2026-12-24T16:01:28+00:00",
       "tema": "ai-models",
       "title_pt": "Por que a tecnologia nos deixou loucos este ano"
-    },
-    {
-      "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks — investors turn to offline paper and Kodak's 500-year microfilm as",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
-      "published_at": "2026-12-24T15:50:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first",
-      "published_at": "2026-12-24T15:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O novo chefe móvel da Samsung diz que colocará os usuários existentes do Galaxy em primeiro lugar"
-    },
-    {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-      "published_at": "2026-12-24T15:40:17+00:00",
-      "tema": "ai-models",
-      "title_pt": "Roblox pagará US$ 75 milhões para resolver processo de segurança infantil no Texas"
-    },
-    {
-      "title": "Breakaway wireless mod kit for original Xbox controllers available until February",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/your-original-xbox-duke-controller-can-finally-go-wireless",
-      "published_at": "2026-12-24T15:38:38+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Kit de mod sem fio Breakaway para controladores originais do Xbox disponível até fevereiro"
-    },
-    {
-      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
-      "published_at": "2026-12-24T15:20:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O Pentágono proíbe militares dos EUA de comprar impressoras 3D Bambu Lab, Creality e Elegoo – proíbe compras militares de marcas chinesas populares sem data de validade, sem renúncia geral"
-    },
-    {
-      "title": "Xbox Wireless Controller drops to $42 at Amazon, with discounts on multiple colors",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/accessories/still-need-another-xbox-controller-amazon-just-dropped-the-price",
-      "published_at": "2026-12-24T15:17:51+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O Xbox Wireless Controller cai para US $ 42 na Amazon, com descontos em várias cores"
-    },
-    {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "published_at": "2026-12-24T15:07:42+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O termostato inteligente rico em recursos da Aqara tem 25% de desconto apenas hoje"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "O popular aplicativo de tarefas Things agora funciona com ChatGPT e Claude"
-    },
-    {
-      "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027",
-      "published_at": "2026-12-24T14:59:53+00:00",
-      "tema": "apple",
-      "title_pt": "Walmart concluirá implementação do Apple Pay até o início de 2027"
-    },
-    {
-      "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption",
-      "published_at": "2026-12-24T14:56:39+00:00",
-      "tema": "apple",
-      "title_pt": "WhatsApp lança criptografia resistente a quantum"
-    },
-    {
-      "title": "Grab Apple's MacBook Air with M5 at $300 off",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
-      "published_at": "2026-12-24T14:49:45+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Compre o MacBook Air da Apple com M5 com desconto de US $ 300"
-    },
-    {
-      "title": "Meet Scarlett, the free Windows gaming launcher with Xbox-style Quick Resume",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/pc-gaming/this-free-windows-gaming-launcher-brings-xbox-style-quick-resume-to-pc-handhelds-and-its-just-getting-started",
-      "published_at": "2026-12-24T14:24:09+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Conheça Scarlett, o iniciador gratuito de jogos do Windows com Quick Resume estilo Xbox"
-    },
-    {
-      "title": "Your PC is allowed to be fun, too",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3320627/your-pc-is-allowed-to-be-fun-too.html",
-      "published_at": "2026-12-24T14:00:36+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Seu PC também pode ser divertido"
-    },
-    {
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "published_at": "2026-12-24T14:00:03+00:00",
-      "tema": "physical-ai",
-      "title_pt": "Robôs humanóides dão um passo atrás nas pernas"
-    },
-    {
-      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year",
-      "published_at": "2026-12-24T14:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Eu tolamente pensei que todo o ecossistema da Valve poderia completar os jogos para PC este ano"
-    },
-    {
-      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras",
-      "published_at": "2026-12-24T13:55:27+00:00",
-      "tema": "infrastructure",
-      "title_pt": "FCC proíbe importações e vendas de drones e câmeras DJI ‘renomeados’"
-    },
-    {
-      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch",
-      "published_at": "2026-12-24T13:22:14+00:00",
-      "tema": "apple",
-      "title_pt": "A reação dos óculos inteligentes continua, com proibição antes do lançamento dos óculos Apple"
-    },
-    {
-      "title": "The popular tablets that are losing software support in 2027",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027",
-      "published_at": "2026-12-24T13:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os tablets populares que estão perdendo suporte de software em 2027"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "published_at": "2026-12-24T13:08:03+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os funcionários da Meta sabiam que as respostas da IA ​​poderiam “afastar o tráfego dos editores”"
     }
   ]
 }
