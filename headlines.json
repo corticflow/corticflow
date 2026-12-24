@@ -1,83 +1,158 @@
 {
-  "generated_at": "2026-12-24T08:27:19.802709+00:00",
+  "generated_at": "2026-12-24T11:15:02.568779+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "published_at": "2026-12-24T11:05:54+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Roblox pagará US$ 75 milhões para resolver o processo movido pelo Texas AG Ken Paxton"
+    },
+    {
+      "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe",
+      "published_at": "2026-12-24T11:02:31+00:00",
+      "tema": "apple",
+      "title_pt": "iPhone 20 pode ser mais fino com bateria maior e MagSafe redesenhado"
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O ano em que a Internet aprendeu a parar de se preocupar e a amar conteúdo falso"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O Vale do Silício está tendo um ajuste de contas espiritual. Tudo começa com o Papa"
+    },
+    {
+      "title": "Nvidia servers that were 'destroyed in a fire' reportedly turn up in China in great condition",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Servidores Nvidia que foram ‘destruídos em um incêndio’ supostamente aparecem na China em ótimas condições"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "tema": "infrastructure",
+      "title_pt": "OpenAI retoma testes de modelo que escreveu poesia e realizou casamento"
+    },
+    {
+      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "published_at": "2026-12-24T10:00:50+00:00",
+      "tema": "games",
+      "title_pt": "Crimson Desert está chegando ao Switch 2, e o estúdio Pearl Abyss está fazendo um novo “Desert MMO”"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Tech Review",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "A IA está dando às pessoas um caso extremo de choque futuro"
+    },
+    {
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Uma misteriosa explosão de rádio vinda do espaço profundo viajou 11 bilhões de anos para chegar à Terra"
+    },
+    {
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "published_at": "2026-12-24T09:29:46+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Tesla faz sua primeira entrega de Cybercab para um cliente externo"
+    },
     {
       "title": "'Twas The Night Before Tom's Christmas 2026",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
       "published_at": "2026-12-24T08:01:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Office 2024 Pro Plus for under $40 gets you Access and OneNote too",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3314324/office-2024-pro-plus-for-under-40-gets-you-access-and-onenote-too.html",
-      "published_at": "2026-12-24T08:00:14+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "'Foi na noite anterior ao Natal de Tom em 2026"
     },
     {
       "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
       "source": "Engadget",
       "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
       "published_at": "2026-12-24T07:53:55+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "SpaceX diz que estrangulou a conexão Starlink da Ucrânia devido ao uso não autorizado de drones"
     },
     {
       "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026",
       "published_at": "2026-12-24T00:10:57+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Apple oferece entrega gratuita em duas horas até o meio-dia de amanhã"
     },
     {
       "title": "Should You Upgrade to the 2026 Apple TV 4K?",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video",
       "published_at": "2026-12-23T23:34:11+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "Você deve atualizar para o 2026 Apple TV 4K?"
     },
     {
       "title": "In Memoriam: Clint Eastwood",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
       "published_at": "2026-12-23T23:10:59+00:00",
-      "tema": "infrastructure"
-    },
-    {
-      "title": "New Apple Account Rules for California Teens Start January 1",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/apple-account-rules-california",
-      "published_at": "2026-12-23T23:10:58+00:00",
-      "tema": "apple"
+      "tema": "infrastructure",
+      "title_pt": "In Memoriam: Clint Eastwood"
     },
     {
       "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month",
       "published_at": "2026-12-23T22:26:32+00:00",
-      "tema": "apple"
+      "tema": "apple",
+      "title_pt": "OpenAI está abandonando o suporte Intel Mac para ChatGPT e Codex no próximo mês"
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
       "published_at": "2026-12-23T22:19:38+00:00",
-      "tema": "ai-models"
+      "tema": "ai-models",
+      "title_pt": "Sam Altman propõe uma nova agência federal, diz que a segurança da IA ​​“requer a atenção do governo federal”"
     },
     {
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "source": "The Verge",
       "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
       "published_at": "2026-12-23T21:40:44+00:00",
-      "tema": "infrastructure"
+      "tema": "infrastructure",
+      "title_pt": "A SpaceX diz que desacelerou deliberadamente o Starlink na Ucrânia ‘para evitar o uso indevido’"
     },
     {
       "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
       "published_at": "2026-12-23T21:36:57+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "O mouse para jogos sem fio G6 HE Ultralight da Keychron já está disponível para encomenda – apenas 49 gramas com pesquisa de 8K e 40K DPI"
     },
     {
       "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
@@ -86,70 +161,6 @@
       "published_at": "2026-12-23T21:18:04+00:00",
       "tema": "apple",
       "title_pt": "Aqui estão todos os Emmy, Grammy, Oscar e Tony que a Apple TV ganhou em 2026"
-    },
-    {
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "published_at": "2026-12-23T21:15:48+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Tesla entrega primeiro Cybercab sem volante para comprador privado"
-    },
-    {
-      "title": "Apple details age assurance requirements for California, Alabama rollout paused",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused",
-      "published_at": "2026-12-23T21:11:01+00:00",
-      "tema": "apple",
-      "title_pt": "Apple detalha requisitos de garantia de idade para implementação pausada na Califórnia e Alabama"
-    },
-    {
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-      "published_at": "2026-12-23T21:00:50+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Enfrentando investigações do Congresso, a SpaceX detalha suas restrições ao Starlink na Ucrânia"
-    },
-    {
-      "title": "Ways you can improve your Google search results",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results",
-      "published_at": "2026-12-23T21:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Maneiras de melhorar seus resultados de pesquisa do Google"
-    },
-    {
-      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
-      "published_at": "2026-12-23T19:48:39+00:00",
-      "tema": "games",
-      "title_pt": "Brotato suspende o suporte do Steam Workshop por causa de mods maliciosos feitos com IA: ‘Tememos pela segurança dos jogadores modificados por Brotato’"
-    },
-    {
-      "title": "LG is updating the webOS home screen for 2027",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027",
-      "published_at": "2026-12-23T19:40:41+00:00",
-      "tema": "infrastructure",
-      "title_pt": "LG está atualizando a tela inicial do webOS para 2027"
-    },
-    {
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
-      "published_at": "2026-12-23T19:00:10+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Uma das missões planetárias mais complexas já afetadas pela sua própria complexidade"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "published_at": "2026-12-23T18:51:10+00:00",
-      "tema": "ai-models",
-      "title_pt": "Dentro do Anthropic, agentes de IA comandam o show e os humanos tentam alcançá-lo"
     }
   ]
 }
