@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-24T01:46:07.749187+00:00",
+  "generated_at": "2026-12-24T08:27:19.802709+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "'Twas The Night Before Tom's Christmas 2026",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+      "published_at": "2026-12-24T08:01:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Office 2024 Pro Plus for under $40 gets you Access and OneNote too",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314324/office-2024-pro-plus-for-under-40-gets-you-access-and-onenote-too.html",
+      "published_at": "2026-12-24T08:00:14+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
+      "published_at": "2026-12-24T07:53:55+00:00",
+      "tema": "infrastructure"
+    },
     {
       "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
       "source": "MacRumors",
@@ -129,30 +150,6 @@
       "published_at": "2026-12-23T18:51:10+00:00",
       "tema": "ai-models",
       "title_pt": "Dentro do Anthropic, agentes de IA comandam o show e os humanos tentam alcançá-lo"
-    },
-    {
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "published_at": "2026-12-23T18:47:35+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O Kobo Libra Color é uma ótima alternativa ao Kindle com US$ 30 de desconto hoje"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-      "published_at": "2026-12-23T18:12:10+00:00",
-      "tema": "ai-models",
-      "title_pt": "Palo Alto Networks adquirirá Terra Security para enfrentar ameaças à segurança de IA"
-    },
-    {
-      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k",
-      "published_at": "2026-12-23T17:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Qual caixa de streaming do Android é mais parecida com o Apple TV 4K?"
     }
   ]
 }
