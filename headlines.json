@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-25T01:35:45.772435+00:00",
+  "generated_at": "2026-12-25T08:08:29.221208+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Get Windows 11 Pro and Office 2021 together for $30.97",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314330/get-windows-11-pro-and-office-2021-together-for-30-97.html",
+      "published_at": "2026-12-25T08:00:49+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Obtenha o Windows 11 Pro e o Office 2021 juntos por US$ 30,97"
+    },
+    {
+      "title": "Make piano your 2027 goal with 5 years of flowkey for $54.97",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314333/make-piano-your-2027-goal-with-5-years-of-flowkey-for-54-97.html",
+      "published_at": "2026-12-25T08:00:17+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Faça do piano sua meta para 2027 com 5 anos de flowkey por US$ 54,97"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "source": "TechCrunch",
@@ -86,7 +102,7 @@
       "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows",
-      "published_at": "2026-12-24T19:27:50+00:00",
+      "published_at": "2026-12-24T19:27:39+00:00",
       "tema": "apple",
       "title_pt": "A Apple TV cancela discretamente 8 programas, incluindo Sugar e Dark Matter"
     },
@@ -131,14 +147,6 @@
       "title_pt": "Os melhores jogos de Xbox e PC que jogamos em 2026 (que não eram GTA 6)"
     },
     {
-      "title": "Best free VPN for Android: 5 top picks you can trust",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/695190/best-free-vpn-for-android.html",
-      "published_at": "2026-12-24T17:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Melhor VPN grátis para Android: 5 opções principais em que você pode confiar"
-    },
-    {
       "title": "Remember Apple's Christmas '12 Days of Gifts'?",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts",
@@ -153,14 +161,6 @@
       "published_at": "2026-12-24T16:38:02+00:00",
       "tema": "ai-models",
       "title_pt": "Maven Pet rastreia os sinais vitais do seu cão para que você possa mastigá-los com IA"
-    },
-    {
-      "title": "Singapore plans charges against Megaspeed",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed",
-      "published_at": "2026-12-24T16:13:19+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Cingapura planeja acusações contra Megaspeed"
     }
   ]
 }
