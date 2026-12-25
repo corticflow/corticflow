@@ -1,7 +1,151 @@
 {
-  "generated_at": "2026-12-25T08:08:29.221208+00:00",
+  "generated_at": "2026-12-25T16:19:53.615619+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment",
+      "published_at": "2026-12-25T16:00:00+00:00",
+      "tema": "games",
+      "title_pt": "Em 2026, a IA atingiu o seu consumo não ético no momento do capitalismo"
+    },
+    {
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
+      "published_at": "2026-12-25T15:28:06+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Sistema caseiro de defesa de drones por micro-ondas com alcance de 1.640 pés custa apenas US$ 270 para ser fabricado – vídeo demonstra grande engenhoca derrubando quatro quadricópteros"
+    },
+    {
+      "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games",
+      "published_at": "2026-12-25T15:00:00+00:00",
+      "tema": "games",
+      "title_pt": "Os criadores de Doom, Duke Nukem, Esoteric Ebb e outros compartilham suas melhores lembranças de Natal sobre jogos para PC: 'Acho que foi quando percebi que os jogos poderiam ser mais do que apenas jogos'"
+    },
+    {
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgme",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+      "published_at": "2026-12-25T14:30:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Residentes japoneses processam o data center de mais de 170 pés de altura no bairro e exigem que seja classificado como uma fábrica – os residentes reclamam da fumaça preta e do calor, mas o governo deixa o julgamento"
+    },
+    {
+      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better",
+      "published_at": "2026-12-25T14:29:45+00:00",
+      "tema": "apple",
+      "title_pt": "O que há de novo no treinador de esqui digital Carv e como ele está me tornando melhor"
+    },
+    {
+      "title": "Halo fan game Project Orion opens its Armory with free Spartan customization on PC",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/halo/halo-fan-game-project-orion-armor-customization",
+      "published_at": "2026-12-25T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O fan game de Halo, Project Orion, abre seu Arsenal com personalização Spartan gratuita no PC"
+    },
+    {
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "published_at": "2026-12-25T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A fabricante de mídia Maxell comemora crescimento de 47% nas vendas de CD e DVD"
+    },
+    {
+      "title": "The best free software for your PC",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/443089/best-free-software-for-pc.html",
+      "published_at": "2026-12-25T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O melhor software gratuito para o seu PC"
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2",
+      "published_at": "2026-12-25T14:00:00+00:00",
+      "tema": "games",
+      "title_pt": "PC Gamer Hardware Awards: O melhor controlador de PC de 2026 é... o GameSir Nova Lite 2"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published_at": "2026-12-25T13:19:01+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Jensen Huang e o lado negro do mito do fundador"
+    },
+    {
+      "title": "Remembering Gordon Mah Ung with a McDonald’s breakfast sandwich",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3316120/remembering-gordon-mah-ung-with-a-mcdonalds-breakfast-sandwich.html",
+      "published_at": "2026-12-25T12:00:19+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Relembrando Gordon Mah Ung com um sanduíche de café da manhã do McDonald’s"
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+      "published_at": "2026-12-25T11:00:28+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Meu alarme de fumaça expirou como uma caixa de leite – seus dispositivos de férias não precisam"
+    },
+    {
+      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50",
+      "published_at": "2026-12-25T11:00:11+00:00",
+      "tema": "apple",
+      "title_pt": "Tem um vale-presente da Apple no Natal? Aqui estão 10 maneiras de gastar cerca de US $ 50"
+    },
+    {
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os telefones dobráveis ​​finalmente surgiram em 2026"
+    },
+    {
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O ano em que todas as marcas prometeram resolver seu problema de rolagem"
+    },
+    {
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you",
+      "published_at": "2026-12-25T10:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Tudo o que você deve procurar ao comprar um novo laptop agora mesmo"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "source": "MIT Tech Review",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Pequenos rastreadores estão desbloqueando a vida dos insetos"
+    },
+    {
+      "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago",
+      "published_at": "2026-12-25T09:00:09+00:00",
+      "tema": "apple",
+      "title_pt": "Aqui está o que os leitores do MacRumors ganharam no Natal, 25 anos atrás"
+    },
     {
       "title": "Get Windows 11 Pro and Office 2021 together for $30.97",
       "source": "PCWorld",
@@ -11,156 +155,12 @@
       "title_pt": "Obtenha o Windows 11 Pro e o Office 2021 juntos por US$ 30,97"
     },
     {
-      "title": "Make piano your 2027 goal with 5 years of flowkey for $54.97",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3314333/make-piano-your-2027-goal-with-5-years-of-flowkey-for-54-97.html",
-      "published_at": "2026-12-25T08:00:17+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Faça do piano sua meta para 2027 com 5 anos de flowkey por US$ 54,97"
-    },
-    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
       "published_at": "2026-12-24T22:32:42+00:00",
       "tema": "ai-models",
       "title_pt": "Em defesa dos agentes de IA poetas anticapitalistas da OpenAI"
-    },
-    {
-      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying",
-      "published_at": "2026-12-24T21:52:13+00:00",
-      "tema": "apple",
-      "title_pt": "Essas tomadas inteligentes Matter acessíveis são o acessório da Apple Home que eu continuo comprando"
-    },
-    {
-      "title": "Analyst calls BS on the Xbox Game Pass \"cannibalization\" myth",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/game-pass-call-of-duty-sales",
-      "published_at": "2026-12-24T21:46:19+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Analista desmente o mito da \"canibalização\" do Xbox Game Pass"
-    },
-    {
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "published_at": "2026-12-24T21:30:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Os chips de IA da Nvidia enfrentam um excesso de oferta após as novas restrições do governo dos EUA — o mercado de usados ficou em choque com a redução no número de clientes que compram servidores"
-    },
-    {
-      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately",
-      "published_at": "2026-12-24T21:04:38+00:00",
-      "tema": "apple",
-      "title_pt": "O iOS 27 adicionou um recurso útil do iCloud Photos que é perfeito para as férias"
-    },
-    {
-      "title": "4 new Tesla models making their debut in 2027",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027",
-      "published_at": "2026-12-24T21:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "4 novos modelos Tesla fazendo sua estreia em 2027"
-    },
-    {
-      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to sec",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-      "published_at": "2026-12-24T21:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "As empresas de tecnologia de IA agora buscam acordos de fornecimento de memória de longo prazo de até 7 anos, diz o relatório – clientes das indústrias automotiva e móvel também fecham contratos plurianuais para sec."
-    },
-    {
-      "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps",
-      "published_at": "2026-12-24T20:41:10+00:00",
-      "tema": "apple",
-      "title_pt": "Dois aplicativos de lareira da Apple TV para deixar sua casa um pouco mais festiva"
-    },
-    {
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-      "published_at": "2026-12-24T20:30:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O comprador abre o MSI GTX 1650 usado para encontrar fita dupla-face ‘resfriando’ os chips VRAM – tiras irregulares ficam sobre o material restante da almofada térmica"
-    },
-    {
-      "title": "Watch out, credit card skimmers are now showing up online",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3321042/watch-out-credit-card-skimmers-are-spreading-through-the-internet.html",
-      "published_at": "2026-12-24T20:19:12+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Cuidado, skimmers de cartão de crédito agora estão aparecendo online"
-    },
-    {
-      "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows",
-      "published_at": "2026-12-24T19:27:39+00:00",
-      "tema": "apple",
-      "title_pt": "A Apple TV cancela discretamente 8 programas, incluindo Sugar e Dark Matter"
-    },
-    {
-      "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable",
-      "published_at": "2026-12-24T18:51:53+00:00",
-      "tema": "apple",
-      "title_pt": "Apple diz que ‘desistir é confortável’ em novo anúncio do Apple Watch"
-    },
-    {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
-      "published_at": "2026-12-24T18:44:38+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Celebre as criaturas selvagens e malucas da natureza com Animal Oddballs"
-    },
-    {
-      "title": "4 downsides of using solar thermal energy you should know about",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy",
-      "published_at": "2026-12-24T17:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "4 desvantagens do uso de energia solar térmica que você deve conhecer"
-    },
-    {
-      "title": "Qualcomm Adreno driver fixes Snapdragon X2 local AI slowdown (driver 2026.12.1)",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
-      "published_at": "2026-12-24T17:30:09+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O driver Qualcomm Adreno corrige a lentidão da IA ​​local do Snapdragon X2 (driver 2026.12.1)"
-    },
-    {
-      "title": "The best Xbox and PC games we played in 2026 (that weren't GTA 6)",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/the-best-xbox-and-pc-games-we-played-in-2026-that-werent-gta-6",
-      "published_at": "2026-12-24T17:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Os melhores jogos de Xbox e PC que jogamos em 2026 (que não eram GTA 6)"
-    },
-    {
-      "title": "Remember Apple's Christmas '12 Days of Gifts'?",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts",
-      "published_at": "2026-12-24T16:51:31+00:00",
-      "tema": "apple",
-      "title_pt": "Lembra-se dos '12 dias de presentes' de Natal da Apple?"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
-      "published_at": "2026-12-24T16:38:02+00:00",
-      "tema": "ai-models",
-      "title_pt": "Maven Pet rastreia os sinais vitais do seu cão para que você possa mastigá-los com IA"
     }
   ]
 }
