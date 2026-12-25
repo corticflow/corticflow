@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-24T21:20:40.774256+00:00",
+  "generated_at": "2026-12-25T01:35:45.772435+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "tema": "ai-models",
+      "title_pt": "Em defesa dos agentes de IA poetas anticapitalistas da OpenAI"
+    },
+    {
+      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying",
+      "published_at": "2026-12-24T21:52:13+00:00",
+      "tema": "apple",
+      "title_pt": "Essas tomadas inteligentes Matter acessíveis são o acessório da Apple Home que eu continuo comprando"
+    },
+    {
+      "title": "Analyst calls BS on the Xbox Game Pass \"cannibalization\" myth",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/game-pass-call-of-duty-sales",
+      "published_at": "2026-12-24T21:46:19+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Analista desmente o mito da \"canibalização\" do Xbox Game Pass"
+    },
+    {
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "published_at": "2026-12-24T21:30:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Os chips de IA da Nvidia enfrentam um excesso de oferta após as novas restrições do governo dos EUA — o mercado de usados ficou em choque com a redução no número de clientes que compram servidores"
+    },
     {
       "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
       "source": "9to5Mac",
@@ -51,20 +83,12 @@
       "title_pt": "Cuidado, skimmers de cartão de crédito agora estão aparecendo online"
     },
     {
-      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
-      "published_at": "2026-12-24T20:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Os novos dispositivos portáteis Android são fornecidos com até 60% de desgaste de armazenamento, apontando para flash reutilizado em novos dispositivos – FlashScope sinaliza chips Samsung UFS de 2021 e 2022"
-    },
-    {
-      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot",
-      "published_at": "2026-12-24T19:29:29+00:00",
+      "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows",
+      "published_at": "2026-12-24T19:27:50+00:00",
       "tema": "apple",
-      "title_pt": "A Apple TV supostamente cancela vários programas, incluindo ‘Dark Matter’ e ‘Loot’"
+      "title_pt": "A Apple TV cancela discretamente 8 programas, incluindo Sugar e Dark Matter"
     },
     {
       "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
@@ -123,14 +147,6 @@
       "title_pt": "Lembra-se dos '12 dias de presentes' de Natal da Apple?"
     },
     {
-      "title": "The xllama project turns an Xbox Series X|S console into a local AI server",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/this-open-source-project-turns-an-xbox-series-x-s-console-into-a-local-ai-server-with-fascinating-results",
-      "published_at": "2026-12-24T16:42:42+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O projeto xllama transforma um console Xbox Series X|S em um servidor local de IA"
-    },
-    {
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
@@ -145,22 +161,6 @@
       "published_at": "2026-12-24T16:13:19+00:00",
       "tema": "infrastructure",
       "title_pt": "Cingapura planeja acusações contra Megaspeed"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "published_at": "2026-12-24T16:13:17+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Rabbit R1 ‘renasce’ com revisão do software OS3"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
-      "published_at": "2026-12-24T16:01:28+00:00",
-      "tema": "ai-models",
-      "title_pt": "Por que a tecnologia nos deixou loucos este ano"
     }
   ]
 }
