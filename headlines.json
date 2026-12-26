@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-26T01:36:01.569352+00:00",
+  "generated_at": "2026-12-26T07:49:49.552420+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8",
+      "published_at": "2026-12-26T03:22:10+00:00",
+      "tema": "apple",
+      "title_pt": "Não quer aquele presente da Apple? Você tem até 8 de janeiro para devolvê-lo"
+    },
+    {
+      "title": "What the App Store reveals about how people spent Christmas Day",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026",
+      "published_at": "2026-12-26T03:14:29+00:00",
+      "tema": "apple",
+      "title_pt": "O que a App Store revela sobre como as pessoas passaram o dia de Natal"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published_at": "2026-12-26T02:00:37+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Jensen Huang e o lado negro do mito do fundador"
+    },
     {
       "title": "A look back at the European unicorns of 2026",
       "source": "TechCrunch",
@@ -131,36 +155,12 @@
       "title_pt": "O melhor software gratuito para o seu PC"
     },
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published_at": "2026-12-25T13:19:01+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Jensen Huang e o lado negro do mito do fundador"
-    },
-    {
       "title": "Remembering Gordon Mah Ung with a McDonald’s breakfast sandwich",
       "source": "PCWorld",
       "link": "https://www.pcworld.com/article/3316120/remembering-gordon-mah-ung-with-a-mcdonalds-breakfast-sandwich.html",
       "published_at": "2026-12-25T12:00:19+00:00",
       "tema": "pc-windows",
       "title_pt": "Relembrando Gordon Mah Ung com um sanduíche de café da manhã do McDonald’s"
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
-      "published_at": "2026-12-25T11:00:28+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Meu alarme de fumaça expirou como uma caixa de leite – seus dispositivos de férias não precisam"
-    },
-    {
-      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50",
-      "published_at": "2026-12-25T11:00:11+00:00",
-      "tema": "apple",
-      "title_pt": "Tem um vale-presente da Apple no Natal? Aqui estão 10 maneiras de gastar cerca de US $ 50"
     }
   ]
 }
