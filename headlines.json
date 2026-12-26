@@ -1,30 +1,78 @@
 {
-  "generated_at": "2026-12-26T19:44:21.489357+00:00",
+  "generated_at": "2026-12-26T23:07:07.371525+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Your Roku got some nifty new features in October 2026",
+      "title": "3 things to consider when buying a new Samsung phone",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2352662/roku-new-features-october-2026",
-      "published_at": "2026-12-26T19:30:00+00:00",
+      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying",
+      "published_at": "2026-12-26T22:30:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Seu Roku ganhou alguns novos recursos interessantes em outubro de 2026"
+      "title_pt": "3 coisas a considerar ao comprar um novo telefone Samsung"
     },
     {
-      "title": "How Brick is supposed to help stop you from doomscrolling",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling",
-      "published_at": "2026-12-26T19:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Como Brick deve ajudar a impedir você de rolar a destruição"
+      "title": "Microsoft pays tribute to Windows XP wallpaper with modern Bliss homage",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear",
+      "published_at": "2026-12-26T22:09:51+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Microsoft presta homenagem ao papel de parede do Windows XP com homenagem moderna ao Bliss"
     },
     {
-      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "published_at": "2026-12-26T21:30:32+00:00",
+      "tema": "ai-models",
+      "title_pt": "Os hacks de criptografia norte-coreanos são supostamente alimentados por IA e engenharia social"
+    },
+    {
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser",
-      "published_at": "2026-12-26T19:15:00+00:00",
+      "link": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many",
+      "published_at": "2026-12-26T21:30:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "5 alternativas do Safari para quem quer abandonar o navegador da Apple"
+      "title_pt": "A razão pela qual o seu PlayStation 5 tem tantas atualizações de firmware"
+    },
+    {
+      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026",
+      "published_at": "2026-12-26T21:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Veja quanto custou o SiriusXM em 2020 versus 2026"
+    },
+    {
+      "title": "It’s a tough time for influencers",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "published_at": "2026-12-26T20:56:38+00:00",
+      "tema": "ai-models",
+      "title_pt": "É um momento difícil para influenciadores"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease",
+      "published_at": "2026-12-26T20:30:00+00:00",
+      "tema": "apple",
+      "title_pt": "Indie App Spotlight: ‘Viaduct’ transporta suas extensões do Chrome para o Safari com facilidade"
+    },
+    {
+      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+      "published_at": "2026-12-26T20:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Economize $ 400 em um PC para jogos pré-construído RTX 5060 Ti de 16 GB – equipamento Micro-ATX completo com refrigeração líquida com 32 GB DDR5, SSD de 1 TB e Intel Core Ultra 7 260K de 20 núcleos"
+    },
+    {
+      "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port",
+      "published_at": "2026-12-26T19:44:26+00:00",
+      "tema": "games",
+      "title_pt": "O jogo de corrida Jak & Daxter, criminalmente esquecido, juntou-se ao trio original no PC com uma versão não oficial"
     },
     {
       "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
@@ -91,28 +139,12 @@
       "title_pt": "Comece seu setup gamer AMD com o pé direito economizando US$ 184 com este pacote de três itens – CPU veloz Ryzen 7 7800X3D, 32GB V-Color DDR5-6000 e placa-mãe de qualidade Asus TUF X870E com um d"
     },
     {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
-      "published_at": "2026-12-26T16:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "As 17 principais startups de tecnologia automotiva, de transporte, espacial e de defesa do Disrupt Startup Battlefield"
-    },
-    {
       "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch",
       "published_at": "2026-12-26T15:50:20+00:00",
       "tema": "apple",
       "title_pt": "A Apple finalmente fez um MacBook touchscreen: veja quando o restante da linha pode seguir"
-    },
-    {
-      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
-      "published_at": "2026-12-26T15:30:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O monitor gamer Odyssey G8 de 32 polegadas 240Hz 4K QD-OLED da Samsung está com absurdos 38% (US$ 420) de desconto – faça um upgrade para o G80SH OLED premium por apenas US$ 679, o menor preço histórico"
     },
     {
       "title": "6 Windows 11 settings I changed in 2026",
@@ -123,44 +155,12 @@
       "title_pt": "6 configurações do Windows 11 que alterei em 2026"
     },
     {
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
-      "published_at": "2026-12-26T15:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "As 18 principais startups de agricultura, alimentos, energia e tecnologia limpa do Disrupt Startup Battlefield"
-    },
-    {
-      "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac",
-      "published_at": "2026-12-26T14:26:00+00:00",
-      "tema": "apple",
-      "title_pt": "Apple @ Work: A senha que você digita duas vezes por semana é o elo de segurança mais fraco no seu Mac"
-    },
-    {
       "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3",
       "published_at": "2026-12-26T14:00:13+00:00",
       "tema": "apple",
       "title_pt": "Notícias principais: novidades no iOS 27.3, produto do ano de 2026 da Apple e muito mais"
-    },
-    {
-      "title": "Discuss: Is Windows 11 better than ever for PC gamers?",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-pc-gaming-improvements-2026-discussion",
-      "published_at": "2026-12-26T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Discuta: O Windows 11 está melhor do que nunca para jogadores de PC?"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus",
-      "published_at": "2026-12-26T14:00:00+00:00",
-      "tema": "games",
-      "title_pt": "PC Gamer Hardware Awards: A melhor CPU para jogos de 2026 é… o Intel Core Ultra 7 270K Plus"
     }
   ]
 }
