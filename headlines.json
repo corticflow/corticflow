@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-25T21:28:07.703066+00:00",
+  "generated_at": "2026-12-26T01:36:01.569352+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "published_at": "2026-12-25T23:45:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Uma retrospectiva dos unicórnios europeus de 2026"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "tema": "ai-models",
+      "title_pt": "2026 foi o ano em que o abandono do ritmo da IA ​​se tornou uma coisa"
+    },
+    {
+      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
+      "published_at": "2026-12-25T22:28:40+00:00",
+      "tema": "apple",
+      "title_pt": "O lançamento do Apple Pay do Walmart está de volta ao caminho certo para compradores online"
+    },
     {
       "title": "Your next set of power tools may include Bluetooth — here's why",
       "source": "Engadget",
@@ -51,7 +75,7 @@
       "title_pt": "Motivos comuns pelos quais a bateria do seu iPhone pode descarregar durante o carregamento"
     },
     {
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
       "published_at": "2026-12-25T15:28:06+00:00",
@@ -67,7 +91,7 @@
       "title_pt": "Os criadores de Doom, Duke Nukem, Esoteric Ebb e outros compartilham suas melhores lembranças de Natal sobre jogos para PC: 'Acho que foi quando percebi que os jogos poderiam ser mais do que apenas jogos'"
     },
     {
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgme",
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
       "published_at": "2026-12-25T14:30:00+00:00",
@@ -137,30 +161,6 @@
       "published_at": "2026-12-25T11:00:11+00:00",
       "tema": "apple",
       "title_pt": "Tem um vale-presente da Apple no Natal? Aqui estão 10 maneiras de gastar cerca de US $ 50"
-    },
-    {
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones",
-      "published_at": "2026-12-25T11:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os telefones dobráveis ​​finalmente surgiram em 2026"
-    },
-    {
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies",
-      "published_at": "2026-12-25T11:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O ano em que todas as marcas prometeram resolver seu problema de rolagem"
-    },
-    {
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you",
-      "published_at": "2026-12-25T10:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Tudo o que você deve procurar ao comprar um novo laptop agora mesmo"
     }
   ]
 }
