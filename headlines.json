@@ -1,166 +1,165 @@
 {
-  "generated_at": "2026-12-26T07:49:49.552420+00:00",
+  "generated_at": "2026-12-26T15:34:51.481807+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+      "title": "The pros and cons of using smart heaters to warm up your home",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons",
+      "published_at": "2026-12-26T15:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os prós e contras de usar aquecedores inteligentes para aquecer sua casa"
+    },
+    {
+      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+      "published_at": "2026-12-26T15:30:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "6 Windows 11 settings I changed in 2026",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/6-windows-11-settings-changed-2026",
+      "published_at": "2026-12-26T15:18:37+00:00",
+      "tema": "pc-windows",
+      "title_pt": "6 configurações do Windows 11 que alterei em 2026"
+    },
+    {
+      "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome",
+      "published_at": "2026-12-26T15:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O Firefox é mais seguro e privado que o Chrome com estes 8 ajustes"
+    },
+    {
+      "title": "The most helpful updates in Windows 11's December patch",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch",
+      "published_at": "2026-12-26T15:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "As atualizações mais úteis no patch de dezembro do Windows 11"
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "As 18 principais startups de agricultura, alimentos, energia e tecnologia limpa do Disrupt Startup Battlefield"
+    },
+    {
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O hub Blu-ray 9 em 1 chega ao Kickstarter por US $ 59, tem um carregador de telefone integrado – queima BDXL de 100 GB e discos M de 100 anos"
+    },
+    {
+      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation req",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+      "published_at": "2026-12-26T14:30:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O macOS 27 roda nativamente em um Raspberry Pi 5 com um único comando — as ferramentas de código aberto Project Malum e Pectin usam drivers Metal personalizados e tradução de kernelcache, sem necessidade de emulação."
+    },
+    {
+      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8",
-      "published_at": "2026-12-26T03:22:10+00:00",
+      "link": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3",
+      "published_at": "2026-12-26T14:00:13+00:00",
       "tema": "apple",
-      "title_pt": "Não quer aquele presente da Apple? Você tem até 8 de janeiro para devolvê-lo"
+      "title_pt": "Notícias principais: novidades no iOS 27.3, produto do ano de 2026 da Apple e muito mais"
     },
     {
-      "title": "What the App Store reveals about how people spent Christmas Day",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026",
-      "published_at": "2026-12-26T03:14:29+00:00",
-      "tema": "apple",
-      "title_pt": "O que a App Store revela sobre como as pessoas passaram o dia de Natal"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published_at": "2026-12-26T02:00:37+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Jensen Huang e o lado negro do mito do fundador"
-    },
-    {
-      "title": "A look back at the European unicorns of 2026",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
-      "published_at": "2026-12-25T23:45:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "Uma retrospectiva dos unicórnios europeus de 2026"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "published_at": "2026-12-25T23:25:29+00:00",
-      "tema": "ai-models",
-      "title_pt": "2026 foi o ano em que o abandono do ritmo da IA ​​se tornou uma coisa"
-    },
-    {
-      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
-      "published_at": "2026-12-25T22:28:40+00:00",
-      "tema": "apple",
-      "title_pt": "O lançamento do Apple Pay do Walmart está de volta ao caminho certo para compradores online"
-    },
-    {
-      "title": "Your next set of power tools may include Bluetooth — here's why",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth",
-      "published_at": "2026-12-25T21:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Seu próximo conjunto de ferramentas elétricas pode incluir Bluetooth — veja por quê"
-    },
-    {
-      "title": "Genuine question: does anyone really care about DLSS 5 now?",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now",
-      "published_at": "2026-12-25T18:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Pergunta sincera: alguém realmente se importa com o DLSS 5 agora?"
-    },
-    {
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026",
-      "published_at": "2026-12-25T17:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Veja quanto custou o AppleCare em 2020 em comparação com 2026"
-    },
-    {
-      "title": "GameNative adds anti-cheat support and upscaling for Windows games on Android",
+      "title": "Discuss: Is Windows 11 better than ever for PC gamers?",
       "source": "Windows Central",
-      "link": "https://www.windowscentral.com/hardware/handheld-gaming-pc/windows-games-on-android-just-got-anti-cheat-support",
-      "published_at": "2026-12-25T17:00:00+00:00",
+      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-pc-gaming-improvements-2026-discussion",
+      "published_at": "2026-12-26T14:00:00+00:00",
       "tema": "pc-windows",
-      "title_pt": "O GameNative adiciona suporte antifraude e aprimoramento para jogos do Windows no Android"
+      "title_pt": "Discuta: O Windows 11 está melhor do que nunca para jogadores de PC?"
     },
     {
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
       "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment",
-      "published_at": "2026-12-25T16:00:00+00:00",
+      "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus",
+      "published_at": "2026-12-26T14:00:00+00:00",
       "tema": "games",
-      "title_pt": "Em 2026, a IA atingiu o seu consumo não ético no momento do capitalismo"
+      "title_pt": "PC Gamer Hardware Awards: A melhor CPU para jogos de 2026 é… o Intel Core Ultra 7 270K Plus"
     },
     {
-      "title": "Common reasons your iPhone battery can drain while charging",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons",
-      "published_at": "2026-12-25T15:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Motivos comuns pelos quais a bateria do seu iPhone pode descarregar durante o carregamento"
-    },
-    {
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
-      "published_at": "2026-12-25T15:28:06+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Sistema caseiro de defesa de drones por micro-ondas com alcance de 1.640 pés custa apenas US$ 270 para ser fabricado – vídeo demonstra grande engenhoca derrubando quatro quadricópteros"
-    },
-    {
-      "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
       "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games",
-      "published_at": "2026-12-25T15:00:00+00:00",
+      "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns",
+      "published_at": "2026-12-26T14:00:00+00:00",
       "tema": "games",
-      "title_pt": "Os criadores de Doom, Duke Nukem, Esoteric Ebb e outros compartilham suas melhores lembranças de Natal sobre jogos para PC: 'Acho que foi quando percebi que os jogos poderiam ser mais do que apenas jogos'"
+      "title_pt": "Eu amo minha Steam Machine, não importa o que a internet diga, e espero que a Valve se mantenha firme"
     },
     {
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-      "published_at": "2026-12-25T14:30:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Residentes japoneses processam o data center de mais de 170 pés de altura no bairro e exigem que seja classificado como uma fábrica – os residentes reclamam da fumaça preta e do calor, mas o governo deixa o julgamento"
-    },
-    {
-      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better",
-      "published_at": "2026-12-25T14:29:45+00:00",
-      "tema": "apple",
-      "title_pt": "O que há de novo no treinador de esqui digital Carv e como ele está me tornando melhor"
-    },
-    {
-      "title": "Halo fan game Project Orion opens its Armory with free Spartan customization on PC",
+      "title": "2027 is looking stacked for Xbox — here are the 12 games at the top of our wishlist",
       "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/halo/halo-fan-game-project-orion-armor-customization",
-      "published_at": "2026-12-25T14:00:00+00:00",
+      "link": "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+      "published_at": "2026-12-26T13:25:06+00:00",
       "tema": "pc-windows",
-      "title_pt": "O fan game de Halo, Project Orion, abre seu Arsenal com personalização Spartan gratuita no PC"
+      "title_pt": "2027 parece repleto de novidades para o Xbox – aqui estão os 12 jogos no topo da nossa lista de desejos"
     },
     {
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "published_at": "2026-12-25T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A fabricante de mídia Maxell comemora crescimento de 47% nas vendas de CD e DVD"
-    },
-    {
-      "title": "The best free software for your PC",
+      "title": "I replaced Netflix with Blu-rays for a week. It was liberating!",
       "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/443089/best-free-software-for-pc.html",
-      "published_at": "2026-12-25T14:00:00+00:00",
+      "link": "https://www.pcworld.com/article/3070200/i-replaced-netflix-with-blu-rays-for-a-week-it-was-liberating.html",
+      "published_at": "2026-12-26T13:00:00+00:00",
       "tema": "pc-windows",
-      "title_pt": "O melhor software gratuito para o seu PC"
+      "title_pt": "Substituí o Netflix por Blu-rays por uma semana. Foi libertador!"
     },
     {
-      "title": "Remembering Gordon Mah Ung with a McDonald’s breakfast sandwich",
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Você precisa do Apple Pencil para o seu iPhone Duo?"
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "tema": "games",
+      "title_pt": "PC Gamer Hardware Awards: O melhor portátil para jogos de 2026 é... o Acer Predator Atlas 8"
+    },
+    {
+      "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+      "source": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+      "published_at": "2026-12-26T11:55:00+00:00",
+      "tema": "games",
+      "title_pt": "Joe Brammer, CEO do estúdio Bulkhead da Wardogs, tornando-se independente da Tencent | Melhor de 2026"
+    },
+    {
+      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "source": "Wired",
+      "link": "https://www.wired.com/gallery/the-best-puffer-jacket",
+      "published_at": "2026-12-26T11:31:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Melhor Jaqueta Puffer (2026): Patagônia, Arc’teryx, REI"
+    },
+    {
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment",
+      "published_at": "2026-12-26T11:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A mídia social está vivenciando seu grande momento do tabaco"
+    },
+    {
+      "title": "Curiosity Stream costs less than six months of Netflix, and you pay just once",
       "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3316120/remembering-gordon-mah-ung-with-a-mcdonalds-breakfast-sandwich.html",
-      "published_at": "2026-12-25T12:00:19+00:00",
+      "link": "https://www.pcworld.com/article/3314350/curiosity-stream-costs-less-than-six-months-of-netflix-and-you-pay-just-once.html",
+      "published_at": "2026-12-26T08:00:42+00:00",
       "tema": "pc-windows",
-      "title_pt": "Relembrando Gordon Mah Ung com um sanduíche de café da manhã do McDonald’s"
+      "title_pt": "O Curiosity Stream custa menos de seis meses de Netflix e você paga apenas uma vez"
     }
   ]
 }
