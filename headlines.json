@@ -1,62 +1,102 @@
 {
-  "generated_at": "2026-12-27T16:31:57.247518+00:00",
+  "generated_at": "2026-12-27T21:03:10.154389+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
-      "published_at": "2026-12-27T16:21:19+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Site de torrent popular EZTV sequestrado por malware do Windows — 498 dos 500 anúncios testados foram afetados, e algumas ferramentas de antivírus não conseguiram sinalizá-lo"
-    },
-    {
-      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good",
-      "published_at": "2026-12-27T16:15:00+00:00",
+      "link": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings",
+      "published_at": "2026-12-27T21:00:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "O Claude pode parecer um pouco mais mal-humorado do que o ChatGPT, mas é para o seu próprio bem"
+      "title_pt": "O que é um equalizador e como ele difere de um amplificador para suas configurações de áudio?"
     },
     {
-      "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-      "published_at": "2026-12-27T16:05:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A palavra do ano no Japão é um termo informal para alguém que perdeu o emprego por causa da IA — \"Gyurareru\", reconhecida pelo maior dicionário do país. Esperamos que nenhum leitor seja \"gyurareru\" em 2027."
-    },
-    {
-      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk",
-      "published_at": "2026-12-27T16:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Você deve atualizar o BIOS do seu PC? Veja quando vale a pena correr o risco"
-    },
-    {
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "title": "Elizabeth Holmes has a new legal team",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
-      "published_at": "2026-12-27T16:00:00+00:00",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+      "published_at": "2026-12-27T20:46:37+00:00",
       "tema": "ai-models",
-      "title_pt": "As 21 principais startups de consumo, tecnologia educacional e impacto social do Disrupt Startup Battlefield"
+      "title_pt": "Elizabeth Holmes tem uma nova equipe jurídica"
     },
     {
-      "title": "Why your phone's camera picks up the flicker of LED lights",
+      "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes",
+      "published_at": "2026-12-27T20:45:25+00:00",
+      "tema": "apple",
+      "title_pt": "A Apple vai vender capas para AirTag de edição limitada em \"caixas surpresa\""
+    },
+    {
+      "title": "4 ways to help extend the life of your power banks",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker",
-      "published_at": "2026-12-27T15:45:00+00:00",
+      "link": "https://www.engadget.com/2354115/ways-extend-power-bank-life",
+      "published_at": "2026-12-27T20:30:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Por que a câmera do seu celular capta o cintilar das luzes de LED"
+      "title_pt": "4 maneiras de ajudar a prolongar a vida útil dos seus carregadores portáteis"
     },
     {
-      "title": "PS5 homebrew unlocks DisplayPort output on the front USB-C port — native payload lets users add custom adapters beyond VR headsets",
+      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup",
+      "published_at": "2026-12-27T19:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "5 ideias inteligentes com o Raspberry Pi para um melhor ambiente no quarto"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "tema": "ai-models",
+      "title_pt": "O Google afirma que está adicionando proteções para evitar que o Gemini enfraqueça a criptografia"
+    },
+    {
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
-      "published_at": "2026-12-27T15:40:00+00:00",
+      "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "published_at": "2026-12-27T18:25:00+00:00",
       "tema": "pc-windows",
-      "title_pt": "O homebrew do PS5 desbloqueia a saída DisplayPort na porta USB-C frontal — a carga útil nativa permite que os usuários adicionem adaptadores personalizados além dos headsets de realidade virtual"
+      "title_pt": "Notebook gamer RTX 5070 da MSI recebe um grande desconto de US$ 900 na Best Buy"
+    },
+    {
+      "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release",
+      "published_at": "2026-12-27T18:01:35+00:00",
+      "tema": "games",
+      "title_pt": "O VRChat atinge um novo pico histórico de jogadores simultâneos no Steam durante as festas de fim de ano, quase uma década após o lançamento"
+    },
+    {
+      "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+      "published_at": "2026-12-27T17:58:07+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Aplicativo web de código aberto transforma PDFs e EPUBs em livros 3D que você pode folhear em um navegador"
+    },
+    {
+      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "published_at": "2026-12-27T17:35:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O site \"Roughly Here\" estima sua localização usando a latência da rede e a velocidade da luz em cabos de fibra óptica"
+    },
+    {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "published_at": "2026-12-27T17:18:49+00:00",
+      "tema": "ai-models",
+      "title_pt": "A Vodafone afirma que o ciberataque afetou \"informações limitadas sobre alguns clientes\""
+    },
+    {
+      "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "tema": "games",
+      "title_pt": "Os 10 melhores jogos de 2026 de Andrea Shearon, a criadora de ameaças da PC Gamer"
     },
     {
       "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
@@ -67,28 +107,12 @@
       "title_pt": "Baixe os novos e divertidos papéis de parede de Daruma da Apple para iPhone, iPad, Mac e Apple Watch"
     },
     {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "As 38 principais startups de biotecnologia, farmacêutica, saúde e bem-estar do Disrupt Startup Battlefield"
-    },
-    {
       "title": "Replacing the SSD in Acer's Predator Atlas 8 was a breeze",
       "source": "Windows Central",
       "link": "https://www.windowscentral.com/hardware/acer/upgrade-acer-predator-atlas-8-ssd",
       "published_at": "2026-12-27T14:00:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Trocar o SSD no Predator Atlas 8 da Acer foi muito fácil"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500",
-      "published_at": "2026-12-27T14:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Prêmios de hardware da PC Gamer: o melhor headset para jogos de 2026 é... o PowerA LucidSound LS500"
     },
     {
       "title": "There were some positives about PC hardware in 2026",
@@ -105,14 +129,6 @@
       "published_at": "2026-12-27T13:00:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Meu celular rodou Skyrim a 60 fps, e nem estava fazendo streaming"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2",
-      "published_at": "2026-12-27T12:00:00+00:00",
-      "tema": "games",
-      "title_pt": "PC Gamer Hardware Awards: o melhor teclado para jogos de 2026 é... o Wooting 60HE v2"
     },
     {
       "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
@@ -145,22 +161,6 @@
       "published_at": "2026-12-27T08:00:52+00:00",
       "tema": "pc-windows",
       "title_pt": "Nunca exclua acidentalmente um arquivo novamente com este assistente de recuperação vitalício – $ 69,97"
-    },
-    {
-      "title": "Run AutoCAD for a full year at $289.97",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3316545/run-autocad-for-a-full-year-at-289-97.html",
-      "published_at": "2026-12-27T08:00:16+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Execute o AutoCAD por um ano inteiro por US$ 289,97"
-    },
-    {
-      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
-      "published_at": "2026-12-27T04:47:59+00:00",
-      "tema": "apple",
-      "title_pt": "Apple traz caixas cegas para a liquidação de Ano Novo do Japão com seis caixas AirTag"
     }
   ]
 }
