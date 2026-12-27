@@ -1,14 +1,30 @@
 {
-  "generated_at": "2026-12-26T23:07:07.371525+00:00",
+  "generated_at": "2026-12-27T02:35:46.707705+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "3 things to consider when buying a new Samsung phone",
+      "title": "Don't waste your money by making the wrong PC upgrades",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying",
-      "published_at": "2026-12-26T22:30:00+00:00",
+      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money",
+      "published_at": "2026-12-27T01:30:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "3 coisas a considerar ao comprar um novo telefone Samsung"
+      "title_pt": "Não desperdice seu dinheiro fazendo os upgrades errados no PC"
+    },
+    {
+      "title": "Stop using your cheap smart plugs — they could be a security risk",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk",
+      "published_at": "2026-12-27T00:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Pare de usar suas tomadas inteligentes baratas — elas podem ser um risco à segurança"
+    },
+    {
+      "title": "10 devices that can be powered by an Ethernet cable",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet",
+      "published_at": "2026-12-27T00:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "10 dispositivos que podem ser alimentados por um cabo Ethernet"
     },
     {
       "title": "Microsoft pays tribute to Windows XP wallpaper with modern Bliss homage",
@@ -25,22 +41,6 @@
       "published_at": "2026-12-26T21:30:32+00:00",
       "tema": "ai-models",
       "title_pt": "Os hacks de criptografia norte-coreanos são supostamente alimentados por IA e engenharia social"
-    },
-    {
-      "title": "The reason why your PlayStation 5 has so many firmware updates",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many",
-      "published_at": "2026-12-26T21:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A razão pela qual o seu PlayStation 5 tem tantas atualizações de firmware"
-    },
-    {
-      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026",
-      "published_at": "2026-12-26T21:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Veja quanto custou o SiriusXM em 2020 versus 2026"
     },
     {
       "title": "It’s a tough time for influencers",
