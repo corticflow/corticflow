@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-27T02:35:46.707705+00:00",
+  "generated_at": "2026-12-27T09:28:21.029768+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Never accidentally delete a file again with this lifetime recovery wizard — $69.97",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3314355/never-accidentally-delete-a-file-again-with-this-lifetime-recovery-wizard-69-97.html",
+      "published_at": "2026-12-27T08:00:52+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Nunca exclua acidentalmente um arquivo novamente com este assistente de recuperação vitalício – $ 69,97"
+    },
+    {
+      "title": "Run AutoCAD for a full year at $289.97",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3316545/run-autocad-for-a-full-year-at-289-97.html",
+      "published_at": "2026-12-27T08:00:16+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Execute o AutoCAD por um ano inteiro por US$ 289,97"
+    },
+    {
+      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
+      "published_at": "2026-12-27T04:47:59+00:00",
+      "tema": "apple",
+      "title_pt": "Apple traz caixas cegas para a liquidação de Ano Novo do Japão com seis caixas AirTag"
+    },
     {
       "title": "Don't waste your money by making the wrong PC upgrades",
       "source": "Engadget",
@@ -137,30 +161,6 @@
       "published_at": "2026-12-26T16:30:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Comece seu setup gamer AMD com o pé direito economizando US$ 184 com este pacote de três itens – CPU veloz Ryzen 7 7800X3D, 32GB V-Color DDR5-6000 e placa-mãe de qualidade Asus TUF X870E com um d"
-    },
-    {
-      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch",
-      "published_at": "2026-12-26T15:50:20+00:00",
-      "tema": "apple",
-      "title_pt": "A Apple finalmente fez um MacBook touchscreen: veja quando o restante da linha pode seguir"
-    },
-    {
-      "title": "6 Windows 11 settings I changed in 2026",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/6-windows-11-settings-changed-2026",
-      "published_at": "2026-12-26T15:18:37+00:00",
-      "tema": "pc-windows",
-      "title_pt": "6 configurações do Windows 11 que alterei em 2026"
-    },
-    {
-      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3",
-      "published_at": "2026-12-26T14:00:13+00:00",
-      "tema": "apple",
-      "title_pt": "Notícias principais: novidades no iOS 27.3, produto do ano de 2026 da Apple e muito mais"
     }
   ]
 }
