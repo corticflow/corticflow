@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-28T01:07:36.228945+00:00",
+  "generated_at": "2026-12-28T08:08:32.540234+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Game and work on one PC with Windows 11 Pro and Office 2024 for $44.97",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3316742/game-and-work-on-one-pc-with-windows-11-pro-and-office-2024-for-44-97.html",
+      "published_at": "2026-12-28T08:00:21+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Jogue e trabalhe em um PC com o Windows 11 Pro e o Office 2024 por US$ 44,97"
+    },
+    {
+      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo",
+      "published_at": "2026-12-28T02:39:52+00:00",
+      "tema": "apple",
+      "title_pt": "Há espaço na linha de desktops Mac para um modelo ainda mais barato?"
+    },
+    {
+      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes",
+      "published_at": "2026-12-28T02:25:44+00:00",
+      "tema": "apple",
+      "title_pt": "O Apple Music Club transmitirá 12 sets de DJ exclusivos gratuitamente na véspera de Ano-Novo"
+    },
+    {
+      "title": "The purpose of the four colored dots button on your Samsung remote",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose",
+      "published_at": "2026-12-28T02:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A finalidade do botão com quatro pontos coloridos no seu controle remoto da Samsung"
+    },
+    {
+      "title": "Satya Nadella questions if AI is truly improving people's lives",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+      "published_at": "2026-12-28T02:03:01+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Satya Nadella questiona se a IA está realmente melhorando a vida das pessoas"
+    },
+    {
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra",
+      "published_at": "2026-12-28T01:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os recursos da One UI 9 que não estão presentes no Samsung Galaxy S24 Ultra"
+    },
     {
       "title": "The sound system setup mistakes you do not want to make",
       "source": "Engadget",
@@ -9,22 +57,6 @@
       "published_at": "2026-12-28T01:00:00+00:00",
       "tema": "infrastructure",
       "title_pt": "Os erros de configuração do sistema de som que você não quer cometer"
-    },
-    {
-      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone",
-      "published_at": "2026-12-28T00:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "5 maneiras criativas de usar atalhos do iOS no seu iPhone"
-    },
-    {
-      "title": "The best small ereaders that aren't a Kindle",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2352447/best-small-ereaders",
-      "published_at": "2026-12-28T00:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os melhores pequenos ereaders que não são Kindle"
     },
     {
       "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
@@ -75,14 +107,6 @@
       "title_pt": "Cansado de rolar o apocalipse? Experimente estes aplicativos"
     },
     {
-      "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more",
-      "published_at": "2026-12-27T21:11:54+00:00",
-      "tema": "apple",
-      "title_pt": "Aqui estão minhas cinco opções de acessórios favoritos para tornar o iPhone Duo mais fácil de usar"
-    },
-    {
       "title": "Elizabeth Holmes has a new legal team",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
@@ -131,36 +155,12 @@
       "title_pt": "Os 10 melhores jogos de 2026 de Andrea Shearon, a criadora de ameaças da PC Gamer"
     },
     {
-      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027",
-      "published_at": "2026-12-27T15:30:32+00:00",
-      "tema": "apple",
-      "title_pt": "Baixe os novos e divertidos papéis de parede de Daruma da Apple para iPhone, iPad, Mac e Apple Watch"
-    },
-    {
       "title": "Replacing the SSD in Acer's Predator Atlas 8 was a breeze",
       "source": "Windows Central",
       "link": "https://www.windowscentral.com/hardware/acer/upgrade-acer-predator-atlas-8-ssd",
       "published_at": "2026-12-27T14:00:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Trocar o SSD no Predator Atlas 8 da Acer foi muito fácil"
-    },
-    {
-      "title": "There were some positives about PC hardware in 2026",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026",
-      "published_at": "2026-12-27T14:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Houve alguns aspectos positivos em relação ao hardware de PC em 2026"
-    },
-    {
-      "title": "My phone ran Skyrim at 60 fps, and it wasn’t even streaming",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3164479/my-phone-ran-skyrim-at-60-fps-and-it-wasnt-even-streaming.html",
-      "published_at": "2026-12-27T13:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Meu celular rodou Skyrim a 60 fps, e nem estava fazendo streaming"
     }
   ]
 }
