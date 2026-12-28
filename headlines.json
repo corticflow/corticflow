@@ -1,14 +1,86 @@
 {
-  "generated_at": "2026-12-27T21:03:10.154389+00:00",
+  "generated_at": "2026-12-28T01:07:36.228945+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
+      "title": "The sound system setup mistakes you do not want to make",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings",
-      "published_at": "2026-12-27T21:00:00+00:00",
+      "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes",
+      "published_at": "2026-12-28T01:00:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "O que é um equalizador e como ele difere de um amplificador para suas configurações de áudio?"
+      "title_pt": "Os erros de configuração do sistema de som que você não quer cometer"
+    },
+    {
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone",
+      "published_at": "2026-12-28T00:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "5 maneiras criativas de usar atalhos do iOS no seu iPhone"
+    },
+    {
+      "title": "The best small ereaders that aren't a Kindle",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352447/best-small-ereaders",
+      "published_at": "2026-12-28T00:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os melhores pequenos ereaders que não são Kindle"
+    },
+    {
+      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "published_at": "2026-12-27T23:20:28+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Trump alerta que novas bandas de exportação de chips podem levar a China a invadir Taiwan e desencadear a Terceira Guerra Mundial"
+    },
+    {
+      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera",
+      "published_at": "2026-12-27T22:40:13+00:00",
+      "tema": "apple",
+      "title_pt": "Leaker ‘Confident’ iPhone Duo 2 receberá câmera estilo Pro do iPhone 18"
+    },
+    {
+      "title": "These are the first things I do when setting up a new Mac",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac",
+      "published_at": "2026-12-27T22:31:57+00:00",
+      "tema": "apple",
+      "title_pt": "Estas são as primeiras coisas que faço ao configurar um novo Mac"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Trump alerta os republicanos que o projeto de lei de exportação de chips tornaria o ataque a Taiwan “inevitável”"
+    },
+    {
+      "title": "Gmail to Lose Two Features in January",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features",
+      "published_at": "2026-12-27T22:00:12+00:00",
+      "tema": "apple",
+      "title_pt": "Gmail perderá dois recursos em janeiro"
+    },
+    {
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+      "published_at": "2026-12-27T22:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Cansado de rolar o apocalipse? Experimente estes aplicativos"
+    },
+    {
+      "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more",
+      "published_at": "2026-12-27T21:11:54+00:00",
+      "tema": "apple",
+      "title_pt": "Aqui estão minhas cinco opções de acessórios favoritos para tornar o iPhone Duo mais fácil de usar"
     },
     {
       "title": "Elizabeth Holmes has a new legal team",
@@ -25,30 +97,6 @@
       "published_at": "2026-12-27T20:45:25+00:00",
       "tema": "apple",
       "title_pt": "A Apple vai vender capas para AirTag de edição limitada em \"caixas surpresa\""
-    },
-    {
-      "title": "4 ways to help extend the life of your power banks",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354115/ways-extend-power-bank-life",
-      "published_at": "2026-12-27T20:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "4 maneiras de ajudar a prolongar a vida útil dos seus carregadores portáteis"
-    },
-    {
-      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup",
-      "published_at": "2026-12-27T19:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "5 ideias inteligentes com o Raspberry Pi para um melhor ambiente no quarto"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "published_at": "2026-12-27T19:32:22+00:00",
-      "tema": "ai-models",
-      "title_pt": "O Google afirma que está adicionando proteções para evitar que o Gemini enfraqueça a criptografia"
     },
     {
       "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
@@ -73,22 +121,6 @@
       "published_at": "2026-12-27T17:58:07+00:00",
       "tema": "pc-windows",
       "title_pt": "Aplicativo web de código aberto transforma PDFs e EPUBs em livros 3D que você pode folhear em um navegador"
-    },
-    {
-      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
-      "published_at": "2026-12-27T17:35:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O site \"Roughly Here\" estima sua localização usando a latência da rede e a velocidade da luz em cabos de fibra óptica"
-    },
-    {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-      "published_at": "2026-12-27T17:18:49+00:00",
-      "tema": "ai-models",
-      "title_pt": "A Vodafone afirma que o ciberataque afetou \"informações limitadas sobre alguns clientes\""
     },
     {
       "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
@@ -129,38 +161,6 @@
       "published_at": "2026-12-27T13:00:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Meu celular rodou Skyrim a 60 fps, e nem estava fazendo streaming"
-    },
-    {
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead",
-      "published_at": "2026-12-27T11:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O sonho da fusão fria está tentando ressuscitar"
-    },
-    {
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/best-air-quality-monitors",
-      "published_at": "2026-12-27T11:05:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O melhor monitor de qualidade do ar para ambientes externos e internos em 2026"
-    },
-    {
-      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas",
-      "published_at": "2026-12-27T11:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os agentes federais de Trump têm usado intimações especializadas em excesso. Agora é a vez do Congresso"
-    },
-    {
-      "title": "Never accidentally delete a file again with this lifetime recovery wizard — $69.97",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3314355/never-accidentally-delete-a-file-again-with-this-lifetime-recovery-wizard-69-97.html",
-      "published_at": "2026-12-27T08:00:52+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Nunca exclua acidentalmente um arquivo novamente com este assistente de recuperação vitalício – $ 69,97"
     }
   ]
 }
