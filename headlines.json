@@ -1,164 +1,166 @@
 {
-  "generated_at": "2026-12-29T16:59:30.931493+00:00",
+  "generated_at": "2026-12-29T22:40:35.135788+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas",
-      "published_at": "2026-12-29T16:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Esta é a verdadeira razão pela qual o Apple CarPlay é interrompido em algumas áreas"
-    },
-    {
-      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
-      "published_at": "2026-12-29T16:45:00+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
-      "published_at": "2026-12-29T16:40:41+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Anthropic remove o código de impressão digital do dispositivo dos aplicativos Claude após reação pública"
-    },
-    {
-      "title": "New Home Screen changes in the works for iPhone, per leak",
+      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak",
-      "published_at": "2026-12-29T16:27:09+00:00",
+      "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone",
+      "published_at": "2026-12-29T21:16:50+00:00",
       "tema": "apple",
-      "title_pt": "Novas mudanças na tela inicial em andamento para iPhone, por vazamento"
+      "title_pt": "WhatsApp testa maneira mais fácil de encontrar fotos, vídeos e links recentes no iPhone"
     },
     {
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "published_at": "2026-12-29T16:23:09+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O Beats Powerbeats Pro 2 está com desconto de US $ 80, marcando um novo preço baixo"
-    },
-    {
-      "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+      "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2358915/lg-just-unveiled-several",
-      "published_at": "2026-12-29T16:21:06+00:00",
+      "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last",
+      "published_at": "2026-12-29T21:00:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Novos laptops LG Gram Pro lançados antes da CES 2027"
+      "title_pt": "Quanto tempo um novo celular Samsung Galaxy realmente deveria durar?"
     },
     {
-      "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
-      "source": "Game Developer",
-      "link": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
-      "published_at": "2026-12-29T16:17:28+00:00",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+      "published_at": "2026-12-29T20:49:42+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Elon Musk nega que a SpaceXSI receba descontos da Nvidia em hardware de IA — 'Estamos pagando o mesmo preço que todo mundo', diz CEO, mas não aborda outras possíveis vantagens"
+    },
+    {
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+      "published_at": "2026-12-29T20:41:40+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Política se sobrepõe à experiência pessoal: partidarismo e antidepressivos"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos do que seus carros"
+    },
+    {
+      "title": "HomeView is getting a new wall mount option with one key advantage",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage",
+      "published_at": "2026-12-29T20:13:56+00:00",
+      "tema": "apple",
+      "title_pt": "HomeView está ganhando uma nova opção de suporte de parede com uma vantagem essencial"
+    },
+    {
+      "title": "watchOS 27 has three new updates for Apple Watch faces",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces",
+      "published_at": "2026-12-29T20:11:12+00:00",
+      "tema": "apple",
+      "title_pt": "watchOS 27 traz três novas atualizações para os mostradores do Apple Watch"
+    },
+    {
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here",
+      "published_at": "2026-12-29T20:00:00+00:00",
       "tema": "games",
-      "title_pt": "A Paradox Interactive supostamente exige o uso generativo de IA no desenvolvimento de jogos"
+      "title_pt": "O 'slop' na Steam é um problema, mas uma curadoria mais rigorosa da Valve é uma solução arriscada"
     },
     {
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
-      "published_at": "2026-12-29T16:17:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "Por que as startups nucleares estão ampliando seus pequenos reatores modulares"
-    },
-    {
-      "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
-      "published_at": "2026-12-29T16:06:35+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
-      "published_at": "2026-12-29T16:05:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "As maiores apostas em startups da Nvidia desde 2023, de laboratórios de IA a robôs"
-    },
-    {
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "published_at": "2026-12-29T16:04:50+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O 100HE de Wooting é seu próximo teclado de tamanho normal, chegando em 2027"
-    },
-    {
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
-      "published_at": "2026-12-29T16:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "As 18 principais startups industriais e de logística do Disrupt Startup Battlefield"
-    },
-    {
-      "title": "Xbox Store loses 12 games before the end of 2026",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/xbox-is-losing-12-games-this-december-and-some-have-disappeared-without-any-warning",
-      "published_at": "2026-12-29T16:00:00+00:00",
+      "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "published_at": "2026-12-29T19:59:46+00:00",
       "tema": "pc-windows",
-      "title_pt": "Loja Xbox perde 12 jogos antes do final de 2026"
+      "title_pt": "Placa de vídeo Moore Threads S180 promete desempenho no nível da RTX 5080 com 96 GB de VRAM — nova GPU chinesa topo de linha promete dar conta de tudo em jogos e IA local"
     },
     {
-      "title": "My five-screen laptop setup felt like peak productivity… until I actually used it",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3124175/i-attempted-peak-productivity-and-i-went-too-far.html",
-      "published_at": "2026-12-29T16:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A configuração do meu laptop de cinco telas parecia produtividade máxima... até que eu realmente o usei"
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "published_at": "2026-12-29T19:44:30+00:00",
+      "tema": "ai-models",
+      "title_pt": "A SpaceX rendeu muito dinheiro aos investidores da Future Ventures. Agora eles querem mais."
     },
     {
-      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more",
-      "published_at": "2026-12-29T15:52:03+00:00",
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
+      "published_at": "2026-12-29T19:23:53+00:00",
       "tema": "apple",
-      "title_pt": "Novos detalhes chegam para iPhone 20 Pro, iPhone Air 2 e mais"
+      "title_pt": "Anthropic remove 'spyware' do Claude que escaneava dispositivos de usuários"
     },
     {
-      "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components",
-      "published_at": "2026-12-29T15:30:19+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Versão Premium: Atlas’ Eyrie – construindo um servidor doméstico boutique com componentes de consumo"
+      "title": "These 5 MacBook Pro settings can help boost your productivity",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Estas 5 configurações do MacBook Pro podem ajudar a aumentar sua produtividade"
     },
     {
-      "title": "Minecraft put my 6-year-old ahead of his whole year group in reading and writing",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/minecraft-helping-my-kid-read",
-      "published_at": "2026-12-29T15:23:04+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O Minecraft colocou meu filho de 6 anos à frente de todo o grupo do ano em leitura e escrita"
-    },
-    {
-      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "published_at": "2026-12-29T15:14:20+00:00",
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out",
+      "published_at": "2026-12-29T18:56:30+00:00",
       "tema": "games",
-      "title_pt": "Boobie Ike, creditado em GTA 6, rebate ação judicial alegando que o personagem foi baseado em outra pessoa"
+      "title_pt": "Sony atualiza política de privacidade do PlayStation permitindo 'desenvolver e treinar IA' com dados dos usuários sem opção de recusa"
     },
     {
-      "title": "iOS 27 has five new iPhone features I’ve been really loving",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving",
-      "published_at": "2026-12-29T15:05:42+00:00",
-      "tema": "apple",
-      "title_pt": "iOS 27 tem cinco novos recursos do iPhone que estou adorando"
-    },
-    {
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "published_at": "2026-12-29T14:44:50+00:00",
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+      "published_at": "2026-12-29T18:23:59+00:00",
       "tema": "infrastructure",
-      "title_pt": "Um novo aplicativo tenta redefinir sua relação com ligações"
+      "title_pt": "Elon Musk, Mark Zuckerberg e Sam Altman testemunharão no Congresso sobre segurança da IA"
+    },
+    {
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
+      "published_at": "2026-12-29T18:10:01+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Ovos sobrevivem a queda de 13 metros graças a esponja embebida em hidrogel"
+    },
+    {
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more",
+      "published_at": "2026-12-29T18:00:00+00:00",
+      "tema": "games",
+      "title_pt": "GTA 6 me fez amar ainda mais o Crimson Desert"
+    },
+    {
+      "title": "Xbox’s breaker lineup gets a Lunar New Year Special Edition controller",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/xbox-just-announced-a-new-controller-but-for-now-my-wallet-is-safe",
+      "published_at": "2026-12-29T17:39:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A linha de disjuntores do Xbox recebe um controlador de edição especial do Ano Novo Lunar"
+    },
+    {
+      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/29/new-year-apple-watch-series-12",
+      "published_at": "2026-12-29T17:20:00+00:00",
+      "tema": "apple",
+      "title_pt": "Comece bem o seu ano novo com um Apple Watch Series 12 com desconto de US $ 100"
+    },
+    {
+      "title": "Windows File History may be lying about your backups",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/microsoft/windows-help/windows-file-history-backup-failure-check",
+      "published_at": "2026-12-29T17:19:47+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O histórico de arquivos do Windows pode estar mentindo sobre seus backups"
+    },
+    {
+      "title": "Apple Working on Better Under-Display Camera for iPhone",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera",
+      "published_at": "2026-12-29T17:11:15+00:00",
+      "tema": "apple",
+      "title_pt": "Apple trabalhando em uma câmera melhor sob display para iPhone"
     }
   ]
 }
