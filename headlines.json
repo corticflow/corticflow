@@ -1,166 +1,164 @@
 {
-  "generated_at": "2026-12-29T02:50:08.342717+00:00",
+  "generated_at": "2026-12-29T16:59:30.931493+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026",
-      "published_at": "2026-12-29T01:30:00+00:00",
+      "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas",
+      "published_at": "2026-12-29T16:45:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Veja quanto custa um plano de telefone celular em 2016 versus 2026"
+      "title_pt": "Esta é a verdadeira razão pela qual o Apple CarPlay é interrompido em algumas áreas"
     },
     {
-      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
+      "published_at": "2026-12-29T16:45:00+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens",
-      "published_at": "2026-12-29T00:30:00+00:00",
+      "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
+      "published_at": "2026-12-29T16:40:41+00:00",
       "tema": "infrastructure",
-      "title_pt": "O que realmente acontece quando um EV fica sem bateria enquanto você dirige?"
+      "title_pt": "Anthropic remove o código de impressão digital do dispositivo dos aplicativos Claude após reação pública"
     },
     {
-      "title": "What causes your phone to get hot while charging and when should you be worried?",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O que faz com que seu telefone aqueça durante o carregamento e quando você deve se preocupar?"
-    },
-    {
-      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions",
-      "published_at": "2026-12-28T22:42:48+00:00",
-      "tema": "games",
-      "title_pt": "O desenvolvedor do Tabletop Simulator usa ‘programação assistida por IA’, mas nega o uso de arte gerada por IA após suspeitas da comunidade"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "published_at": "2026-12-28T22:30:28+00:00",
-      "tema": "ai-models",
-      "title_pt": "O presente da IA ​​​​para os trabalhadores em 2027 pode significar mais falhas de segurança para corrigir"
-    },
-    {
-      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "title": "New Home Screen changes in the works for iPhone, per leak",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist",
-      "published_at": "2026-12-28T22:15:19+00:00",
+      "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak",
+      "published_at": "2026-12-29T16:27:09+00:00",
       "tema": "apple",
-      "title_pt": "Departamento de Defesa remove potencial fornecedor de memória da Apple da lista de bloqueio militar"
+      "title_pt": "Novas mudanças na tela inicial em andamento para iPhone, por vazamento"
     },
     {
-      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
-      "published_at": "2026-12-28T21:43:44+00:00",
-      "tema": "apple",
-      "title_pt": "Seu AirPods Pro 3 pode estar consumindo o armazenamento do seu iPhone"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "published_at": "2026-12-28T21:27:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "Um jogo de adivinhação de palavras pode manter a IA sob controle?"
-    },
-    {
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
-      "published_at": "2026-12-28T21:24:37+00:00",
-      "tema": "ai-models",
-      "title_pt": "Megaspeed agora enfrenta acusações criminais em Cingapura"
-    },
-    {
-      "title": "Trump's attempts to prop up coal aren't working",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
-      "published_at": "2026-12-28T21:06:04+00:00",
-      "tema": "infrastructure",
-      "title_pt": "As tentativas de Trump de apoiar o carvão não estão funcionando"
-    },
-    {
-      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut",
-      "published_at": "2026-12-28T20:50:38+00:00",
-      "tema": "apple",
-      "title_pt": "Meu MX Master 4 está ainda melhor agora com este atalho do TextSniper"
-    },
-    {
-      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
-      "published_at": "2026-12-28T20:30:49+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A Marinha dos EUA destaca os benefícios da impressão 3D a bordo para a prontidão da missão – oficinas a bordo podem fabricar peças críticas em horas, evitando esperas de semanas pela logística tradicional"
-    },
-    {
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program",
-      "published_at": "2026-12-28T20:11:43+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A verdade sobre o programa ‘perigoso’ de drones de Cuba"
-    },
-    {
-      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-      "published_at": "2026-12-28T20:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Semáforos alimentados por IA causam engarrafamentos no subúrbio de Montreal durante a correria das compras de fim de ano – autoridades municipais afirmam que o volume de tráfego sobrecarregou o sistema em programa piloto"
-    },
-    {
-      "title": "Scientists turned fish cells into lasers",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
-      "published_at": "2026-12-28T19:35:02+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Cientistas transformaram células de peixes em lasers"
-    },
-    {
-      "title": "Apple wins document order against OpenAI, but must narrow its searches",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches",
-      "published_at": "2026-12-28T19:29:00+00:00",
-      "tema": "apple",
-      "title_pt": "A Apple ganha uma ordem de apresentação de documentos contra a OpenAI, mas deve restringir suas buscas"
-    },
-    {
-      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
-      "published_at": "2026-12-28T18:38:36+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Donald Trump diz que não assinará ou vetará novas restrições de chips de IA na China, mas está prestes a se tornar lei de qualquer maneira"
-    },
-    {
-      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes",
-      "published_at": "2026-12-28T18:26:01+00:00",
-      "tema": "apple",
-      "title_pt": "As atualizações da tela inicial do iOS 27 que você não recebeu"
-    },
-    {
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
       "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "published_at": "2026-12-28T17:16:06+00:00",
+      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "published_at": "2026-12-29T16:23:09+00:00",
       "tema": "infrastructure",
-      "title_pt": "O Apple Watch Series 12 está de volta ao seu melhor preço antes do Ano Novo"
+      "title_pt": "O Beats Powerbeats Pro 2 está com desconto de US $ 80, marcando um novo preço baixo"
     },
     {
-      "title": "Why zombie-ant corpses linger longer",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer",
-      "published_at": "2026-12-28T17:05:07+00:00",
+      "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2358915/lg-just-unveiled-several",
+      "published_at": "2026-12-29T16:21:06+00:00",
       "tema": "infrastructure",
-      "title_pt": "Por que os cadáveres de formigas zumbis permanecem por mais tempo"
+      "title_pt": "Novos laptops LG Gram Pro lançados antes da CES 2027"
+    },
+    {
+      "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+      "source": "Game Developer",
+      "link": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+      "published_at": "2026-12-29T16:17:28+00:00",
+      "tema": "games",
+      "title_pt": "A Paradox Interactive supostamente exige o uso generativo de IA no desenvolvimento de jogos"
+    },
+    {
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+      "published_at": "2026-12-29T16:17:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Por que as startups nucleares estão ampliando seus pequenos reatores modulares"
+    },
+    {
+      "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+      "published_at": "2026-12-29T16:06:35+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "As maiores apostas em startups da Nvidia desde 2023, de laboratórios de IA a robôs"
+    },
+    {
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "published_at": "2026-12-29T16:04:50+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O 100HE de Wooting é seu próximo teclado de tamanho normal, chegando em 2027"
+    },
+    {
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "As 18 principais startups industriais e de logística do Disrupt Startup Battlefield"
+    },
+    {
+      "title": "Xbox Store loses 12 games before the end of 2026",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/xbox-is-losing-12-games-this-december-and-some-have-disappeared-without-any-warning",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Loja Xbox perde 12 jogos antes do final de 2026"
+    },
+    {
+      "title": "My five-screen laptop setup felt like peak productivity… until I actually used it",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3124175/i-attempted-peak-productivity-and-i-went-too-far.html",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A configuração do meu laptop de cinco telas parecia produtividade máxima... até que eu realmente o usei"
+    },
+    {
+      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more",
+      "published_at": "2026-12-29T15:52:03+00:00",
+      "tema": "apple",
+      "title_pt": "Novos detalhes chegam para iPhone 20 Pro, iPhone Air 2 e mais"
+    },
+    {
+      "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components",
+      "published_at": "2026-12-29T15:30:19+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Versão Premium: Atlas’ Eyrie – construindo um servidor doméstico boutique com componentes de consumo"
+    },
+    {
+      "title": "Minecraft put my 6-year-old ahead of his whole year group in reading and writing",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/xbox/minecraft-helping-my-kid-read",
+      "published_at": "2026-12-29T15:23:04+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O Minecraft colocou meu filho de 6 anos à frente de todo o grupo do ano em leitura e escrita"
+    },
+    {
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "published_at": "2026-12-29T15:14:20+00:00",
+      "tema": "games",
+      "title_pt": "Boobie Ike, creditado em GTA 6, rebate ação judicial alegando que o personagem foi baseado em outra pessoa"
+    },
+    {
+      "title": "iOS 27 has five new iPhone features I’ve been really loving",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving",
+      "published_at": "2026-12-29T15:05:42+00:00",
+      "tema": "apple",
+      "title_pt": "iOS 27 tem cinco novos recursos do iPhone que estou adorando"
+    },
+    {
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "published_at": "2026-12-29T14:44:50+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Um novo aplicativo tenta redefinir sua relação com ligações"
     }
   ]
 }
