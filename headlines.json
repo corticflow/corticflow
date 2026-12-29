@@ -1,14 +1,118 @@
 {
-  "generated_at": "2026-12-28T19:51:58.539265+00:00",
+  "generated_at": "2026-12-29T02:50:08.342717+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026",
+      "published_at": "2026-12-29T01:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Veja quanto custa um plano de telefone celular em 2016 versus 2026"
+    },
+    {
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens",
+      "published_at": "2026-12-29T00:30:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que realmente acontece quando um EV fica sem bateria enquanto você dirige?"
+    },
+    {
+      "title": "What causes your phone to get hot while charging and when should you be worried?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que faz com que seu telefone aqueça durante o carregamento e quando você deve se preocupar?"
+    },
+    {
+      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions",
+      "published_at": "2026-12-28T22:42:48+00:00",
+      "tema": "games",
+      "title_pt": "O desenvolvedor do Tabletop Simulator usa ‘programação assistida por IA’, mas nega o uso de arte gerada por IA após suspeitas da comunidade"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
-      "published_at": "2026-12-28T19:41:10+00:00",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "published_at": "2026-12-28T22:30:28+00:00",
       "tema": "ai-models",
-      "title_pt": "Falar baixinho e usar um anel inteligente? Seis dispositivos de ditado para o novo ano"
+      "title_pt": "O presente da IA ​​​​para os trabalhadores em 2027 pode significar mais falhas de segurança para corrigir"
+    },
+    {
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist",
+      "published_at": "2026-12-28T22:15:19+00:00",
+      "tema": "apple",
+      "title_pt": "Departamento de Defesa remove potencial fornecedor de memória da Apple da lista de bloqueio militar"
+    },
+    {
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
+      "published_at": "2026-12-28T21:43:44+00:00",
+      "tema": "apple",
+      "title_pt": "Seu AirPods Pro 3 pode estar consumindo o armazenamento do seu iPhone"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Um jogo de adivinhação de palavras pode manter a IA sob controle?"
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+      "published_at": "2026-12-28T21:24:37+00:00",
+      "tema": "ai-models",
+      "title_pt": "Megaspeed agora enfrenta acusações criminais em Cingapura"
+    },
+    {
+      "title": "Trump's attempts to prop up coal aren't working",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+      "published_at": "2026-12-28T21:06:04+00:00",
+      "tema": "infrastructure",
+      "title_pt": "As tentativas de Trump de apoiar o carvão não estão funcionando"
+    },
+    {
+      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut",
+      "published_at": "2026-12-28T20:50:38+00:00",
+      "tema": "apple",
+      "title_pt": "Meu MX Master 4 está ainda melhor agora com este atalho do TextSniper"
+    },
+    {
+      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+      "published_at": "2026-12-28T20:30:49+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A Marinha dos EUA destaca os benefícios da impressão 3D a bordo para a prontidão da missão – oficinas a bordo podem fabricar peças críticas em horas, evitando esperas de semanas pela logística tradicional"
+    },
+    {
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program",
+      "published_at": "2026-12-28T20:11:43+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A verdade sobre o programa ‘perigoso’ de drones de Cuba"
+    },
+    {
+      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "published_at": "2026-12-28T20:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Semáforos alimentados por IA causam engarrafamentos no subúrbio de Montreal durante a correria das compras de fim de ano – autoridades municipais afirmam que o volume de tráfego sobrecarregou o sistema em programa piloto"
     },
     {
       "title": "Scientists turned fish cells into lasers",
@@ -19,14 +123,6 @@
       "title_pt": "Cientistas transformaram células de peixes em lasers"
     },
     {
-      "title": "There's a good reason why USBs have decimal point formats",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats",
-      "published_at": "2026-12-28T19:30:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Há um bom motivo para os USBs terem formatos com ponto decimal"
-    },
-    {
       "title": "Apple wins document order against OpenAI, but must narrow its searches",
       "source": "9to5Mac",
       "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches",
@@ -35,43 +131,12 @@
       "title_pt": "A Apple ganha uma ordem de apresentação de documentos contra a OpenAI, mas deve restringir suas buscas"
     },
     {
-      "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my",
-      "published_at": "2026-12-28T19:13:00+00:00",
-      "tema": "apple",
-      "title_pt": "Segunda-feira do MagSafe: a carteira HiWe é o meu novo item para usar no dia a dia, graças ao espaço para dinheiro, 9 cartões e ao recurso Buscar"
-    },
-    {
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
-      "published_at": "2026-12-28T19:08:14+00:00",
-      "tema": "ai-models",
-      "title_pt": "Como o Hinge está conquistando a Geração Z, que desconfia da IA"
-    },
-    {
-      "title": "The simple way to stop videos from automatically playing in any browser",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser",
-      "published_at": "2026-12-28T19:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A maneira mais fácil de impedir que os vídeos sejam reproduzidos automaticamente em qualquer navegador"
-    },
-    {
-      "title": "Using my Mac to research family history",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac",
-      "published_at": "2026-12-28T18:55:51+00:00",
-      "tema": "apple",
-      "title_pt": "Usar meu Mac para pesquisar a história da família"
-    },
-    {
-      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
       "source": "Tom's Hardware",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
       "published_at": "2026-12-28T18:38:36+00:00",
-      "tema": "pc-windows"
+      "tema": "pc-windows",
+      "title_pt": "Donald Trump diz que não assinará ou vetará novas restrições de chips de IA na China, mas está prestes a se tornar lei de qualquer maneira"
     },
     {
       "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
@@ -80,30 +145,6 @@
       "published_at": "2026-12-28T18:26:01+00:00",
       "tema": "apple",
       "title_pt": "As atualizações da tela inicial do iOS 27 que você não recebeu"
-    },
-    {
-      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor",
-      "published_at": "2026-12-28T18:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "5 desvantagens de usar um monitor OLED (além do burn-in)"
-    },
-    {
-      "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-      "published_at": "2026-12-28T18:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A China pede \"cooperação internacional\" em uma nova lei abrangente de 81 artigos"
-    },
-    {
-      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-      "published_at": "2026-12-28T17:35:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O cartel irlandês Kinahan, sancionado pelos EUA, supostamente subornou um funcionário sênior da Nvidia para obter chips de IA para a cadeia de suprimentos do Oriente Médio."
     },
     {
       "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
@@ -120,46 +161,6 @@
       "published_at": "2026-12-28T17:05:07+00:00",
       "tema": "infrastructure",
       "title_pt": "Por que os cadáveres de formigas zumbis permanecem por mais tempo"
-    },
-    {
-      "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest",
-      "published_at": "2026-12-28T17:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Avaliações de hardware da PC Gamer de 2026: os equipamentos para PC que obtiveram as pontuações mais altas... e os párias que obtiveram as pontuações mais baixas"
-    },
-    {
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "published_at": "2026-12-28T16:54:50+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Com o Echo Show 16, a Amazon finalmente colocou um computador na minha cozinha"
-    },
-    {
-      "title": "Everything We Know About the US Attack on Cuba",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
-      "published_at": "2026-12-28T16:53:15+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Tudo o que sabemos sobre o ataque dos EUA a Cuba"
-    },
-    {
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "published_at": "2026-12-28T16:34:03+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A Pixel Tag é praticamente o melhor rastreador para Android que existe"
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "source": "Google DeepMind",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "published_at": "2026-12-28T16:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "6 maneiras de cumprir suas resoluções de 2027 com a Busca"
     }
   ]
 }
