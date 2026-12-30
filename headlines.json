@@ -1,7 +1,151 @@
 {
-  "generated_at": "2026-12-30T16:52:00.456613+00:00",
+  "generated_at": "2026-12-30T22:41:16.075287+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027",
+      "published_at": "2026-12-30T21:44:10+00:00",
+      "tema": "apple",
+      "title_pt": "Tudo o que a Apple está lançando em 2027: AI Glasses, iPhone 20, Robot HomeView e muito mais"
+    },
+    {
+      "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments",
+      "published_at": "2026-12-30T21:15:39+00:00",
+      "tema": "apple",
+      "title_pt": "O chefe de IA da Meta pede desculpas por chamar os humanos de 'estúpidos' e usar calúnias"
+    },
+    {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+      "published_at": "2026-12-30T21:07:58+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os bateristas enfrentam maior risco de morte? Uma análise da maldição Spinal Tap"
+    },
+    {
+      "title": "Why wind power isn't as practical as solar for home use",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use",
+      "published_at": "2026-12-30T21:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Por que a energia eólica não é tão prática quanto a solar para uso doméstico"
+    },
+    {
+      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027",
+      "published_at": "2026-12-30T20:32:01+00:00",
+      "tema": "apple",
+      "title_pt": "Apple TV enfrentará novas exigências de conteúdo brasileiro a partir de 2027"
+    },
+    {
+      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
+      "published_at": "2026-12-30T20:13:55+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Samsung está trazendo um monitor de jogos OLED do tamanho de uma TV para a CES"
+    },
+    {
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+      "published_at": "2026-12-30T20:12:33+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A administração Trump não tem uma política científica; tem quatro"
+    },
+    {
+      "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+      "published_at": "2026-12-30T18:59:33+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A IA está destruindo o mercado de trabalho do Reino Unido – empresa de recrutamento relata uma queda de quase 80% nos empregos para graduados, e as funções de programação estão entre as mais impactadas"
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+      "published_at": "2026-12-30T18:56:55+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A SpaceX supostamente usou modelos de IA da Anthropic para treinar Grok"
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "published_at": "2026-12-30T18:49:46+00:00",
+      "tema": "ai-models",
+      "title_pt": "Kalshi está contra o garotinho?"
+    },
+    {
+      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2",
+      "published_at": "2026-12-30T18:49:12+00:00",
+      "tema": "apple",
+      "title_pt": "A promoção de ano novo da Anker tem preços baixos nos melhores acessórios de carregamento de 2026"
+    },
+    {
+      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states",
+      "published_at": "2026-12-30T18:26:34+00:00",
+      "tema": "apple",
+      "title_pt": "O recurso de identificação digital da Apple Wallet agora é mais útil nesses estados dos EUA"
+    },
+    {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "published_at": "2026-12-30T18:25:25+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Trump assina proibição de jogos de previsão no mercado envolvendo guerra e morte"
+    },
+    {
+      "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "published_at": "2026-12-30T18:15:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O desempenho inicial do Moore Threads S180 RT fica aquém de seu potencial de papel – o novo cartão principal chinês negocia golpes com o RTX 5060 no teste 3DMark Speed ​​Way com rastreamento de raio"
+    },
+    {
+      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+      "published_at": "2026-12-30T17:45:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Contrabandista de chips chinês constrói negócios legítimos de data center enquanto vende US$ 400 milhões em chips Nvidia proibidos"
+    },
+    {
+      "title": "RAM price hikes may slow as CES 2027 shifts toward value",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/hardware/laptops/ram-prices-ces-pcs-value-over-ai",
+      "published_at": "2026-12-30T17:34:40+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Os aumentos nos preços da RAM podem desacelerar à medida que a CES 2027 muda em direção ao valor"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
+      "published_at": "2026-12-30T17:05:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Os piores hacks, violações e ataques cibernéticos de 2026"
+    },
+    {
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "published_at": "2026-12-30T17:04:09+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O Snapchat vai adicionar um limite de tempo de 90 minutos para adolescentes como parte de um acordo de proteção infantil"
+    },
     {
       "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
       "source": "9to5Mac",
@@ -17,150 +161,6 @@
       "published_at": "2026-12-30T16:45:00+00:00",
       "tema": "ai-models",
       "title_pt": "A energia geotérmica promete começar a remodelar a rede elétrica em 2027"
-    },
-    {
-      "title": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
-      "published_at": "2026-12-30T16:39:16+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Ganhe US$ 220 de desconto neste monitor gamer Samsung QD-OLED 4K de 32 polegadas com 4,5 estrelas — o Odyssey OLED G8 G80SH de 240 Hz cai para US$ 679 na Woot"
-    },
-    {
-      "title": "The definition of a PC is changing, and I don't mind",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind",
-      "published_at": "2026-12-30T16:19:01+00:00",
-      "tema": "games",
-      "title_pt": "A definição de PC está mudando, e eu não me importo"
-    },
-    {
-      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-      "published_at": "2026-12-30T16:14:20+00:00",
-      "tema": "games",
-      "title_pt": "A nova política de privacidade do PlayStation permite que a Sony use seus dados para treinar IA, e não há uma opção específica para recusar isso."
-    },
-    {
-      "title": "Free App Turns Your MacBook Into an Accordion",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion",
-      "published_at": "2026-12-30T16:00:40+00:00",
-      "tema": "apple",
-      "title_pt": "Aplicativo gratuito transforma seu MacBook em um acordeão"
-    },
-    {
-      "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 ",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
-      "published_at": "2026-12-30T15:45:11+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Um entusiasta de dispositivos portáteis usa a NPU para geração de quadros no ROG Xbox Ally X — o Ally FrameGen reduz as perdas de FPS e o input lag em comparação com a geração de quadros baseada em GPU no Ryzen AI Z2"
-    },
-    {
-      "title": "iOS 27 adds new Messages app setting I instantly started using",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using",
-      "published_at": "2026-12-30T15:45:10+00:00",
-      "tema": "apple",
-      "title_pt": "O iOS 17 adiciona uma nova configuração ao aplicativo Mensagens que comecei a usar imediatamente"
-    },
-    {
-      "title": "Why some of your sent emails keep going to spam",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam",
-      "published_at": "2026-12-30T15:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Por que alguns dos seus e-mails enviados continuam indo para a caixa de spam"
-    },
-    {
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
-      "published_at": "2026-12-30T15:43:18+00:00",
-      "tema": "ai-models",
-      "title_pt": "Quer se presentear depois das festas de fim de ano? Comparação entre o Oura Ring 5 e o RingConn Gen 3"
-    },
-    {
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "published_at": "2026-12-30T15:27:01+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O Snapchat vai adicionar um limite de tempo de 90 minutos para adolescentes como parte de um acordo de proteção infantil"
-    },
-    {
-      "title": "iOS 27.4 hints at button change on future iPhone models",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
-      "published_at": "2026-12-30T15:20:41+00:00",
-      "tema": "apple",
-      "title_pt": "O iOS 27.4 sugere uma mudança nos botões de futuros modelos de iPhone"
-    },
-    {
-      "title": "Free Xbox Ally X tool brings frame generation to its NPU",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/hardware/handheld-gaming-pc/xbox-ally-x-npu-frame-generation",
-      "published_at": "2026-12-30T15:20:05+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A ferramenta gratuita Xbox Ally X leva a geração de quadros à sua NPU"
-    },
-    {
-      "title": "New Halo job listings may hint at the franchise's future",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/halo/halos-next-major-game-is-taking-shape-as-methodical-games-ramps-up-hiring-for-its-campaign-and-multiplayer",
-      "published_at": "2026-12-30T15:14:08+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Novas vagas de emprego relacionadas ao Halo podem sugerir o futuro da franquia"
-    },
-    {
-      "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
-      "published_at": "2026-12-30T15:08:53+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Pesquisador de IA afirma ter \"resolvido completamente\" o problema do cache KV com uma economia de 10 vezes"
-    },
-    {
-      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-      "published_at": "2026-12-30T15:01:40+00:00",
-      "tema": "games",
-      "title_pt": "A lista \"O melhor de 2026\" da Valve confirma que os jogos mais jogados na Steam em 2026 eram, em sua maioria, antigos"
-    },
-    {
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
-      "published_at": "2026-12-30T15:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "As 21 principais startups de fintech, proptech e cidades inteligentes do Disrupt Startup Battlefield"
-    },
-    {
-      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026",
-      "published_at": "2026-12-30T15:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Os 10 melhores jogos de 2026 da diretora de conforto da PC Gamer, Lauren Morton"
-    },
-    {
-      "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini",
-      "published_at": "2026-12-30T14:39:13+00:00",
-      "tema": "apple",
-      "title_pt": "A capa tipo capa inovadora da Moft chega ao novo iPad Mini"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "published_at": "2026-12-30T14:28:47+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A violação do código da IA Gemini do Google está sendo investigada pelo FBI"
     }
   ]
 }
