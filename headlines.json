@@ -1,166 +1,166 @@
 {
-  "generated_at": "2026-12-30T03:01:59.018457+00:00",
+  "generated_at": "2026-12-30T16:52:00.456613+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Hacker Stole Google Gemini AI Code",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
-      "published_at": "2026-12-30T00:48:39+00:00",
-      "tema": "apple",
-      "title_pt": "Hacker roubou código de IA do Google Gemini"
-    },
-    {
-      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
       "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california",
-      "published_at": "2026-12-30T00:14:24+00:00",
+      "link": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
+      "published_at": "2026-12-30T16:51:19+00:00",
       "tema": "apple",
-      "title_pt": "Apple lança confirmação de idade para novas contas Apple na Califórnia"
+      "title_pt": "O app Fotos da Apple no iOS 27 tem quatro recursos ocultos que são fáceis de passar despercebidos"
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
-      "published_at": "2026-12-30T00:02:26+00:00",
+      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
+      "published_at": "2026-12-30T16:45:00+00:00",
       "tema": "ai-models",
-      "title_pt": "Meta tem vendido uma história ensolarada sobre IA, mas em particular, seu diretor de IA pintou um quadro diferente"
+      "title_pt": "A energia geotérmica promete começar a remodelar a rede elétrica em 2027"
     },
     {
-      "title": "The reason why some USB ports are white",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A razão pela qual algumas portas USB são brancas"
-    },
-    {
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "published_at": "2026-12-29T23:24:45+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os ataques de Trump a Cuba colocam em risco as principais rotas de transporte de energia"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "published_at": "2026-12-29T23:23:56+00:00",
-      "tema": "ai-models",
-      "title_pt": "Cavamos, incomodamos, publicamos: nossos furos favoritos de 2026"
-    },
-    {
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "source": "Krebs on Security",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
-      "published_at": "2026-12-29T23:17:21+00:00",
-      "tema": "security",
-      "title_pt": "Feliz 17º aniversário para KrebsOnSecurity.com"
-    },
-    {
-      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
-      "published_at": "2026-12-29T23:11:35+00:00",
-      "tema": "apple",
-      "title_pt": "Bug bizarro do AirPods Pro 3 pode estar roubando o armazenamento do seu iPhone"
-    },
-    {
-      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone",
-      "published_at": "2026-12-29T23:05:08+00:00",
-      "tema": "apple",
-      "title_pt": "Agora você pode controlar seu Agente Hermes auto-hospedado a partir do seu iPhone"
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "published_at": "2026-12-29T23:02:50+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O chefe de IA da Meta chamou os humanos de “estúpidos” e previu uma sociedade pós-IA onde os humanos não trabalham"
-    },
-    {
-      "title": "What Apple's iCloud link checks could mean for your security",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean",
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O que as verificações de link do iCloud da Apple podem significar para sua segurança"
-    },
-    {
-      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments",
-      "published_at": "2026-12-29T22:49:58+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Chefe da Meta AI diz que ‘humanos são tão estúpidos’ em comentários vazados"
-    },
-    {
-      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "title": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-      "published_at": "2026-12-29T20:49:42+00:00",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
+      "published_at": "2026-12-30T16:39:16+00:00",
       "tema": "pc-windows",
-      "title_pt": "Elon Musk nega que a SpaceXSI receba descontos da Nvidia em hardware de IA — 'Estamos pagando o mesmo preço que todo mundo', diz CEO, mas não aborda outras possíveis vantagens"
+      "title_pt": "Ganhe US$ 220 de desconto neste monitor gamer Samsung QD-OLED 4K de 32 polegadas com 4,5 estrelas — o Odyssey OLED G8 G80SH de 240 Hz cai para US$ 679 na Woot"
     },
     {
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
-      "published_at": "2026-12-29T20:41:40+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Política se sobrepõe à experiência pessoal: partidarismo e antidepressivos"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "published_at": "2026-12-29T20:15:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos do que seus carros"
-    },
-    {
-      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "title": "The definition of a PC is changing, and I don't mind",
       "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here",
-      "published_at": "2026-12-29T20:00:00+00:00",
+      "link": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind",
+      "published_at": "2026-12-30T16:19:01+00:00",
       "tema": "games",
-      "title_pt": "O 'slop' na Steam é um problema, mas uma curadoria mais rigorosa da Valve é uma solução arriscada"
+      "title_pt": "A definição de PC está mudando, e eu não me importo"
     },
     {
-      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-      "published_at": "2026-12-29T19:59:46+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Placa de vídeo Moore Threads S180 promete desempenho no nível da RTX 5080 com 96 GB de VRAM — nova GPU chinesa topo de linha promete dar conta de tudo em jogos e IA local"
+      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "published_at": "2026-12-30T16:14:20+00:00",
+      "tema": "games",
+      "title_pt": "A nova política de privacidade do PlayStation permite que a Sony use seus dados para treinar IA, e não há uma opção específica para recusar isso."
     },
     {
-      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "title": "Free App Turns Your MacBook Into an Accordion",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
-      "published_at": "2026-12-29T19:23:53+00:00",
+      "link": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion",
+      "published_at": "2026-12-30T16:00:40+00:00",
       "tema": "apple",
-      "title_pt": "Anthropic remove 'spyware' do Claude que escaneava dispositivos de usuários"
+      "title_pt": "Aplicativo gratuito transforma seu MacBook em um acordeão"
     },
     {
-      "title": "Teen Mentors Open the Door to STEM Research",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
-      "published_at": "2026-12-29T19:00:03+00:00",
-      "tema": "physical-ai",
-      "title_pt": "Mentores adolescentes abrem a porta para pesquisas STEM"
+      "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 ",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+      "published_at": "2026-12-30T15:45:11+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Um entusiasta de dispositivos portáteis usa a NPU para geração de quadros no ROG Xbox Ally X — o Ally FrameGen reduz as perdas de FPS e o input lag em comparação com a geração de quadros baseada em GPU no Ryzen AI Z2"
     },
     {
-      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out",
-      "published_at": "2026-12-29T18:56:30+00:00",
+      "title": "iOS 27 adds new Messages app setting I instantly started using",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using",
+      "published_at": "2026-12-30T15:45:10+00:00",
+      "tema": "apple",
+      "title_pt": "O iOS 17 adiciona uma nova configuração ao aplicativo Mensagens que comecei a usar imediatamente"
+    },
+    {
+      "title": "Why some of your sent emails keep going to spam",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam",
+      "published_at": "2026-12-30T15:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Por que alguns dos seus e-mails enviados continuam indo para a caixa de spam"
+    },
+    {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
+      "published_at": "2026-12-30T15:43:18+00:00",
+      "tema": "ai-models",
+      "title_pt": "Quer se presentear depois das festas de fim de ano? Comparação entre o Oura Ring 5 e o RingConn Gen 3"
+    },
+    {
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "published_at": "2026-12-30T15:27:01+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O Snapchat vai adicionar um limite de tempo de 90 minutos para adolescentes como parte de um acordo de proteção infantil"
+    },
+    {
+      "title": "iOS 27.4 hints at button change on future iPhone models",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
+      "published_at": "2026-12-30T15:20:41+00:00",
+      "tema": "apple",
+      "title_pt": "O iOS 27.4 sugere uma mudança nos botões de futuros modelos de iPhone"
+    },
+    {
+      "title": "Free Xbox Ally X tool brings frame generation to its NPU",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/hardware/handheld-gaming-pc/xbox-ally-x-npu-frame-generation",
+      "published_at": "2026-12-30T15:20:05+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A ferramenta gratuita Xbox Ally X leva a geração de quadros à sua NPU"
+    },
+    {
+      "title": "New Halo job listings may hint at the franchise's future",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/gaming/halo/halos-next-major-game-is-taking-shape-as-methodical-games-ramps-up-hiring-for-its-campaign-and-multiplayer",
+      "published_at": "2026-12-30T15:14:08+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Novas vagas de emprego relacionadas ao Halo podem sugerir o futuro da franquia"
+    },
+    {
+      "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "published_at": "2026-12-30T15:08:53+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Pesquisador de IA afirma ter \"resolvido completamente\" o problema do cache KV com uma economia de 10 vezes"
+    },
+    {
+      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "published_at": "2026-12-30T15:01:40+00:00",
       "tema": "games",
-      "title_pt": "Sony atualiza política de privacidade do PlayStation permitindo 'desenvolver e treinar IA' com dados dos usuários sem opção de recusa"
+      "title_pt": "A lista \"O melhor de 2026\" da Valve confirma que os jogos mais jogados na Steam em 2026 eram, em sua maioria, antigos"
+    },
+    {
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "As 21 principais startups de fintech, proptech e cidades inteligentes do Disrupt Startup Battlefield"
+    },
+    {
+      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "tema": "games",
+      "title_pt": "Os 10 melhores jogos de 2026 da diretora de conforto da PC Gamer, Lauren Morton"
+    },
+    {
+      "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini",
+      "published_at": "2026-12-30T14:39:13+00:00",
+      "tema": "apple",
+      "title_pt": "A capa tipo capa inovadora da Moft chega ao novo iPad Mini"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A violação do código da IA Gemini do Google está sendo investigada pelo FBI"
     }
   ]
 }
