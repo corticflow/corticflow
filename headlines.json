@@ -1,22 +1,102 @@
 {
-  "generated_at": "2026-12-29T22:40:35.135788+00:00",
+  "generated_at": "2026-12-30T03:01:59.018457+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone",
-      "published_at": "2026-12-29T21:16:50+00:00",
+      "title": "Hacker Stole Google Gemini AI Code",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
+      "published_at": "2026-12-30T00:48:39+00:00",
       "tema": "apple",
-      "title_pt": "WhatsApp testa maneira mais fácil de encontrar fotos, vídeos e links recentes no iPhone"
+      "title_pt": "Hacker roubou código de IA do Google Gemini"
     },
     {
-      "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california",
+      "published_at": "2026-12-30T00:14:24+00:00",
+      "tema": "apple",
+      "title_pt": "Apple lança confirmação de idade para novas contas Apple na Califórnia"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "published_at": "2026-12-30T00:02:26+00:00",
+      "tema": "ai-models",
+      "title_pt": "Meta tem vendido uma história ensolarada sobre IA, mas em particular, seu diretor de IA pintou um quadro diferente"
+    },
+    {
+      "title": "The reason why some USB ports are white",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last",
-      "published_at": "2026-12-29T21:00:00+00:00",
+      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "tema": "infrastructure",
-      "title_pt": "Quanto tempo um novo celular Samsung Galaxy realmente deveria durar?"
+      "title_pt": "A razão pela qual algumas portas USB são brancas"
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published_at": "2026-12-29T23:24:45+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os ataques de Trump a Cuba colocam em risco as principais rotas de transporte de energia"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "tema": "ai-models",
+      "title_pt": "Cavamos, incomodamos, publicamos: nossos furos favoritos de 2026"
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "source": "Krebs on Security",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+      "published_at": "2026-12-29T23:17:21+00:00",
+      "tema": "security",
+      "title_pt": "Feliz 17º aniversário para KrebsOnSecurity.com"
+    },
+    {
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
+      "published_at": "2026-12-29T23:11:35+00:00",
+      "tema": "apple",
+      "title_pt": "Bug bizarro do AirPods Pro 3 pode estar roubando o armazenamento do seu iPhone"
+    },
+    {
+      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone",
+      "published_at": "2026-12-29T23:05:08+00:00",
+      "tema": "apple",
+      "title_pt": "Agora você pode controlar seu Agente Hermes auto-hospedado a partir do seu iPhone"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published_at": "2026-12-29T23:02:50+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O chefe de IA da Meta chamou os humanos de “estúpidos” e previu uma sociedade pós-IA onde os humanos não trabalham"
+    },
+    {
+      "title": "What Apple's iCloud link checks could mean for your security",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que as verificações de link do iCloud da Apple podem significar para sua segurança"
+    },
+    {
+      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments",
+      "published_at": "2026-12-29T22:49:58+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Chefe da Meta AI diz que ‘humanos são tão estúpidos’ em comentários vazados"
     },
     {
       "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
@@ -43,22 +123,6 @@
       "title_pt": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos do que seus carros"
     },
     {
-      "title": "HomeView is getting a new wall mount option with one key advantage",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage",
-      "published_at": "2026-12-29T20:13:56+00:00",
-      "tema": "apple",
-      "title_pt": "HomeView está ganhando uma nova opção de suporte de parede com uma vantagem essencial"
-    },
-    {
-      "title": "watchOS 27 has three new updates for Apple Watch faces",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces",
-      "published_at": "2026-12-29T20:11:12+00:00",
-      "tema": "apple",
-      "title_pt": "watchOS 27 traz três novas atualizações para os mostradores do Apple Watch"
-    },
-    {
       "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
       "source": "PC Gamer",
       "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here",
@@ -75,14 +139,6 @@
       "title_pt": "Placa de vídeo Moore Threads S180 promete desempenho no nível da RTX 5080 com 96 GB de VRAM — nova GPU chinesa topo de linha promete dar conta de tudo em jogos e IA local"
     },
     {
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
-      "published_at": "2026-12-29T19:44:30+00:00",
-      "tema": "ai-models",
-      "title_pt": "A SpaceX rendeu muito dinheiro aos investidores da Future Ventures. Agora eles querem mais."
-    },
-    {
       "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
@@ -91,12 +147,12 @@
       "title_pt": "Anthropic remove 'spyware' do Claude que escaneava dispositivos de usuários"
     },
     {
-      "title": "These 5 MacBook Pro settings can help boost your productivity",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity",
-      "published_at": "2026-12-29T19:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Estas 5 configurações do MacBook Pro podem ajudar a aumentar sua produtividade"
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "published_at": "2026-12-29T19:00:03+00:00",
+      "tema": "physical-ai",
+      "title_pt": "Mentores adolescentes abrem a porta para pesquisas STEM"
     },
     {
       "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
@@ -105,62 +161,6 @@
       "published_at": "2026-12-29T18:56:30+00:00",
       "tema": "games",
       "title_pt": "Sony atualiza política de privacidade do PlayStation permitindo 'desenvolver e treinar IA' com dados dos usuários sem opção de recusa"
-    },
-    {
-      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
-      "published_at": "2026-12-29T18:23:59+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Elon Musk, Mark Zuckerberg e Sam Altman testemunharão no Congresso sobre segurança da IA"
-    },
-    {
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
-      "published_at": "2026-12-29T18:10:01+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Ovos sobrevivem a queda de 13 metros graças a esponja embebida em hidrogel"
-    },
-    {
-      "title": "GTA 6 just made me love Crimson Desert even more",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more",
-      "published_at": "2026-12-29T18:00:00+00:00",
-      "tema": "games",
-      "title_pt": "GTA 6 me fez amar ainda mais o Crimson Desert"
-    },
-    {
-      "title": "Xbox’s breaker lineup gets a Lunar New Year Special Edition controller",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/xbox/xbox-just-announced-a-new-controller-but-for-now-my-wallet-is-safe",
-      "published_at": "2026-12-29T17:39:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A linha de disjuntores do Xbox recebe um controlador de edição especial do Ano Novo Lunar"
-    },
-    {
-      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/29/new-year-apple-watch-series-12",
-      "published_at": "2026-12-29T17:20:00+00:00",
-      "tema": "apple",
-      "title_pt": "Comece bem o seu ano novo com um Apple Watch Series 12 com desconto de US $ 100"
-    },
-    {
-      "title": "Windows File History may be lying about your backups",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/microsoft/windows-help/windows-file-history-backup-failure-check",
-      "published_at": "2026-12-29T17:19:47+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O histórico de arquivos do Windows pode estar mentindo sobre seus backups"
-    },
-    {
-      "title": "Apple Working on Better Under-Display Camera for iPhone",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera",
-      "published_at": "2026-12-29T17:11:15+00:00",
-      "tema": "apple",
-      "title_pt": "Apple trabalhando em uma câmera melhor sob display para iPhone"
     }
   ]
 }
