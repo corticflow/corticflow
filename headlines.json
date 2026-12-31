@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-30T22:41:16.075287+00:00",
+  "generated_at": "2026-12-31T03:07:35.341239+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "published_at": "2026-12-31T01:04:52+00:00",
+      "tema": "apple",
+      "title_pt": "O criador do Basecamp e do HEY divulga violação de dados que afetou 76 mil contas"
+    },
+    {
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters",
+      "published_at": "2026-12-30T23:15:21+00:00",
+      "tema": "games",
+      "title_pt": "WoW: Mod de táxi ao estilo Uber de Forever pego dando vantagens a quem paga com dinheiro real"
+    },
+    {
+      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users",
+      "published_at": "2026-12-30T23:09:50+00:00",
+      "tema": "apple",
+      "title_pt": "A Mozilla afirma que o DMA da Europa ajudou o Firefox a ganhar 8 milhões de usuários"
+    },
+    {
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "published_at": "2026-12-30T23:04:48+00:00",
+      "tema": "infrastructure",
+      "title_pt": "As TVs da CES 2027 que foram anunciadas até agora"
+    },
+    {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "published_at": "2026-12-30T22:59:07+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A EPA ainda não vai encerrar seu arquivo online"
+    },
+    {
+      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
+      "published_at": "2026-12-30T22:56:06+00:00",
+      "tema": "apple",
+      "title_pt": "Qual é a posição do iMessage enquanto a NSA pressiona pela criptografia pós-quântica"
+    },
     {
       "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027",
-      "published_at": "2026-12-30T21:44:10+00:00",
+      "published_at": "2026-12-30T21:43:59+00:00",
       "tema": "apple",
       "title_pt": "Tudo o que a Apple está lançando em 2027: AI Glasses, iPhone 20, Robot HomeView e muito mais"
     },
@@ -35,14 +83,6 @@
       "title_pt": "Por que a energia eólica não é tão prática quanto a solar para uso doméstico"
     },
     {
-      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027",
-      "published_at": "2026-12-30T20:32:01+00:00",
-      "tema": "apple",
-      "title_pt": "Apple TV enfrentará novas exigências de conteúdo brasileiro a partir de 2027"
-    },
-    {
       "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
       "source": "Engadget",
       "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
@@ -67,14 +107,6 @@
       "title_pt": "A IA está destruindo o mercado de trabalho do Reino Unido – empresa de recrutamento relata uma queda de quase 80% nos empregos para graduados, e as funções de programação estão entre as mais impactadas"
     },
     {
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
-      "published_at": "2026-12-30T18:56:55+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A SpaceX supostamente usou modelos de IA da Anthropic para treinar Grok"
-    },
-    {
       "title": "Is Kalshi stacked against the little guy?",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
@@ -89,14 +121,6 @@
       "published_at": "2026-12-30T18:49:12+00:00",
       "tema": "apple",
       "title_pt": "A promoção de ano novo da Anker tem preços baixos nos melhores acessórios de carregamento de 2026"
-    },
-    {
-      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states",
-      "published_at": "2026-12-30T18:26:34+00:00",
-      "tema": "apple",
-      "title_pt": "O recurso de identificação digital da Apple Wallet agora é mais útil nesses estados dos EUA"
     },
     {
       "title": "Trump signs ban on prediction market gambling involving war and death",
@@ -137,30 +161,6 @@
       "published_at": "2026-12-30T17:05:00+00:00",
       "tema": "ai-models",
       "title_pt": "Os piores hacks, violações e ataques cibernéticos de 2026"
-    },
-    {
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "published_at": "2026-12-30T17:04:09+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O Snapchat vai adicionar um limite de tempo de 90 minutos para adolescentes como parte de um acordo de proteção infantil"
-    },
-    {
-      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
-      "published_at": "2026-12-30T16:51:19+00:00",
-      "tema": "apple",
-      "title_pt": "O app Fotos da Apple no iOS 27 tem quatro recursos ocultos que são fáceis de passar despercebidos"
-    },
-    {
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
-      "published_at": "2026-12-30T16:45:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "A energia geotérmica promete começar a remodelar a rede elétrica em 2027"
     }
   ]
 }
