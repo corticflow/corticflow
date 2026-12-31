@@ -1,7 +1,143 @@
 {
-  "generated_at": "2026-12-31T17:00:22.888098+00:00",
+  "generated_at": "2026-12-31T22:40:28.572565+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014",
+      "published_at": "2026-12-31T22:27:26+00:00",
+      "tema": "apple",
+      "title_pt": "Ações da Apple fecham 2026 em alta de 24%, mantendo a sequência positiva mais longa desde 2014"
+    },
+    {
+      "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct",
+      "published_at": "2026-12-31T22:22:02+00:00",
+      "tema": "apple",
+      "title_pt": "Quer usar um HomePod mini 2 como alto-falante padrão para o seu Mac? Assista a isto primeiro… [Vídeo]"
+    },
+    {
+      "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026",
+      "published_at": "2026-12-31T22:05:48+00:00",
+      "tema": "apple",
+      "title_pt": "9to5Mac Overtime 096: Produtos favoritos da Apple de 2026"
+    },
+    {
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown",
+      "published_at": "2026-12-31T22:00:00+00:00",
+      "tema": "games",
+      "title_pt": "Jogo de stealth cancelado de Warren Spector torna-se código aberto enquanto o destino do estúdio permanece desconhecido"
+    },
+    {
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop",
+      "published_at": "2026-12-31T21:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Os Googlebooks são poderosos o suficiente para substituir seu notebook do dia a dia?"
+    },
+    {
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates ",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "published_at": "2026-12-31T19:52:04+00:00",
+      "tema": "pc-windows",
+      "title_pt": "NSA, CISA e NIST confirmam fraquezas descobertas pela IA na criptografia de chave pública – o governo dos EUA pede mitigação imediata enquanto o Chrome e o Firefox se preparam para retirar os certificados P-256"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "tema": "ai-models",
+      "title_pt": "A IA está criando uma matemática que até os especialistas acham estranha"
+    },
+    {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "published_at": "2026-12-31T19:24:54+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que tornou as tempestades na Califórnia ruins o suficiente para adiar o Desfile das Rosas"
+    },
+    {
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+      "published_at": "2026-12-31T19:07:12+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O chefe de IA da Meta pede desculpas por chamar os humanos de “tão estúpidos” e dizer que os gigantes da IA ​​esvaziarão a economia – o pedido de desculpas vem após a reação do vazamento de áudio"
+    },
+    {
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/computer-science-board-game",
+      "published_at": "2026-12-31T19:00:02+00:00",
+      "tema": "physical-ai",
+      "title_pt": "Engenheiro transforma ciência da computação básica em um jogo de tabuleiro familiar"
+    },
+    {
+      "title": "What's on Your Apple Wish List for 2027?",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/guide/2027-apple-wishlist",
+      "published_at": "2026-12-31T18:57:10+00:00",
+      "tema": "apple",
+      "title_pt": "O que está na sua lista de desejos da Apple para 2027?"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "O cemitério da IA: uma lista atualizada de projetos e startups que não deram certo"
+    },
+    {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
+      "published_at": "2026-12-31T18:13:23+00:00",
+      "tema": "ai-models",
+      "title_pt": "Elizabeth Holmes entra em 2027 ainda lutando contra sua condenação"
+    },
+    {
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+      "published_at": "2026-12-31T18:10:58+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Data center de US$ 43 bilhões da Oracle em Michigan tem isenção fiscal de 12 anos suspensa — Juiz determina congelamento apenas dois dias antes de entrar em vigor"
+    },
+    {
+      "title": "5 free diagnostic apps any PC owner can use",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use",
+      "published_at": "2026-12-31T17:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "5 aplicativos gratuitos de diagnóstico que qualquer dono de PC pode usar"
+    },
+    {
+      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "published_at": "2026-12-31T17:24:40+00:00",
+      "tema": "games",
+      "title_pt": "GTA 6 vendeu mais de 65 milhões de cópias, segundo novas estimativas de analistas"
+    },
+    {
+      "title": "Why You Should Update Your iPhone Software Before the New Year",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year",
+      "published_at": "2026-12-31T17:16:37+00:00",
+      "tema": "apple",
+      "title_pt": "Por que você deve atualizar o software do seu iPhone antes do ano novo"
+    },
     {
       "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
       "source": "MacRumors",
@@ -9,61 +145,6 @@
       "published_at": "2026-12-31T16:51:37+00:00",
       "tema": "apple",
       "title_pt": "Como seria o macOS se a Apple tivesse comprado o Be em vez do NeXT"
-    },
-    {
-      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware — shareware titles like 'DOOM' work after rebuilding their source code for MIPS EmotionEngine CPU",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
-      "published_at": "2026-12-31T16:47:27+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O Windows NT 4.0 roda nativamente no PlayStation 2 com firmware ps2nt de código aberto - títulos shareware como 'DOOM' funcionam após reconstruir seu código-fonte para MIPS EmotionEngine CPU"
-    },
-    {
-      "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete",
-      "published_at": "2026-12-31T16:29:59+00:00",
-      "tema": "apple",
-      "title_pt": "Apple declara obsoleto o último MacBook Pro de 15 polegadas"
-    },
-    {
-      "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
-      "published_at": "2026-12-31T16:12:36+00:00",
-      "tema": "pc-windows"
-    },
-    {
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
-      "published_at": "2026-12-31T16:10:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "A próxima onda de startups de energia de fusão promete fazê-lo mais barato e mais rápido"
-    },
-    {
-      "title": "Apple Card is moving to Chase soon, here’s what we know",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know",
-      "published_at": "2026-12-31T16:08:00+00:00",
-      "tema": "apple",
-      "title_pt": "O Apple Card mudará para o Chase em breve, aqui está o que sabemos"
-    },
-    {
-      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage",
-      "published_at": "2026-12-31T16:07:38+00:00",
-      "tema": "apple",
-      "title_pt": "iCloud+ tem novas vantagens no iOS 27 se você pagar por mais armazenamento"
-    },
-    {
-      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find",
-      "published_at": "2026-12-31T16:06:29+00:00",
-      "tema": "apple",
-      "title_pt": "WhatsApp tornará mais fácil encontrar fotos e links perdidos"
     },
     {
       "title": "Second Seat lets two people share one Windows gaming PC",
@@ -74,92 +155,12 @@
       "title_pt": "Second Seat permite que duas pessoas compartilhem um PC para jogos com Windows"
     },
     {
-      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "Quase 190 novos unicórnios foram cunhados em 2026 – aqui estão eles"
-    },
-    {
       "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
       "source": "Engadget",
       "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth",
       "published_at": "2026-12-31T15:45:00+00:00",
       "tema": "infrastructure",
       "title_pt": "Esta atriz de Hollywood ajudou a pavimentar o caminho para Wi-Fi e Bluetooth"
-    },
-    {
-      "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change",
-      "published_at": "2026-12-31T15:25:28+00:00",
-      "tema": "apple",
-      "title_pt": "Os novos vazamentos do iPhone 20 Pro cobrem o design todo em vidro, mudança MagSafe"
-    },
-    {
-      "title": "Windows 11 report card: Microsoft mostly kept its 2026 promises",
-      "source": "Windows Central",
-      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-report-card-2026-promises",
-      "published_at": "2026-12-31T15:17:03+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Boletim do Windows 11: a Microsoft cumpriu principalmente suas promessas para 2026"
-    },
-    {
-      "title": "The internet was the doorway, AI is a velvet rope",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3320956/the-internet-used-to-feel-wide-open-now-were-wrestling-with-usage-limits-and-pcs-that-think-for-you.html",
-      "published_at": "2026-12-31T14:59:01+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A internet foi a porta, a IA é uma corda de veludo"
-    },
-    {
-      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026",
-      "published_at": "2026-12-31T14:55:00+00:00",
-      "tema": "games",
-      "title_pt": "Os 10 melhores jogos de 2026 do fanático indie PC Gamer Jody Macgregor"
-    },
-    {
-      "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-      "published_at": "2026-12-31T14:13:40+00:00",
-      "tema": "games",
-      "title_pt": "O diretor de Kingdom Come: Deliverance 2, Daniel Vávra, está construindo um RPG de mundo aberto sozinho com IA"
-    },
-    {
-      "title": "Here’s to a Year of Innovating Interestingly",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/weird-times-in-tech",
-      "published_at": "2026-12-31T14:00:03+00:00",
-      "tema": "physical-ai",
-      "title_pt": "Um brinde a um ano de inovação interessante"
-    },
-    {
-      "title": "I bought a robot vacuum. Somehow, I got a pet named Kevin",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3286017/i-bought-a-robot-vacuum-somehow-i-got-a-pet-named-kevin.html",
-      "published_at": "2026-12-31T14:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Comprei um aspirador robô. De alguma forma, eu tenho um animal de estimação chamado Kevin"
-    },
-    {
-      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "published_at": "2026-12-31T13:57:20+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Claude Desktop enviou títulos de bate-papo em texto simples para um rastreador de terceiros Peneirar um subdomínio oculto"
-    },
-    {
-      "title": "Every browser has to add this privacy switch in 2027",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027",
-      "published_at": "2026-12-31T13:15:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Todo navegador deve adicionar esta opção de privacidade em 2027"
     }
   ]
 }
