@@ -1,166 +1,165 @@
 {
-  "generated_at": "2026-12-31T03:07:35.341239+00:00",
+  "generated_at": "2026-12-31T17:00:22.888098+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
-      "published_at": "2026-12-31T01:04:52+00:00",
-      "tema": "apple",
-      "title_pt": "O criador do Basecamp e do HEY divulga violação de dados que afetou 76 mil contas"
-    },
-    {
-      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters",
-      "published_at": "2026-12-30T23:15:21+00:00",
-      "tema": "games",
-      "title_pt": "WoW: Mod de táxi ao estilo Uber de Forever pego dando vantagens a quem paga com dinheiro real"
-    },
-    {
-      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users",
-      "published_at": "2026-12-30T23:09:50+00:00",
-      "tema": "apple",
-      "title_pt": "A Mozilla afirma que o DMA da Europa ajudou o Firefox a ganhar 8 milhões de usuários"
-    },
-    {
-      "title": "The TVs from CES 2027 that have been announced so far",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
-      "published_at": "2026-12-30T23:04:48+00:00",
-      "tema": "infrastructure",
-      "title_pt": "As TVs da CES 2027 que foram anunciadas até agora"
-    },
-    {
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "published_at": "2026-12-30T22:59:07+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A EPA ainda não vai encerrar seu arquivo online"
-    },
-    {
-      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
-      "published_at": "2026-12-30T22:56:06+00:00",
-      "tema": "apple",
-      "title_pt": "Qual é a posição do iMessage enquanto a NSA pressiona pela criptografia pós-quântica"
-    },
-    {
-      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027",
-      "published_at": "2026-12-30T21:43:59+00:00",
+      "link": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be",
+      "published_at": "2026-12-31T16:51:37+00:00",
       "tema": "apple",
-      "title_pt": "Tudo o que a Apple está lançando em 2027: AI Glasses, iPhone 20, Robot HomeView e muito mais"
+      "title_pt": "Como seria o macOS se a Apple tivesse comprado o Be em vez do NeXT"
     },
     {
-      "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments",
-      "published_at": "2026-12-30T21:15:39+00:00",
-      "tema": "apple",
-      "title_pt": "O chefe de IA da Meta pede desculpas por chamar os humanos de 'estúpidos' e usar calúnias"
-    },
-    {
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
-      "published_at": "2026-12-30T21:07:58+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Os bateristas enfrentam maior risco de morte? Uma análise da maldição Spinal Tap"
-    },
-    {
-      "title": "Why wind power isn't as practical as solar for home use",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use",
-      "published_at": "2026-12-30T21:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Por que a energia eólica não é tão prática quanto a solar para uso doméstico"
-    },
-    {
-      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
-      "published_at": "2026-12-30T20:13:55+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Samsung está trazendo um monitor de jogos OLED do tamanho de uma TV para a CES"
-    },
-    {
-      "title": "The Trump Administration doesn't have a science policy; it has four",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
-      "published_at": "2026-12-30T20:12:33+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A administração Trump não tem uma política científica; tem quatro"
-    },
-    {
-      "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware — shareware titles like 'DOOM' work after rebuilding their source code for MIPS EmotionEngine CPU",
       "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
-      "published_at": "2026-12-30T18:59:33+00:00",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+      "published_at": "2026-12-31T16:47:27+00:00",
       "tema": "pc-windows",
-      "title_pt": "A IA está destruindo o mercado de trabalho do Reino Unido – empresa de recrutamento relata uma queda de quase 80% nos empregos para graduados, e as funções de programação estão entre as mais impactadas"
+      "title_pt": "O Windows NT 4.0 roda nativamente no PlayStation 2 com firmware ps2nt de código aberto - títulos shareware como 'DOOM' funcionam após reconstruir seu código-fonte para MIPS EmotionEngine CPU"
     },
     {
-      "title": "Is Kalshi stacked against the little guy?",
+      "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete",
+      "published_at": "2026-12-31T16:29:59+00:00",
+      "tema": "apple",
+      "title_pt": "Apple declara obsoleto o último MacBook Pro de 15 polegadas"
+    },
+    {
+      "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+      "published_at": "2026-12-31T16:12:36+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
-      "published_at": "2026-12-30T18:49:46+00:00",
+      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+      "published_at": "2026-12-31T16:10:00+00:00",
       "tema": "ai-models",
-      "title_pt": "Kalshi está contra o garotinho?"
+      "title_pt": "A próxima onda de startups de energia de fusão promete fazê-lo mais barato e mais rápido"
     },
     {
-      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2",
-      "published_at": "2026-12-30T18:49:12+00:00",
+      "title": "Apple Card is moving to Chase soon, here’s what we know",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know",
+      "published_at": "2026-12-31T16:08:00+00:00",
       "tema": "apple",
-      "title_pt": "A promoção de ano novo da Anker tem preços baixos nos melhores acessórios de carregamento de 2026"
+      "title_pt": "O Apple Card mudará para o Chase em breve, aqui está o que sabemos"
     },
     {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "published_at": "2026-12-30T18:25:25+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Trump assina proibição de jogos de previsão no mercado envolvendo guerra e morte"
+      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage",
+      "published_at": "2026-12-31T16:07:38+00:00",
+      "tema": "apple",
+      "title_pt": "iCloud+ tem novas vantagens no iOS 27 se você pagar por mais armazenamento"
     },
     {
-      "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
-      "published_at": "2026-12-30T18:15:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O desempenho inicial do Moore Threads S180 RT fica aquém de seu potencial de papel – o novo cartão principal chinês negocia golpes com o RTX 5060 no teste 3DMark Speed ​​Way com rastreamento de raio"
+      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find",
+      "published_at": "2026-12-31T16:06:29+00:00",
+      "tema": "apple",
+      "title_pt": "WhatsApp tornará mais fácil encontrar fotos e links perdidos"
     },
     {
-      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
-      "published_at": "2026-12-30T17:45:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Contrabandista de chips chinês constrói negócios legítimos de data center enquanto vende US$ 400 milhões em chips Nvidia proibidos"
-    },
-    {
-      "title": "RAM price hikes may slow as CES 2027 shifts toward value",
+      "title": "Second Seat lets two people share one Windows gaming PC",
       "source": "Windows Central",
-      "link": "https://www.windowscentral.com/hardware/laptops/ram-prices-ces-pcs-value-over-ai",
-      "published_at": "2026-12-30T17:34:40+00:00",
+      "link": "https://www.windowscentral.com/gaming/pc-gaming/windows-11-second-seat-gaming-tool",
+      "published_at": "2026-12-31T16:04:22+00:00",
       "tema": "pc-windows",
-      "title_pt": "Os aumentos nos preços da RAM podem desacelerar à medida que a CES 2027 muda em direção ao valor"
+      "title_pt": "Second Seat permite que duas pessoas compartilhem um PC para jogos com Windows"
     },
     {
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
-      "published_at": "2026-12-30T17:05:00+00:00",
+      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "published_at": "2026-12-31T16:00:00+00:00",
       "tema": "ai-models",
-      "title_pt": "Os piores hacks, violações e ataques cibernéticos de 2026"
+      "title_pt": "Quase 190 novos unicórnios foram cunhados em 2026 – aqui estão eles"
+    },
+    {
+      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Esta atriz de Hollywood ajudou a pavimentar o caminho para Wi-Fi e Bluetooth"
+    },
+    {
+      "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change",
+      "published_at": "2026-12-31T15:25:28+00:00",
+      "tema": "apple",
+      "title_pt": "Os novos vazamentos do iPhone 20 Pro cobrem o design todo em vidro, mudança MagSafe"
+    },
+    {
+      "title": "Windows 11 report card: Microsoft mostly kept its 2026 promises",
+      "source": "Windows Central",
+      "link": "https://www.windowscentral.com/microsoft/windows-11/windows-11-report-card-2026-promises",
+      "published_at": "2026-12-31T15:17:03+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Boletim do Windows 11: a Microsoft cumpriu principalmente suas promessas para 2026"
+    },
+    {
+      "title": "The internet was the doorway, AI is a velvet rope",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3320956/the-internet-used-to-feel-wide-open-now-were-wrestling-with-usage-limits-and-pcs-that-think-for-you.html",
+      "published_at": "2026-12-31T14:59:01+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A internet foi a porta, a IA é uma corda de veludo"
+    },
+    {
+      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026",
+      "published_at": "2026-12-31T14:55:00+00:00",
+      "tema": "games",
+      "title_pt": "Os 10 melhores jogos de 2026 do fanático indie PC Gamer Jody Macgregor"
+    },
+    {
+      "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "published_at": "2026-12-31T14:13:40+00:00",
+      "tema": "games",
+      "title_pt": "O diretor de Kingdom Come: Deliverance 2, Daniel Vávra, está construindo um RPG de mundo aberto sozinho com IA"
+    },
+    {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "source": "IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/weird-times-in-tech",
+      "published_at": "2026-12-31T14:00:03+00:00",
+      "tema": "physical-ai",
+      "title_pt": "Um brinde a um ano de inovação interessante"
+    },
+    {
+      "title": "I bought a robot vacuum. Somehow, I got a pet named Kevin",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3286017/i-bought-a-robot-vacuum-somehow-i-got-a-pet-named-kevin.html",
+      "published_at": "2026-12-31T14:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Comprei um aspirador robô. De alguma forma, eu tenho um animal de estimação chamado Kevin"
+    },
+    {
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "published_at": "2026-12-31T13:57:20+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Claude Desktop enviou títulos de bate-papo em texto simples para um rastreador de terceiros Peneirar um subdomínio oculto"
+    },
+    {
+      "title": "Every browser has to add this privacy switch in 2027",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027",
+      "published_at": "2026-12-31T13:15:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Todo navegador deve adicionar esta opção de privacidade em 2027"
     }
   ]
 }
