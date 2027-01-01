@@ -1,166 +1,166 @@
 {
-  "generated_at": "2027-01-01T03:16:57.983025+00:00",
+  "generated_at": "2027-01-01T17:10:54.300543+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
     {
-      "title": "The government squeezes in one more startup stake before 2027",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
-      "published_at": "2027-01-01T00:27:13+00:00",
-      "tema": "ai-models",
-      "title_pt": "O governo consegue mais uma participação inicial antes de 2027"
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+      "published_at": "2027-01-01T17:01:02+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Detritos bacterianos podem redefinir os relógios internos das células"
     },
     {
-      "title": "2026’s biggest power play",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "tema": "ai-models",
+      "title_pt": "Os SPACs estão de volta e os fabricantes de robôs estão fazendo fila para usá-los"
+    },
+    {
+      "title": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/apples-new-year-blowout",
+      "published_at": "2027-01-01T16:59:14+00:00",
+      "tema": "apple",
+      "title_pt": "Explosão de ano novo da Apple: preços recordes de Mac Mini e estúdio iniciam vendas em 2027"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "source": "The Verge",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "published_at": "2026-12-31T22:50:12+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published_at": "2027-01-01T16:56:47+00:00",
       "tema": "infrastructure",
-      "title_pt": "O maior jogo de poder de 2026"
+      "title_pt": "Anthropic diz que enviou ‘involuntariamente’ dados de bate-papo e localização para terceiros"
     },
     {
-      "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014",
-      "published_at": "2026-12-31T22:27:26+00:00",
-      "tema": "apple",
-      "title_pt": "Ações da Apple fecham 2026 em alta de 24%, mantendo a sequência positiva mais longa desde 2014"
-    },
-    {
-      "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct",
-      "published_at": "2026-12-31T22:22:02+00:00",
-      "tema": "apple",
-      "title_pt": "Quer usar um HomePod mini 2 como alto-falante padrão para o seu Mac? Assista a isto primeiro… [Vídeo]"
-    },
-    {
-      "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026",
-      "published_at": "2026-12-31T22:05:48+00:00",
-      "tema": "apple",
-      "title_pt": "9to5Mac Overtime 096: Produtos favoritos da Apple de 2026"
-    },
-    {
-      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown",
-      "published_at": "2026-12-31T22:00:00+00:00",
-      "tema": "games",
-      "title_pt": "Jogo de stealth cancelado de Warren Spector torna-se código aberto enquanto o destino do estúdio permanece desconhecido"
-    },
-    {
-      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
       "source": "Engadget",
-      "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop",
-      "published_at": "2026-12-31T21:00:00+00:00",
+      "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
+      "published_at": "2027-01-01T16:50:29+00:00",
       "tema": "infrastructure",
-      "title_pt": "Os Googlebooks são poderosos o suficiente para substituir seu notebook do dia a dia?"
+      "title_pt": "As gravações, transcrições e resumos de IA dos usuários do Plaud foram acessados ​​em uma violação recente"
     },
     {
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates ",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-      "published_at": "2026-12-31T19:52:04+00:00",
-      "tema": "pc-windows",
-      "title_pt": "NSA, CISA e NIST confirmam fraquezas descobertas pela IA na criptografia de chave pública – o governo dos EUA pede mitigação imediata enquanto o Chrome e o Firefox se preparam para retirar os certificados P-256"
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
-      "published_at": "2026-12-31T19:27:58+00:00",
-      "tema": "ai-models",
-      "title_pt": "A IA está criando uma matemática que até os especialistas acham estranha"
-    },
-    {
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "published_at": "2026-12-31T19:24:54+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O que tornou as tempestades na Califórnia ruins o suficiente para adiar o Desfile das Rosas"
-    },
-    {
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
-      "published_at": "2026-12-31T19:07:12+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O chefe de IA da Meta pede desculpas por chamar os humanos de “tão estúpidos” e dizer que os gigantes da IA ​​esvaziarão a economia – o pedido de desculpas vem após a reação do vazamento de áudio"
-    },
-    {
-      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
-      "source": "IEEE Spectrum",
-      "link": "https://spectrum.ieee.org/computer-science-board-game",
-      "published_at": "2026-12-31T19:00:02+00:00",
-      "tema": "physical-ai",
-      "title_pt": "Engenheiro transforma ciência da computação básica em um jogo de tabuleiro familiar"
-    },
-    {
-      "title": "What's on Your Apple Wish List for 2027?",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/guide/2027-apple-wishlist",
-      "published_at": "2026-12-31T18:57:10+00:00",
-      "tema": "apple",
-      "title_pt": "O que está na sua lista de desejos da Apple para 2027?"
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-      "published_at": "2026-12-31T18:30:00+00:00",
-      "tema": "ai-models",
-      "title_pt": "O cemitério da IA: uma lista atualizada de projetos e startups que não deram certo"
-    },
-    {
-      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
-      "published_at": "2026-12-31T18:10:58+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Data center de US$ 43 bilhões da Oracle em Michigan tem isenção fiscal de 12 anos suspensa — Juiz determina congelamento apenas dois dias antes de entrar em vigor"
-    },
-    {
-      "title": "5 free diagnostic apps any PC owner can use",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use",
-      "published_at": "2026-12-31T17:45:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "5 aplicativos gratuitos de diagnóstico que qualquer dono de PC pode usar"
-    },
-    {
-      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-      "published_at": "2026-12-31T17:24:40+00:00",
-      "tema": "games",
-      "title_pt": "GTA 6 vendeu mais de 65 milhões de cópias, segundo novas estimativas de analistas"
-    },
-    {
-      "title": "Why You Should Update Your iPhone Software Before the New Year",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year",
-      "published_at": "2026-12-31T17:16:37+00:00",
-      "tema": "apple",
-      "title_pt": "Por que você deve atualizar o software do seu iPhone antes do ano novo"
-    },
-    {
-      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be",
-      "published_at": "2026-12-31T16:51:37+00:00",
-      "tema": "apple",
-      "title_pt": "Como seria o macOS se a Apple tivesse comprado o Be em vez do NeXT"
-    },
-    {
-      "title": "Second Seat lets two people share one Windows gaming PC",
+      "title": "Microsoft AI chief's insane predictions for 2027: campaigns for \"AI rights,\" token taxation",
       "source": "Windows Central",
-      "link": "https://www.windowscentral.com/gaming/pc-gaming/windows-11-second-seat-gaming-tool",
-      "published_at": "2026-12-31T16:04:22+00:00",
+      "link": "https://www.windowscentral.com/artificial-intelligence/microsoft-ai-chiefs-insane-2027-predictions-political-movements-for-ai-rights-killing-tax-for-the-bottom-50-percent",
+      "published_at": "2027-01-01T16:25:44+00:00",
       "tema": "pc-windows",
-      "title_pt": "Second Seat permite que duas pessoas compartilhem um PC para jogos com Windows"
+      "title_pt": "Previsões insanas do chefe de IA da Microsoft para 2027: campanhas por “direitos de IA”, tributação de tokens"
+    },
+    {
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+      "published_at": "2027-01-01T16:21:15+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Conheça as figuras secretas ocultas da NSA: as Rainhas do Código"
+    },
+    {
+      "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+      "published_at": "2027-01-01T16:20:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "A contínua tempestade de privacidade da Anthropic testa o caso da IA ​​executada localmente – 2027 prepara o terreno para uma batalha feroz entre pesos abertos e modelos de nuvem"
+    },
+    {
+      "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states",
+      "published_at": "2027-01-01T16:15:18+00:00",
+      "tema": "apple",
+      "title_pt": "Carteiras de motorista da Apple Wallet no iPhone chegarão a esses estados dos EUA em 2027"
+    },
+    {
+      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design — laptop cooling system consumes 40% less power, packs 2,000 Pa of back pressure into a 2.75m",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+      "published_at": "2027-01-01T16:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O AirJet Mini G3 sem ventoinha duplica o fluxo de ar com seu design MEMS de estado sólido renovado – o sistema de resfriamento do laptop consome 40% menos energia, embala 2.000 Pa de contrapressão em 2,75 m"
+    },
+    {
+      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year",
+      "published_at": "2027-01-01T15:57:33+00:00",
+      "tema": "games",
+      "title_pt": "Os 10 melhores jogos do ano de Ted Litchfield, PC Gamer, obsessivo por RPG"
+    },
+    {
+      "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+      "published_at": "2027-01-01T15:24:15+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Modder constrói console KFC da vida real colocando PC para jogos e frango frito em uma fritadeira de ar de 7,5L"
+    },
+    {
+      "title": "How I turned a dusty old radio into a 24/7 music station",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/2642617/how-i-turned-a-dusty-old-radio-into-a-personal-24-7-music-station.html",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Como transformei um rádio velho e empoeirado em uma estação de música 24 horas por dia, 7 dias por semana"
+    },
+    {
+      "title": "These Will Be Apple's First New Products of 2027",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/apple-first-2027-products",
+      "published_at": "2027-01-01T14:59:19+00:00",
+      "tema": "apple",
+      "title_pt": "Estes serão os primeiros novos produtos da Apple em 2027"
+    },
+    {
+      "title": "Here’s everything new Apple TV has coming in January",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2",
+      "published_at": "2027-01-01T14:17:10+00:00",
+      "tema": "apple",
+      "title_pt": "Aqui está tudo o que a nova Apple TV lançará em janeiro"
+    },
+    {
+      "title": "Who will control your PC in 2027: Microsoft, AI, or you?",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3316656/who-will-control-your-pc-in-2027-microsoft-ai-or-you.html",
+      "published_at": "2027-01-01T14:00:20+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Quem controlará seu PC em 2027: Microsoft, IA ou você?"
+    },
+    {
+      "title": "What to expect at CES 2027",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "published_at": "2027-01-01T13:25:37+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O que esperar na CES 2027"
+    },
+    {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A estranha lula pré-histórica era a mais robusta de seu tipo"
+    },
+    {
+      "title": "I made my own SteamOS laptop. Now I know why Valve hasn’t",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3311829/i-made-my-own-steamos-laptop-now-i-know-why-valve-hasnt.html",
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "tema": "pc-windows",
+      "title_pt": "Eu fiz meu próprio laptop SteamOS. Agora eu sei por que a Valve não"
+    },
+    {
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/best-humidifiers",
+      "published_at": "2027-01-01T11:34:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Melhor umidificador para casa, viagens e muito mais (2026)"
     }
   ]
 }
