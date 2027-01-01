@@ -1,7 +1,94 @@
 {
-  "generated_at": "2027-01-01T17:10:54.300543+00:00",
+  "generated_at": "2027-01-01T22:45:46.810344+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published_at": "2027-01-01T21:55:18+00:00",
+      "tema": "infrastructure",
+      "title_pt": "A Plaud diz que um hacker pode ter acessado suas gravações e conversas privadas"
+    },
+    {
+      "title": "Three Apple Stores Temporarily Closing Later This Month",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing",
+      "published_at": "2027-01-01T21:49:50+00:00",
+      "tema": "apple",
+      "title_pt": "Três Apple Stores fecharão temporariamente no final deste mês"
+    },
+    {
+      "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+      "published_at": "2027-01-01T21:43:18+00:00",
+      "tema": "pc-windows",
+      "title_pt": "O enorme monitor Odyssey OLED G9 de 49 polegadas da Samsung cai para o menor preço de todos os tempos, US$ 745, na Amazon"
+    },
+    {
+      "title": "25 AI courses for $14.99 is the easiest New Year’s resolution you’ll keep",
+      "source": "PCWorld",
+      "link": "https://www.pcworld.com/article/3317594/25-ai-courses-for-14-99-is-the-easiest-new-years-resolution-youll-keep.html",
+      "published_at": "2027-01-01T20:00:14+00:00",
+      "tema": "pc-windows",
+      "title_pt": "25 cursos de IA por US$ 14,99 é a resolução de Ano-Novo mais fácil de cumprir"
+    },
+    {
+      "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch",
+      "published_at": "2027-01-01T20:00:12+00:00",
+      "tema": "apple",
+      "title_pt": "Há 20 anos, a Apple provocava o público com o maior lançamento de produtos de sua história"
+    },
+    {
+      "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out",
+      "published_at": "2027-01-01T19:58:00+00:00",
+      "tema": "apple",
+      "title_pt": "HomeKit da semana: as novas luzes inteligentes da Aqara trazem a iluminação adaptativa para dentro e para fora de casa"
+    },
+    {
+      "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "published_at": "2027-01-01T19:10:18+00:00",
+      "tema": "pc-windows",
+      "title_pt": "As GPUs RDNA 5 de última geração da AMD podem ter 3 vezes mais unidades de computação do que a RX 9070 XT topo de linha — o driver Adrenalin mais recente supostamente deixa espaço para até 192"
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "published_at": "2027-01-01T19:01:50+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Vórtices quânticos exóticos podem ser modelados com bolhas de sabão"
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "published_at": "2027-01-01T18:03:32+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Google aumenta os preços do Pixel 11 em até US$ 350"
+    },
+    {
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore",
+      "source": "Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "published_at": "2027-01-01T18:02:37+00:00",
+      "tema": "pc-windows"
+    },
+    {
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "tema": "games",
+      "title_pt": "O que esperamos ver na CES 2027 – desde as CPUs de última geração da Intel e da AMD até os novos e impressionantes monitores OLED para jogos, estou indo para Las Vegas para cobrir tudo isso."
+    },
     {
       "title": "Bacterial debris can reset cells' internal clocks",
       "source": "Ars Technica",
@@ -59,30 +146,6 @@
       "title_pt": "Conheça as figuras secretas ocultas da NSA: as Rainhas do Código"
     },
     {
-      "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
-      "published_at": "2027-01-01T16:20:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "A contínua tempestade de privacidade da Anthropic testa o caso da IA ​​executada localmente – 2027 prepara o terreno para uma batalha feroz entre pesos abertos e modelos de nuvem"
-    },
-    {
-      "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states",
-      "published_at": "2027-01-01T16:15:18+00:00",
-      "tema": "apple",
-      "title_pt": "Carteiras de motorista da Apple Wallet no iPhone chegarão a esses estados dos EUA em 2027"
-    },
-    {
-      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design — laptop cooling system consumes 40% less power, packs 2,000 Pa of back pressure into a 2.75m",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
-      "published_at": "2027-01-01T16:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "O AirJet Mini G3 sem ventoinha duplica o fluxo de ar com seu design MEMS de estado sólido renovado – o sistema de resfriamento do laptop consome 40% menos energia, embala 2.000 Pa de contrapressão em 2,75 m"
-    },
-    {
       "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
       "source": "PC Gamer",
       "link": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year",
@@ -91,76 +154,12 @@
       "title_pt": "Os 10 melhores jogos do ano de Ted Litchfield, PC Gamer, obsessivo por RPG"
     },
     {
-      "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
-      "source": "Tom's Hardware",
-      "link": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
-      "published_at": "2027-01-01T15:24:15+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Modder constrói console KFC da vida real colocando PC para jogos e frango frito em uma fritadeira de ar de 7,5L"
-    },
-    {
       "title": "How I turned a dusty old radio into a 24/7 music station",
       "source": "PCWorld",
       "link": "https://www.pcworld.com/article/2642617/how-i-turned-a-dusty-old-radio-into-a-personal-24-7-music-station.html",
       "published_at": "2027-01-01T15:00:00+00:00",
       "tema": "pc-windows",
       "title_pt": "Como transformei um rádio velho e empoeirado em uma estação de música 24 horas por dia, 7 dias por semana"
-    },
-    {
-      "title": "These Will Be Apple's First New Products of 2027",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2027/01/01/apple-first-2027-products",
-      "published_at": "2027-01-01T14:59:19+00:00",
-      "tema": "apple",
-      "title_pt": "Estes serão os primeiros novos produtos da Apple em 2027"
-    },
-    {
-      "title": "Here’s everything new Apple TV has coming in January",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2",
-      "published_at": "2027-01-01T14:17:10+00:00",
-      "tema": "apple",
-      "title_pt": "Aqui está tudo o que a nova Apple TV lançará em janeiro"
-    },
-    {
-      "title": "Who will control your PC in 2027: Microsoft, AI, or you?",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3316656/who-will-control-your-pc-in-2027-microsoft-ai-or-you.html",
-      "published_at": "2027-01-01T14:00:20+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Quem controlará seu PC em 2027: Microsoft, IA ou você?"
-    },
-    {
-      "title": "What to expect at CES 2027",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "published_at": "2027-01-01T13:25:37+00:00",
-      "tema": "infrastructure",
-      "title_pt": "O que esperar na CES 2027"
-    },
-    {
-      "title": "Strange prehistoric squid was the chunkiest of its kind",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
-      "published_at": "2027-01-01T13:00:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "A estranha lula pré-histórica era a mais robusta de seu tipo"
-    },
-    {
-      "title": "I made my own SteamOS laptop. Now I know why Valve hasn’t",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/3311829/i-made-my-own-steamos-laptop-now-i-know-why-valve-hasnt.html",
-      "published_at": "2027-01-01T13:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Eu fiz meu próprio laptop SteamOS. Agora eu sei por que a Valve não"
-    },
-    {
-      "title": "Best Humidifier for Home, Travel & More (2026)",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/best-humidifiers",
-      "published_at": "2027-01-01T11:34:00+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Melhor umidificador para casa, viagens e muito mais (2026)"
     }
   ]
 }
