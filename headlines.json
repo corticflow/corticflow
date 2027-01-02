@@ -1,7 +1,31 @@
 {
-  "generated_at": "2027-01-01T22:45:46.810344+00:00",
+  "generated_at": "2027-01-02T03:10:23.689240+00:00",
   "note": "Leads ao vivo do ticker. A rotina das 06:30 usa os fortes como pauta; quando a materia nossa sai, o clique do ticker abre a nossa noticia.",
   "leads": [
+    {
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators",
+      "published_at": "2027-01-02T01:39:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "O acordo de US$ 350 milhões do Snap inclui maior proteção contra predadores online"
+    },
+    {
+      "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027",
+      "published_at": "2027-01-01T23:35:10+00:00",
+      "tema": "apple",
+      "title_pt": "Apple inicia liquidação de Ano Novo no Japão com vales-presente maiores e AirTags grátis"
+    },
+    {
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "published_at": "2027-01-01T22:36:00+00:00",
+      "tema": "infrastructure",
+      "title_pt": "Anthropic diz que alguns dados de usuários de Claude foram enviados “involuntariamente” para um fornecedor de detecção de fraude"
+    },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "source": "The Verge",
@@ -14,7 +38,7 @@
       "title": "Three Apple Stores Temporarily Closing Later This Month",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing",
-      "published_at": "2027-01-01T21:49:50+00:00",
+      "published_at": "2027-01-01T21:49:40+00:00",
       "tema": "apple",
       "title_pt": "Três Apple Stores fecharão temporariamente no final deste mês"
     },
@@ -136,30 +160,6 @@
       "published_at": "2027-01-01T16:25:44+00:00",
       "tema": "pc-windows",
       "title_pt": "Previsões insanas do chefe de IA da Microsoft para 2027: campanhas por “direitos de IA”, tributação de tokens"
-    },
-    {
-      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
-      "published_at": "2027-01-01T16:21:15+00:00",
-      "tema": "infrastructure",
-      "title_pt": "Conheça as figuras secretas ocultas da NSA: as Rainhas do Código"
-    },
-    {
-      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year",
-      "published_at": "2027-01-01T15:57:33+00:00",
-      "tema": "games",
-      "title_pt": "Os 10 melhores jogos do ano de Ted Litchfield, PC Gamer, obsessivo por RPG"
-    },
-    {
-      "title": "How I turned a dusty old radio into a 24/7 music station",
-      "source": "PCWorld",
-      "link": "https://www.pcworld.com/article/2642617/how-i-turned-a-dusty-old-radio-into-a-personal-24-7-music-station.html",
-      "published_at": "2027-01-01T15:00:00+00:00",
-      "tema": "pc-windows",
-      "title_pt": "Como transformei um rádio velho e empoeirado em uma estação de música 24 horas por dia, 7 dias por semana"
     }
   ]
 }
